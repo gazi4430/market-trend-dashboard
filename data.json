@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:40:49.989Z",
+  "updated": "2026-12-16T16:24:23.292Z",
   "benchmark": "SPY",
   "assets": [
     {
@@ -4307,11 +4307,11 @@
     {
       "symbol": "VYLR",
       "category": "stock",
-      "price": 67.76,
+      "price": 67.15,
       "usdTrend": false,
-      "usdGapPct": -5.21,
+      "usdGapPct": -5.91,
       "spyTrend": false,
-      "spyGapPct": -1.52
+      "spyGapPct": -2.25
     },
     {
       "symbol": "WRB",
