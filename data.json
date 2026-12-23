@@ -1,4308 +1,4308 @@
 {
-  "updated": "2026-12-22T13:03:42.776Z",
+  "updated": "2026-12-23T12:47:58.823Z",
   "benchmark": "SPY",
   "assets": [
     {
       "symbol": "GLD",
       "category": "gold",
-      "price": 335.4,
+      "price": 339.15,
       "usdTrend": false,
-      "usdGapPct": -6.82,
+      "usdGapPct": -5.54,
       "spyTrend": true,
-      "spyGapPct": 0.12
+      "spyGapPct": 2.6
     },
     {
       "symbol": "SLV",
       "category": "silver",
-      "price": 37.785,
+      "price": 38.59,
       "usdTrend": false,
-      "usdGapPct": -17.94,
+      "usdGapPct": -15.57,
       "spyTrend": false,
-      "spyGapPct": -11.65
+      "spyGapPct": -8.1
     },
     {
       "symbol": "MMM",
       "category": "stock",
-      "price": 181.49,
-      "usdTrend": true,
-      "usdGapPct": 1.59,
-      "spyTrend": true,
-      "spyGapPct": 8.85
-    },
-    {
-      "symbol": "AOS",
-      "category": "stock",
-      "price": 63.32,
-      "usdTrend": true,
-      "usdGapPct": 1.1,
-      "spyTrend": true,
-      "spyGapPct": 8.34
-    },
-    {
-      "symbol": "ABT",
-      "category": "stock",
-      "price": 103.67,
+      "price": 178.28,
       "usdTrend": false,
-      "usdGapPct": -1.23,
-      "spyTrend": true,
-      "spyGapPct": 5.94
-    },
-    {
-      "symbol": "ABBV",
-      "category": "stock",
-      "price": 286.55,
-      "usdTrend": true,
-      "usdGapPct": 0.01,
-      "spyTrend": true,
-      "spyGapPct": 7.25
-    },
-    {
-      "symbol": "ACN",
-      "category": "stock",
-      "price": 233.96,
-      "usdTrend": false,
-      "usdGapPct": -1.29,
-      "spyTrend": true,
-      "spyGapPct": 5.84
-    },
-    {
-      "symbol": "ADBE",
-      "category": "stock",
-      "price": 204.97,
-      "usdTrend": false,
-      "usdGapPct": -13.52,
-      "spyTrend": false,
-      "spyGapPct": -7.09
-    },
-    {
-      "symbol": "AMD",
-      "category": "stock",
-      "price": 408.61,
-      "usdTrend": false,
-      "usdGapPct": -20.13,
-      "spyTrend": false,
-      "spyGapPct": -13.99
-    },
-    {
-      "symbol": "AFL",
-      "category": "stock",
-      "price": 112.17,
-      "usdTrend": false,
-      "usdGapPct": -8.22,
-      "spyTrend": false,
-      "spyGapPct": -1.59
-    },
-    {
-      "symbol": "A",
-      "category": "stock",
-      "price": 174.84,
-      "usdTrend": false,
-      "usdGapPct": -0.61,
-      "spyTrend": true,
-      "spyGapPct": 6.6
-    },
-    {
-      "symbol": "APD",
-      "category": "stock",
-      "price": 292.015,
-      "usdTrend": false,
-      "usdGapPct": -4.16,
-      "spyTrend": true,
-      "spyGapPct": 2.77
-    },
-    {
-      "symbol": "ABNB",
-      "category": "stock",
-      "price": 185.8,
-      "usdTrend": true,
-      "usdGapPct": 6.01,
-      "spyTrend": true,
-      "spyGapPct": 13.64
-    },
-    {
-      "symbol": "AKAM",
-      "category": "stock",
-      "price": 108.76,
-      "usdTrend": true,
-      "usdGapPct": 14.8,
-      "spyTrend": true,
-      "spyGapPct": 23.18
-    },
-    {
-      "symbol": "ALB",
-      "category": "stock",
-      "price": 78.17,
-      "usdTrend": false,
-      "usdGapPct": -14.67,
-      "spyTrend": false,
-      "spyGapPct": -8.23
-    },
-    {
-      "symbol": "ARE",
-      "category": "stock",
-      "price": 38.91,
-      "usdTrend": false,
-      "usdGapPct": -8.54,
-      "spyTrend": false,
-      "spyGapPct": -1.79
-    },
-    {
-      "symbol": "ALGN",
-      "category": "stock",
-      "price": 142.915,
-      "usdTrend": false,
-      "usdGapPct": -7.97,
-      "spyTrend": false,
-      "spyGapPct": -1.34
-    },
-    {
-      "symbol": "ALLE",
-      "category": "stock",
-      "price": 182.51,
-      "usdTrend": true,
-      "usdGapPct": 2.4,
-      "spyTrend": true,
-      "spyGapPct": 9.66
-    },
-    {
-      "symbol": "LNT",
-      "category": "stock",
-      "price": 69.82,
-      "usdTrend": false,
-      "usdGapPct": -1.11,
-      "spyTrend": true,
-      "spyGapPct": 6.01
-    },
-    {
-      "symbol": "ALL",
-      "category": "stock",
-      "price": 249.765,
-      "usdTrend": false,
-      "usdGapPct": -2.18,
-      "spyTrend": true,
-      "spyGapPct": 4.82
-    },
-    {
-      "symbol": "GOOGL",
-      "category": "stock",
-      "price": 266.6,
-      "usdTrend": false,
-      "usdGapPct": -12.61,
-      "spyTrend": false,
-      "spyGapPct": -6.01
-    },
-    {
-      "symbol": "GOOG",
-      "category": "stock",
-      "price": 263.01,
-      "usdTrend": false,
-      "usdGapPct": -12.94,
-      "spyTrend": false,
-      "spyGapPct": -6.36
-    },
-    {
-      "symbol": "MO",
-      "category": "stock",
-      "price": 75.89,
-      "usdTrend": true,
-      "usdGapPct": 0.91,
-      "spyTrend": true,
-      "spyGapPct": 8.19
-    },
-    {
-      "symbol": "AMZN",
-      "category": "stock",
-      "price": 253.33,
-      "usdTrend": false,
-      "usdGapPct": -1.23,
-      "spyTrend": true,
-      "spyGapPct": 5.98
-    },
-    {
-      "symbol": "AMCR",
-      "category": "stock",
-      "price": 42.095,
-      "usdTrend": false,
-      "usdGapPct": -5.1,
-      "spyTrend": true,
-      "spyGapPct": 1.81
-    },
-    {
-      "symbol": "AEE",
-      "category": "stock",
-      "price": 105.81,
-      "usdTrend": false,
-      "usdGapPct": -3.4,
-      "spyTrend": true,
-      "spyGapPct": 3.56
-    },
-    {
-      "symbol": "AEP",
-      "category": "stock",
-      "price": 122.8,
-      "usdTrend": false,
-      "usdGapPct": -3.2,
-      "spyTrend": true,
-      "spyGapPct": 3.85
-    },
-    {
-      "symbol": "AXP",
-      "category": "stock",
-      "price": 300.1,
-      "usdTrend": false,
-      "usdGapPct": -4.6,
-      "spyTrend": true,
-      "spyGapPct": 2.37
-    },
-    {
-      "symbol": "AIG",
-      "category": "stock",
-      "price": 73.95,
-      "usdTrend": false,
-      "usdGapPct": -7.46,
-      "spyTrend": false,
-      "spyGapPct": -0.72
-    },
-    {
-      "symbol": "AMT",
-      "category": "stock",
-      "price": 189.55,
-      "usdTrend": true,
-      "usdGapPct": 3.24,
-      "spyTrend": true,
-      "spyGapPct": 10.71
-    },
-    {
-      "symbol": "AWK",
-      "category": "stock",
-      "price": 158.26,
-      "usdTrend": true,
-      "usdGapPct": 9.41,
-      "spyTrend": true,
-      "spyGapPct": 17.18
-    },
-    {
-      "symbol": "AMP",
-      "category": "stock",
-      "price": 463.87,
-      "usdTrend": false,
-      "usdGapPct": -7.01,
-      "spyTrend": false,
-      "spyGapPct": -0.21
-    },
-    {
-      "symbol": "AME",
-      "category": "stock",
-      "price": 227.76,
-      "usdTrend": false,
-      "usdGapPct": -5.28,
-      "spyTrend": true,
-      "spyGapPct": 1.72
-    },
-    {
-      "symbol": "AMGN",
-      "category": "stock",
-      "price": 475.02,
-      "usdTrend": true,
-      "usdGapPct": 5.3,
-      "spyTrend": true,
-      "spyGapPct": 12.86
-    },
-    {
-      "symbol": "APH",
-      "category": "stock",
-      "price": 72.74,
-      "usdTrend": false,
-      "usdGapPct": -8.27,
-      "spyTrend": false,
-      "spyGapPct": -1.46
-    },
-    {
-      "symbol": "ADI",
-      "category": "stock",
-      "price": 327.1,
-      "usdTrend": false,
-      "usdGapPct": -15.16,
-      "spyTrend": false,
-      "spyGapPct": -8.78
-    },
-    {
-      "symbol": "AON",
-      "category": "stock",
-      "price": 318.07,
-      "usdTrend": true,
-      "usdGapPct": 0.35,
-      "spyTrend": true,
-      "spyGapPct": 7.47
-    },
-    {
-      "symbol": "APA",
-      "category": "stock",
-      "price": 39.615,
-      "usdTrend": false,
-      "usdGapPct": -15.21,
-      "spyTrend": false,
-      "spyGapPct": -8.95
-    },
-    {
-      "symbol": "APO",
-      "category": "stock",
-      "price": 106.48,
-      "usdTrend": false,
-      "usdGapPct": -9.19,
-      "spyTrend": false,
-      "spyGapPct": -2.59
-    },
-    {
-      "symbol": "AAPL",
-      "category": "stock",
-      "price": 332.58,
-      "usdTrend": false,
-      "usdGapPct": -3.88,
-      "spyTrend": true,
-      "spyGapPct": 3.1
-    },
-    {
-      "symbol": "AMAT",
-      "category": "stock",
-      "price": 297.36,
-      "usdTrend": false,
-      "usdGapPct": -22.91,
-      "spyTrend": false,
-      "spyGapPct": -16.91
-    },
-    {
-      "symbol": "APP",
-      "category": "stock",
-      "price": 432.6,
-      "usdTrend": true,
-      "usdGapPct": 28.88,
-      "spyTrend": true,
-      "spyGapPct": 37.6
-    },
-    {
-      "symbol": "APTV",
-      "category": "stock",
-      "price": 35.705,
-      "usdTrend": false,
-      "usdGapPct": -12.54,
-      "spyTrend": false,
-      "spyGapPct": -5.96
-    },
-    {
-      "symbol": "ACGL",
-      "category": "stock",
-      "price": 100.375,
-      "usdTrend": false,
-      "usdGapPct": -3.59,
-      "spyTrend": true,
-      "spyGapPct": 3.35
-    },
-    {
-      "symbol": "ADM",
-      "category": "stock",
-      "price": 61.475,
-      "usdTrend": false,
-      "usdGapPct": -16.1,
-      "spyTrend": false,
-      "spyGapPct": -9.76
-    },
-    {
-      "symbol": "ARES",
-      "category": "stock",
-      "price": 124.72,
-      "usdTrend": false,
-      "usdGapPct": -1.88,
-      "spyTrend": true,
-      "spyGapPct": 5.15
-    },
-    {
-      "symbol": "ANET",
-      "category": "stock",
-      "price": 189.21,
-      "usdTrend": true,
-      "usdGapPct": 0.68,
-      "spyTrend": true,
-      "spyGapPct": 8.12
-    },
-    {
-      "symbol": "AJG",
-      "category": "stock",
-      "price": 273.2,
-      "usdTrend": true,
-      "usdGapPct": 1.5,
-      "spyTrend": true,
-      "spyGapPct": 8.71
-    },
-    {
-      "symbol": "AIZ",
-      "category": "stock",
-      "price": 300.92,
-      "usdTrend": true,
-      "usdGapPct": 0.25,
-      "spyTrend": true,
-      "spyGapPct": 7.39
-    },
-    {
-      "symbol": "T",
-      "category": "stock",
-      "price": 22.55,
-      "usdTrend": true,
-      "usdGapPct": 0.17,
-      "spyTrend": true,
-      "spyGapPct": 7.48
-    },
-    {
-      "symbol": "ATO",
-      "category": "stock",
-      "price": 165.85,
-      "usdTrend": false,
-      "usdGapPct": -2.19,
-      "spyTrend": true,
-      "spyGapPct": 4.9
-    },
-    {
-      "symbol": "ADSK",
-      "category": "stock",
-      "price": 225.94,
-      "usdTrend": false,
-      "usdGapPct": -8.11,
-      "spyTrend": false,
-      "spyGapPct": -1.44
-    },
-    {
-      "symbol": "ADP",
-      "category": "stock",
-      "price": 308.42,
-      "usdTrend": true,
-      "usdGapPct": 3.3,
-      "spyTrend": true,
-      "spyGapPct": 10.69
-    },
-    {
-      "symbol": "AZO",
-      "category": "stock",
-      "price": 3132.91,
-      "usdTrend": false,
-      "usdGapPct": -0.72,
-      "spyTrend": true,
-      "spyGapPct": 6.42
-    },
-    {
-      "symbol": "AVY",
-      "category": "stock",
-      "price": 177.805,
-      "usdTrend": false,
-      "usdGapPct": -2.24,
-      "spyTrend": true,
-      "spyGapPct": 4.82
-    },
-    {
-      "symbol": "AXON",
-      "category": "stock",
-      "price": 392.14,
-      "usdTrend": true,
-      "usdGapPct": 4.3,
-      "spyTrend": true,
-      "spyGapPct": 12.15
-    },
-    {
-      "symbol": "BKR",
-      "category": "stock",
-      "price": 44.63,
-      "usdTrend": false,
-      "usdGapPct": -13.16,
-      "spyTrend": false,
-      "spyGapPct": -6.62
-    },
-    {
-      "symbol": "BALL",
-      "category": "stock",
-      "price": 64.49,
-      "usdTrend": true,
-      "usdGapPct": 0.69,
-      "spyTrend": true,
-      "spyGapPct": 7.95
-    },
-    {
-      "symbol": "BAC",
-      "category": "stock",
-      "price": 44.25,
-      "usdTrend": false,
-      "usdGapPct": -11.68,
-      "spyTrend": false,
-      "spyGapPct": -5.12
-    },
-    {
-      "symbol": "BAX",
-      "category": "stock",
-      "price": 25.42,
-      "usdTrend": false,
-      "usdGapPct": -0.07,
-      "spyTrend": true,
-      "spyGapPct": 7.14
-    },
-    {
-      "symbol": "BDX",
-      "category": "stock",
-      "price": 208.35,
-      "usdTrend": true,
-      "usdGapPct": 2.22,
-      "spyTrend": true,
-      "spyGapPct": 9.5
-    },
-    {
-      "symbol": "BBY",
-      "category": "stock",
-      "price": 94.22,
-      "usdTrend": false,
-      "usdGapPct": -3.42,
-      "spyTrend": true,
-      "spyGapPct": 3.51
-    },
-    {
-      "symbol": "BIIB",
-      "category": "stock",
-      "price": 300.36,
-      "usdTrend": true,
-      "usdGapPct": 18.56,
-      "spyTrend": true,
-      "spyGapPct": 26.96
-    },
-    {
-      "symbol": "BLK",
-      "category": "stock",
-      "price": 1072.16,
-      "usdTrend": false,
-      "usdGapPct": -6.09,
-      "spyTrend": true,
-      "spyGapPct": 0.73
-    },
-    {
-      "symbol": "BX",
-      "category": "stock",
-      "price": 110.83,
-      "usdTrend": false,
-      "usdGapPct": -5.04,
-      "spyTrend": true,
-      "spyGapPct": 1.84
-    },
-    {
-      "symbol": "XYZ",
-      "category": "stock",
-      "price": 73.39,
-      "usdTrend": false,
-      "usdGapPct": -6.07,
-      "spyTrend": true,
-      "spyGapPct": 0.81
-    },
-    {
-      "symbol": "BE",
-      "category": "stock",
-      "price": 176.585,
-      "usdTrend": false,
-      "usdGapPct": -16.25,
-      "spyTrend": false,
-      "spyGapPct": -9.73
-    },
-    {
-      "symbol": "BNY",
-      "category": "stock",
-      "price": 136.31,
-      "usdTrend": false,
-      "usdGapPct": -6.85,
-      "spyTrend": false,
-      "spyGapPct": -0.05
-    },
-    {
-      "symbol": "BA",
-      "category": "stock",
-      "price": 151.2,
-      "usdTrend": false,
-      "usdGapPct": -13.8,
-      "spyTrend": false,
-      "spyGapPct": -7.36
-    },
-    {
-      "symbol": "BKNG",
-      "category": "stock",
-      "price": 151.41,
-      "usdTrend": false,
-      "usdGapPct": -2.76,
-      "spyTrend": true,
-      "spyGapPct": 4.4
-    },
-    {
-      "symbol": "BSX",
-      "category": "stock",
-      "price": 45.15,
-      "usdTrend": true,
-      "usdGapPct": 2.9,
-      "spyTrend": true,
-      "spyGapPct": 10.41
-    },
-    {
-      "symbol": "BMY",
-      "category": "stock",
-      "price": 54.86,
-      "usdTrend": false,
-      "usdGapPct": -10.48,
-      "spyTrend": false,
-      "spyGapPct": -3.98
-    },
-    {
-      "symbol": "AVGO",
-      "category": "stock",
-      "price": 348.225,
-      "usdTrend": true,
-      "usdGapPct": 4.07,
-      "spyTrend": true,
-      "spyGapPct": 11.78
-    },
-    {
-      "symbol": "BR",
-      "category": "stock",
-      "price": 193.8,
-      "usdTrend": true,
-      "usdGapPct": 6.87,
-      "spyTrend": true,
-      "spyGapPct": 14.53
-    },
-    {
-      "symbol": "BRO",
-      "category": "stock",
-      "price": 72.435,
-      "usdTrend": true,
-      "usdGapPct": 2.27,
-      "spyTrend": true,
-      "spyGapPct": 9.56
-    },
-    {
-      "symbol": "BG",
-      "category": "stock",
-      "price": 87.315,
-      "usdTrend": false,
-      "usdGapPct": -10.85,
-      "spyTrend": false,
-      "spyGapPct": -4.18
-    },
-    {
-      "symbol": "BXP",
-      "category": "stock",
-      "price": 62.54,
-      "usdTrend": true,
-      "usdGapPct": 0.83,
-      "spyTrend": true,
-      "spyGapPct": 8.12
-    },
-    {
-      "symbol": "CHRW",
-      "category": "stock",
-      "price": 142.96,
-      "usdTrend": true,
-      "usdGapPct": 3.14,
-      "spyTrend": true,
-      "spyGapPct": 10.63
-    },
-    {
-      "symbol": "CDNS",
-      "category": "stock",
-      "price": 305.65,
-      "usdTrend": false,
-      "usdGapPct": -4.85,
-      "spyTrend": true,
-      "spyGapPct": 2.25
-    },
-    {
-      "symbol": "CPT",
-      "category": "stock",
-      "price": 98.225,
-      "usdTrend": false,
-      "usdGapPct": -0.64,
-      "spyTrend": true,
-      "spyGapPct": 6.63
-    },
-    {
-      "symbol": "COF",
-      "category": "stock",
-      "price": 168.1,
-      "usdTrend": false,
-      "usdGapPct": -12.9,
-      "spyTrend": false,
-      "spyGapPct": -6.42
-    },
-    {
-      "symbol": "CAH",
-      "category": "stock",
-      "price": 265.01,
-      "usdTrend": true,
-      "usdGapPct": 1.55,
-      "spyTrend": true,
-      "spyGapPct": 8.8
-    },
-    {
-      "symbol": "CCL",
-      "category": "stock",
-      "price": 28.415,
-      "usdTrend": true,
-      "usdGapPct": 0.93,
-      "spyTrend": true,
-      "spyGapPct": 8.21
-    },
-    {
-      "symbol": "CARR",
-      "category": "stock",
-      "price": 50.44,
-      "usdTrend": false,
-      "usdGapPct": -7.18,
-      "spyTrend": false,
-      "spyGapPct": -0.34
-    },
-    {
-      "symbol": "CVNA",
-      "category": "stock",
-      "price": 78.25,
-      "usdTrend": true,
-      "usdGapPct": 15.91,
-      "spyTrend": true,
-      "spyGapPct": 24.14
-    },
-    {
-      "symbol": "CASY",
-      "category": "stock",
-      "price": 757.43,
-      "usdTrend": true,
-      "usdGapPct": 10.21,
-      "spyTrend": true,
-      "spyGapPct": 18.14
-    },
-    {
-      "symbol": "CAT",
-      "category": "stock",
-      "price": 532.45,
-      "usdTrend": false,
-      "usdGapPct": -17.55,
-      "spyTrend": false,
-      "spyGapPct": -11.18
-    },
-    {
-      "symbol": "CBOE",
-      "category": "stock",
-      "price": 367.505,
-      "usdTrend": true,
-      "usdGapPct": 7.95,
-      "spyTrend": true,
-      "spyGapPct": 15.56
-    },
-    {
-      "symbol": "CBRE",
-      "category": "stock",
-      "price": 132.11,
-      "usdTrend": false,
-      "usdGapPct": -0.38,
-      "spyTrend": true,
-      "spyGapPct": 6.84
-    },
-    {
-      "symbol": "CDW",
-      "category": "stock",
-      "price": 166.59,
-      "usdTrend": true,
-      "usdGapPct": 2.86,
-      "spyTrend": true,
-      "spyGapPct": 10.18
-    },
-    {
-      "symbol": "COR",
-      "category": "stock",
-      "price": 357.74,
-      "usdTrend": true,
-      "usdGapPct": 4.86,
-      "spyTrend": true,
-      "spyGapPct": 12.42
-    },
-    {
-      "symbol": "CNC",
-      "category": "stock",
-      "price": 60.08,
-      "usdTrend": false,
-      "usdGapPct": -10.81,
-      "spyTrend": false,
-      "spyGapPct": -4.25
-    },
-    {
-      "symbol": "CNP",
-      "category": "stock",
-      "price": 39.81,
-      "usdTrend": false,
-      "usdGapPct": -1.62,
-      "spyTrend": true,
-      "spyGapPct": 5.54
-    },
-    {
-      "symbol": "CF",
-      "category": "stock",
-      "price": 108.21,
-      "usdTrend": false,
-      "usdGapPct": -8.36,
-      "spyTrend": false,
-      "spyGapPct": -1.67
-    },
-    {
-      "symbol": "CRL",
-      "category": "stock",
-      "price": 321.615,
-      "usdTrend": false,
-      "usdGapPct": -3.25,
-      "spyTrend": true,
-      "spyGapPct": 3.75
-    },
-    {
-      "symbol": "SCHW",
-      "category": "stock",
-      "price": 91.05,
-      "usdTrend": false,
-      "usdGapPct": -1.67,
-      "spyTrend": true,
-      "spyGapPct": 5.52
-    },
-    {
-      "symbol": "CHTR",
-      "category": "stock",
-      "price": 174.67,
-      "usdTrend": true,
-      "usdGapPct": 36.87,
-      "spyTrend": true,
-      "spyGapPct": 46.22
-    },
-    {
-      "symbol": "CVX",
-      "category": "stock",
-      "price": 196.9,
-      "usdTrend": false,
-      "usdGapPct": -8.96,
-      "spyTrend": false,
-      "spyGapPct": -2.26
-    },
-    {
-      "symbol": "CMG",
-      "category": "stock",
-      "price": 37.69,
-      "usdTrend": true,
-      "usdGapPct": 10.93,
-      "spyTrend": true,
-      "spyGapPct": 18.7
-    },
-    {
-      "symbol": "CB",
-      "category": "stock",
-      "price": 354.89,
-      "usdTrend": false,
-      "usdGapPct": -2.26,
-      "spyTrend": true,
-      "spyGapPct": 4.78
-    },
-    {
-      "symbol": "CHD",
-      "category": "stock",
-      "price": 110.1,
-      "usdTrend": true,
-      "usdGapPct": 2.1,
-      "spyTrend": true,
-      "spyGapPct": 9.41
-    },
-    {
-      "symbol": "CIEN",
-      "category": "stock",
-      "price": 249.98,
-      "usdTrend": false,
-      "usdGapPct": -19.63,
-      "spyTrend": false,
-      "spyGapPct": -13.33
-    },
-    {
-      "symbol": "CI",
-      "category": "stock",
-      "price": 255.415,
-      "usdTrend": false,
-      "usdGapPct": -10.83,
-      "spyTrend": false,
-      "spyGapPct": -4.24
-    },
-    {
-      "symbol": "CINF",
-      "category": "stock",
-      "price": 176.435,
-      "usdTrend": false,
-      "usdGapPct": -2.31,
-      "spyTrend": true,
-      "spyGapPct": 4.69
-    },
-    {
-      "symbol": "CTAS",
-      "category": "stock",
-      "price": 220.68,
-      "usdTrend": true,
-      "usdGapPct": 1.11,
-      "spyTrend": true,
-      "spyGapPct": 8.39
-    },
-    {
-      "symbol": "CSCO",
-      "category": "stock",
-      "price": 119.01,
-      "usdTrend": true,
-      "usdGapPct": 12.68,
-      "spyTrend": true,
-      "spyGapPct": 21.02
-    },
-    {
-      "symbol": "C",
-      "category": "stock",
-      "price": 106.29,
-      "usdTrend": false,
-      "usdGapPct": -11.98,
-      "spyTrend": false,
-      "spyGapPct": -5.44
-    },
-    {
-      "symbol": "CFG",
-      "category": "stock",
-      "price": 53.76,
-      "usdTrend": false,
-      "usdGapPct": -14.4,
-      "spyTrend": false,
-      "spyGapPct": -8.07
-    },
-    {
-      "symbol": "CLX",
-      "category": "stock",
-      "price": 111.18,
-      "usdTrend": true,
-      "usdGapPct": 13.37,
-      "spyTrend": true,
-      "spyGapPct": 21.26
-    },
-    {
-      "symbol": "CME",
-      "category": "stock",
-      "price": 314.89,
-      "usdTrend": true,
-      "usdGapPct": 4.05,
-      "spyTrend": true,
-      "spyGapPct": 11.5
-    },
-    {
-      "symbol": "CMS",
-      "category": "stock",
-      "price": 69.68,
-      "usdTrend": true,
-      "usdGapPct": 0.83,
-      "spyTrend": true,
-      "spyGapPct": 8.11
-    },
-    {
-      "symbol": "KO",
-      "category": "stock",
-      "price": 93.425,
-      "usdTrend": false,
-      "usdGapPct": -0.72,
-      "spyTrend": true,
-      "spyGapPct": 6.43
-    },
-    {
-      "symbol": "CTSH",
-      "category": "stock",
-      "price": 60.63,
-      "usdTrend": false,
-      "usdGapPct": -4.29,
-      "spyTrend": true,
-      "spyGapPct": 2.72
-    },
-    {
-      "symbol": "COHR",
-      "category": "stock",
-      "price": 252.08,
-      "usdTrend": true,
-      "usdGapPct": 5.16,
-      "spyTrend": true,
-      "spyGapPct": 13.11
-    },
-    {
-      "symbol": "COIN",
-      "category": "stock",
-      "price": 94.66,
-      "usdTrend": false,
-      "usdGapPct": -32.15,
-      "spyTrend": false,
-      "spyGapPct": -26.73
-    },
-    {
-      "symbol": "CL",
-      "category": "stock",
-      "price": 95.88,
-      "usdTrend": true,
-      "usdGapPct": 0.44,
-      "spyTrend": true,
-      "spyGapPct": 7.65
-    },
-    {
-      "symbol": "CMCSA",
-      "category": "stock",
-      "price": 26.13,
-      "usdTrend": true,
-      "usdGapPct": 9.93,
-      "spyTrend": true,
-      "spyGapPct": 17.7
-    },
-    {
-      "symbol": "FIX",
-      "category": "stock",
-      "price": 1091.27,
-      "usdTrend": false,
-      "usdGapPct": -14.83,
-      "spyTrend": false,
-      "spyGapPct": -8.25
-    },
-    {
-      "symbol": "COP",
-      "category": "stock",
-      "price": 125.255,
-      "usdTrend": false,
-      "usdGapPct": -10,
-      "spyTrend": false,
-      "spyGapPct": -3.4
-    },
-    {
-      "symbol": "ED",
-      "category": "stock",
-      "price": 115.89,
-      "usdTrend": true,
-      "usdGapPct": 0.22,
-      "spyTrend": true,
-      "spyGapPct": 7.41
-    },
-    {
-      "symbol": "STZ",
-      "category": "stock",
-      "price": 140.005,
-      "usdTrend": true,
-      "usdGapPct": 2.4,
-      "spyTrend": true,
-      "spyGapPct": 9.71
-    },
-    {
-      "symbol": "CEG",
-      "category": "stock",
-      "price": 235.69,
-      "usdTrend": false,
-      "usdGapPct": -9.87,
-      "spyTrend": false,
-      "spyGapPct": -3.15
-    },
-    {
-      "symbol": "COO",
-      "category": "stock",
-      "price": 59.805,
-      "usdTrend": false,
-      "usdGapPct": -0.05,
-      "spyTrend": true,
-      "spyGapPct": 7.17
-    },
-    {
-      "symbol": "CPRT",
-      "category": "stock",
-      "price": 32.73,
-      "usdTrend": true,
-      "usdGapPct": 9.48,
-      "spyTrend": true,
-      "spyGapPct": 17.3
-    },
-    {
-      "symbol": "GLW",
-      "category": "stock",
-      "price": 100.22,
-      "usdTrend": false,
-      "usdGapPct": -18.61,
-      "spyTrend": false,
-      "spyGapPct": -12.32
-    },
-    {
-      "symbol": "CPAY",
-      "category": "stock",
-      "price": 434.8,
-      "usdTrend": true,
-      "usdGapPct": 1.28,
-      "spyTrend": true,
-      "spyGapPct": 8.51
-    },
-    {
-      "symbol": "CSGP",
-      "category": "stock",
-      "price": 31.16,
-      "usdTrend": false,
-      "usdGapPct": -0.47,
-      "spyTrend": true,
-      "spyGapPct": 6.7
-    },
-    {
-      "symbol": "COST",
-      "category": "stock",
-      "price": 1037,
-      "usdTrend": true,
-      "usdGapPct": 0.01,
-      "spyTrend": true,
-      "spyGapPct": 7.15
-    },
-    {
-      "symbol": "CRH",
-      "category": "stock",
-      "price": 88.22,
-      "usdTrend": false,
-      "usdGapPct": -1.92,
-      "spyTrend": true,
-      "spyGapPct": 5.11
-    },
-    {
-      "symbol": "CRWD",
-      "category": "stock",
-      "price": 227.395,
-      "usdTrend": false,
-      "usdGapPct": -6.27,
-      "spyTrend": true,
-      "spyGapPct": 0.69
-    },
-    {
-      "symbol": "CCI",
-      "category": "stock",
-      "price": 85.67,
-      "usdTrend": true,
-      "usdGapPct": 2.81,
-      "spyTrend": true,
-      "spyGapPct": 10.22
-    },
-    {
-      "symbol": "CSX",
-      "category": "stock",
-      "price": 47.87,
-      "usdTrend": false,
-      "usdGapPct": -4.63,
-      "spyTrend": true,
-      "spyGapPct": 2.29
-    },
-    {
-      "symbol": "CMI",
-      "category": "stock",
-      "price": 423.85,
-      "usdTrend": false,
-      "usdGapPct": -11.36,
-      "spyTrend": false,
-      "spyGapPct": -4.64
-    },
-    {
-      "symbol": "CVS",
-      "category": "stock",
-      "price": 79.69,
-      "usdTrend": false,
-      "usdGapPct": -8.11,
-      "spyTrend": false,
-      "spyGapPct": -1.3
-    },
-    {
-      "symbol": "DHR",
-      "category": "stock",
-      "price": 223.71,
-      "usdTrend": false,
-      "usdGapPct": -1.87,
-      "spyTrend": true,
-      "spyGapPct": 5.27
-    },
-    {
-      "symbol": "DRI",
-      "category": "stock",
-      "price": 232.61,
-      "usdTrend": true,
-      "usdGapPct": 3.89,
-      "spyTrend": true,
-      "spyGapPct": 11.3
-    },
-    {
-      "symbol": "DDOG",
-      "category": "stock",
-      "price": 176.2,
-      "usdTrend": false,
-      "usdGapPct": -18.93,
-      "spyTrend": false,
-      "spyGapPct": -12.51
-    },
-    {
-      "symbol": "DVA",
-      "category": "stock",
-      "price": 161.03,
-      "usdTrend": false,
-      "usdGapPct": -8.17,
-      "spyTrend": false,
-      "spyGapPct": -1.33
-    },
-    {
-      "symbol": "DECK",
-      "category": "stock",
-      "price": 76.035,
-      "usdTrend": false,
-      "usdGapPct": -8.35,
-      "spyTrend": false,
-      "spyGapPct": -1.61
-    },
-    {
-      "symbol": "DE",
-      "category": "stock",
-      "price": 626.43,
-      "usdTrend": false,
-      "usdGapPct": -4.15,
-      "spyTrend": true,
-      "spyGapPct": 2.86
-    },
-    {
-      "symbol": "DELL",
-      "category": "stock",
-      "price": 298.7,
-      "usdTrend": false,
-      "usdGapPct": -27.13,
-      "spyTrend": false,
-      "spyGapPct": -21.33
-    },
-    {
-      "symbol": "DAL",
-      "category": "stock",
-      "price": 81.71,
-      "usdTrend": false,
-      "usdGapPct": -1.16,
-      "spyTrend": true,
-      "spyGapPct": 6.02
-    },
-    {
-      "symbol": "DVN",
-      "category": "stock",
-      "price": 40.49,
-      "usdTrend": false,
-      "usdGapPct": -12.41,
-      "spyTrend": false,
-      "spyGapPct": -5.84
-    },
-    {
-      "symbol": "DXCM",
-      "category": "stock",
-      "price": 77.5,
-      "usdTrend": false,
-      "usdGapPct": -5.35,
-      "spyTrend": true,
-      "spyGapPct": 1.6
-    },
-    {
-      "symbol": "FANG",
-      "category": "stock",
-      "price": 165.845,
-      "usdTrend": false,
-      "usdGapPct": -11.82,
-      "spyTrend": false,
-      "spyGapPct": -5.28
-    },
-    {
-      "symbol": "DLR",
-      "category": "stock",
-      "price": 160.885,
-      "usdTrend": false,
-      "usdGapPct": -7.87,
-      "spyTrend": false,
-      "spyGapPct": -1.07
-    },
-    {
-      "symbol": "DG",
-      "category": "stock",
-      "price": 139.185,
-      "usdTrend": true,
-      "usdGapPct": 4.8,
-      "spyTrend": true,
-      "spyGapPct": 12.36
-    },
-    {
-      "symbol": "DLTR",
-      "category": "stock",
-      "price": 146,
-      "usdTrend": true,
-      "usdGapPct": 8.46,
-      "spyTrend": true,
-      "spyGapPct": 16.11
-    },
-    {
-      "symbol": "D",
-      "category": "stock",
-      "price": 63.655,
-      "usdTrend": false,
-      "usdGapPct": -3.4,
-      "spyTrend": true,
-      "spyGapPct": 3.56
-    },
-    {
-      "symbol": "DPZ",
-      "category": "stock",
-      "price": 366.21,
-      "usdTrend": true,
-      "usdGapPct": 10.52,
-      "spyTrend": true,
-      "spyGapPct": 18.34
-    },
-    {
-      "symbol": "DASH",
-      "category": "stock",
-      "price": 172.37,
-      "usdTrend": false,
-      "usdGapPct": -3.3,
-      "spyTrend": true,
-      "spyGapPct": 3.91
-    },
-    {
-      "symbol": "DOV",
-      "category": "stock",
-      "price": 191.245,
-      "usdTrend": false,
-      "usdGapPct": -5.52,
-      "spyTrend": true,
-      "spyGapPct": 1.33
-    },
-    {
-      "symbol": "DOW",
-      "category": "stock",
-      "price": 25.45,
-      "usdTrend": false,
-      "usdGapPct": -16.38,
-      "spyTrend": false,
-      "spyGapPct": -10.23
-    },
-    {
-      "symbol": "DHI",
-      "category": "stock",
-      "price": 139.18,
-      "usdTrend": false,
-      "usdGapPct": -3.94,
-      "spyTrend": true,
-      "spyGapPct": 2.98
-    },
-    {
-      "symbol": "DTE",
-      "category": "stock",
-      "price": 133.785,
-      "usdTrend": false,
-      "usdGapPct": -0.14,
-      "spyTrend": true,
-      "spyGapPct": 7.07
-    },
-    {
-      "symbol": "DUK",
-      "category": "stock",
-      "price": 126.66,
-      "usdTrend": true,
-      "usdGapPct": 0.67,
-      "spyTrend": true,
-      "spyGapPct": 7.9
-    },
-    {
-      "symbol": "DD",
-      "category": "stock",
-      "price": 151.58,
-      "usdTrend": true,
-      "usdGapPct": 4.71,
-      "spyTrend": true,
-      "spyGapPct": 12.16
-    },
-    {
-      "symbol": "ETN",
-      "category": "stock",
-      "price": 317.58,
-      "usdTrend": false,
-      "usdGapPct": -13.49,
-      "spyTrend": false,
-      "spyGapPct": -6.92
-    },
-    {
-      "symbol": "EBAY",
-      "category": "stock",
-      "price": 103.51,
-      "usdTrend": false,
-      "usdGapPct": -10.69,
-      "spyTrend": false,
-      "spyGapPct": -4.14
-    },
-    {
-      "symbol": "ECHO",
-      "category": "stock",
-      "price": 93.72,
-      "usdTrend": true,
-      "usdGapPct": 0.12,
-      "spyTrend": true,
-      "spyGapPct": 7.45
-    },
-    {
-      "symbol": "ECL",
-      "category": "stock",
-      "price": 302.05,
-      "usdTrend": true,
-      "usdGapPct": 1.21,
-      "spyTrend": true,
-      "spyGapPct": 8.51
-    },
-    {
-      "symbol": "EIX",
-      "category": "stock",
-      "price": 62.88,
-      "usdTrend": true,
-      "usdGapPct": 5.51,
-      "spyTrend": true,
-      "spyGapPct": 13.05
-    },
-    {
-      "symbol": "EW",
-      "category": "stock",
-      "price": 105.505,
-      "usdTrend": true,
-      "usdGapPct": 8.24,
-      "spyTrend": true,
-      "spyGapPct": 15.87
-    },
-    {
-      "symbol": "ELV",
-      "category": "stock",
-      "price": 364.955,
-      "usdTrend": false,
-      "usdGapPct": -11.15,
-      "spyTrend": false,
-      "spyGapPct": -4.58
-    },
-    {
-      "symbol": "EME",
-      "category": "stock",
-      "price": 638.825,
-      "usdTrend": false,
-      "usdGapPct": -6.46,
-      "spyTrend": true,
-      "spyGapPct": 0.54
-    },
-    {
-      "symbol": "EMR",
-      "category": "stock",
-      "price": 154.48,
-      "usdTrend": false,
-      "usdGapPct": -5.04,
-      "spyTrend": true,
-      "spyGapPct": 1.92
-    },
-    {
-      "symbol": "ETR",
-      "category": "stock",
-      "price": 100.435,
-      "usdTrend": false,
-      "usdGapPct": -6.27,
-      "spyTrend": true,
-      "spyGapPct": 0.55
-    },
-    {
-      "symbol": "EOG",
-      "category": "stock",
-      "price": 138.53,
-      "usdTrend": false,
-      "usdGapPct": -8.97,
-      "spyTrend": false,
-      "spyGapPct": -2.29
-    },
-    {
-      "symbol": "EQT",
-      "category": "stock",
-      "price": 48.63,
-      "usdTrend": false,
-      "usdGapPct": -6.99,
-      "spyTrend": false,
-      "spyGapPct": -0.12
-    },
-    {
-      "symbol": "EFX",
-      "category": "stock",
-      "price": 171.54,
-      "usdTrend": false,
-      "usdGapPct": -1.67,
-      "spyTrend": true,
-      "spyGapPct": 5.35
-    },
-    {
-      "symbol": "EQIX",
-      "category": "stock",
-      "price": 978.37,
-      "usdTrend": false,
-      "usdGapPct": -3.17,
-      "spyTrend": true,
-      "spyGapPct": 3.92
-    },
-    {
-      "symbol": "ERIE",
-      "category": "stock",
-      "price": 263.68,
-      "usdTrend": true,
-      "usdGapPct": 1.77,
-      "spyTrend": true,
-      "spyGapPct": 8.99
-    },
-    {
-      "symbol": "ESS",
-      "category": "stock",
-      "price": 273.74,
-      "usdTrend": true,
-      "usdGapPct": 0.63,
-      "spyTrend": true,
-      "spyGapPct": 7.96
-    },
-    {
-      "symbol": "EL",
-      "category": "stock",
-      "price": 108.575,
-      "usdTrend": true,
-      "usdGapPct": 1.56,
-      "spyTrend": true,
-      "spyGapPct": 8.89
-    },
-    {
-      "symbol": "EG",
-      "category": "stock",
-      "price": 388.35,
-      "usdTrend": false,
-      "usdGapPct": -4.09,
-      "spyTrend": true,
-      "spyGapPct": 2.79
-    },
-    {
-      "symbol": "EVRG",
-      "category": "stock",
-      "price": 81.33,
-      "usdTrend": false,
-      "usdGapPct": -4.46,
-      "spyTrend": true,
-      "spyGapPct": 2.44
-    },
-    {
-      "symbol": "P",
-      "category": "stock",
-      "price": 107.22,
-      "usdTrend": false,
-      "usdGapPct": -10.17,
-      "spyTrend": false,
-      "spyGapPct": -3.25
-    },
-    {
-      "symbol": "ES",
-      "category": "stock",
-      "price": 68.63,
-      "usdTrend": false,
-      "usdGapPct": -0.75,
-      "spyTrend": true,
-      "spyGapPct": 6.38
-    },
-    {
-      "symbol": "EXC",
-      "category": "stock",
-      "price": 43.265,
-      "usdTrend": false,
-      "usdGapPct": -3.16,
-      "spyTrend": true,
-      "spyGapPct": 3.83
-    },
-    {
-      "symbol": "EXE",
-      "category": "stock",
-      "price": 81.73,
-      "usdTrend": false,
-      "usdGapPct": -6.94,
-      "spyTrend": false,
-      "spyGapPct": -0.05
-    },
-    {
-      "symbol": "EXPE",
-      "category": "stock",
-      "price": 240.86,
-      "usdTrend": false,
-      "usdGapPct": -9.44,
-      "spyTrend": false,
-      "spyGapPct": -2.69
-    },
-    {
-      "symbol": "EXPD",
-      "category": "stock",
-      "price": 199.43,
-      "usdTrend": true,
-      "usdGapPct": 1.28,
-      "spyTrend": true,
-      "spyGapPct": 8.64
-    },
-    {
-      "symbol": "EXR",
-      "category": "stock",
-      "price": 155.56,
-      "usdTrend": true,
-      "usdGapPct": 3.37,
-      "spyTrend": true,
-      "spyGapPct": 10.73
-    },
-    {
-      "symbol": "XOM",
-      "category": "stock",
-      "price": 151.23,
-      "usdTrend": false,
-      "usdGapPct": -10.38,
-      "spyTrend": false,
-      "spyGapPct": -3.75
-    },
-    {
-      "symbol": "FFIV",
-      "category": "stock",
-      "price": 394.32,
-      "usdTrend": true,
-      "usdGapPct": 2.94,
-      "spyTrend": true,
-      "spyGapPct": 10.79
-    },
-    {
-      "symbol": "FDS",
-      "category": "stock",
-      "price": 300.09,
-      "usdTrend": false,
-      "usdGapPct": -4.95,
-      "spyTrend": true,
-      "spyGapPct": 1.89
-    },
-    {
-      "symbol": "FICO",
-      "category": "stock",
-      "price": 622.8,
-      "usdTrend": false,
-      "usdGapPct": -12.02,
-      "spyTrend": false,
-      "spyGapPct": -5.52
-    },
-    {
-      "symbol": "FAST",
-      "category": "stock",
-      "price": 51.84,
-      "usdTrend": false,
-      "usdGapPct": -1.36,
-      "spyTrend": true,
-      "spyGapPct": 5.8
-    },
-    {
-      "symbol": "FRT",
-      "category": "stock",
-      "price": 110.12,
-      "usdTrend": false,
-      "usdGapPct": -0.05,
-      "spyTrend": true,
-      "spyGapPct": 7.18
-    },
-    {
-      "symbol": "FDX",
-      "category": "stock",
-      "price": 294.17,
-      "usdTrend": false,
-      "usdGapPct": -4.4,
-      "spyTrend": true,
-      "spyGapPct": 2.52
-    },
-    {
-      "symbol": "FDXF",
-      "category": "stock",
-      "price": 119.13,
-      "usdTrend": false,
-      "usdGapPct": -0.96,
-      "spyTrend": true,
-      "spyGapPct": 6.15
-    },
-    {
-      "symbol": "FERG",
-      "category": "stock",
-      "price": 241.47,
-      "usdTrend": true,
-      "usdGapPct": 0,
-      "spyTrend": true,
-      "spyGapPct": 7.16
-    },
-    {
-      "symbol": "FIS",
-      "category": "stock",
-      "price": 22.98,
-      "usdTrend": false,
-      "usdGapPct": -26.32,
-      "spyTrend": false,
-      "spyGapPct": -20.65
-    },
-    {
-      "symbol": "FITB",
-      "category": "stock",
-      "price": 45.66,
-      "usdTrend": false,
-      "usdGapPct": -11.67,
-      "spyTrend": false,
-      "spyGapPct": -5.19
-    },
-    {
-      "symbol": "FSLR",
-      "category": "stock",
-      "price": 143.37,
-      "usdTrend": false,
-      "usdGapPct": -14.5,
-      "spyTrend": false,
-      "spyGapPct": -8.05
-    },
-    {
-      "symbol": "FE",
-      "category": "stock",
-      "price": 44.35,
-      "usdTrend": false,
-      "usdGapPct": -4.26,
-      "spyTrend": true,
-      "spyGapPct": 2.68
-    },
-    {
-      "symbol": "FISV",
-      "category": "stock",
-      "price": 48.445,
-      "usdTrend": false,
-      "usdGapPct": -9.67,
-      "spyTrend": false,
-      "spyGapPct": -3.26
-    },
-    {
-      "symbol": "FLEX",
-      "category": "stock",
-      "price": 71.59,
-      "usdTrend": false,
-      "usdGapPct": -15.27,
-      "spyTrend": false,
-      "spyGapPct": -8.67
-    },
-    {
-      "symbol": "F",
-      "category": "stock",
-      "price": 11.58,
-      "usdTrend": false,
-      "usdGapPct": -3.41,
-      "spyTrend": true,
-      "spyGapPct": 3.68
-    },
-    {
-      "symbol": "FTNT",
-      "category": "stock",
-      "price": 168.39,
-      "usdTrend": true,
-      "usdGapPct": 7.69,
-      "spyTrend": true,
-      "spyGapPct": 15.81
-    },
-    {
-      "symbol": "FTV",
-      "category": "stock",
-      "price": 62.84,
-      "usdTrend": false,
-      "usdGapPct": -1.06,
-      "spyTrend": true,
-      "spyGapPct": 6.02
-    },
-    {
-      "symbol": "FOXA",
-      "category": "stock",
-      "price": 69.59,
-      "usdTrend": true,
-      "usdGapPct": 5.61,
-      "spyTrend": true,
-      "spyGapPct": 13.24
-    },
-    {
-      "symbol": "FOX",
-      "category": "stock",
-      "price": 62.33,
-      "usdTrend": true,
-      "usdGapPct": 5.89,
-      "spyTrend": true,
-      "spyGapPct": 13.53
-    },
-    {
-      "symbol": "BEN",
-      "category": "stock",
-      "price": 30.46,
-      "usdTrend": false,
-      "usdGapPct": -7.79,
-      "spyTrend": false,
-      "spyGapPct": -1.12
-    },
-    {
-      "symbol": "FCX",
-      "category": "stock",
-      "price": 48.76,
-      "usdTrend": false,
-      "usdGapPct": -19.83,
-      "spyTrend": false,
-      "spyGapPct": -13.64
-    },
-    {
-      "symbol": "GRMN",
-      "category": "stock",
-      "price": 275.76,
-      "usdTrend": false,
-      "usdGapPct": -2.44,
-      "spyTrend": true,
-      "spyGapPct": 4.68
-    },
-    {
-      "symbol": "IT",
-      "category": "stock",
-      "price": 176.005,
-      "usdTrend": false,
-      "usdGapPct": -10.43,
-      "spyTrend": false,
-      "spyGapPct": -3.75
-    },
-    {
-      "symbol": "GE",
-      "category": "stock",
-      "price": 338.5,
-      "usdTrend": true,
-      "usdGapPct": 6.24,
-      "spyTrend": true,
-      "spyGapPct": 13.89
-    },
-    {
-      "symbol": "GEHC",
-      "category": "stock",
-      "price": 76.54,
-      "usdTrend": false,
-      "usdGapPct": -0.58,
-      "spyTrend": true,
-      "spyGapPct": 6.45
-    },
-    {
-      "symbol": "GEV",
-      "category": "stock",
-      "price": 703.76,
-      "usdTrend": false,
-      "usdGapPct": -16.35,
-      "spyTrend": false,
-      "spyGapPct": -9.97
-    },
-    {
-      "symbol": "GEN",
-      "category": "stock",
-      "price": 30.995,
-      "usdTrend": true,
-      "usdGapPct": 11.1,
-      "spyTrend": true,
-      "spyGapPct": 18.85
-    },
-    {
-      "symbol": "GNRC",
-      "category": "stock",
-      "price": 204.12,
-      "usdTrend": true,
-      "usdGapPct": 0.05,
-      "spyTrend": true,
-      "spyGapPct": 7.34
-    },
-    {
-      "symbol": "GD",
-      "category": "stock",
-      "price": 373.07,
-      "usdTrend": true,
-      "usdGapPct": 5.04,
-      "spyTrend": true,
-      "spyGapPct": 12.62
-    },
-    {
-      "symbol": "GIS",
-      "category": "stock",
-      "price": 31.42,
-      "usdTrend": false,
-      "usdGapPct": -6.86,
-      "spyTrend": false,
-      "spyGapPct": -0.12
-    },
-    {
-      "symbol": "GM",
-      "category": "stock",
-      "price": 83.155,
-      "usdTrend": false,
-      "usdGapPct": -0.27,
-      "spyTrend": true,
-      "spyGapPct": 6.98
-    },
-    {
-      "symbol": "GPC",
-      "category": "stock",
-      "price": 118.21,
-      "usdTrend": false,
-      "usdGapPct": -5.22,
-      "spyTrend": true,
-      "spyGapPct": 1.73
-    },
-    {
-      "symbol": "GILD",
-      "category": "stock",
-      "price": 159.63,
-      "usdTrend": false,
-      "usdGapPct": -2.57,
-      "spyTrend": true,
-      "spyGapPct": 4.39
-    },
-    {
-      "symbol": "GPN",
-      "category": "stock",
-      "price": 86.295,
-      "usdTrend": false,
-      "usdGapPct": -3.26,
-      "spyTrend": true,
-      "spyGapPct": 3.69
-    },
-    {
-      "symbol": "GL",
-      "category": "stock",
-      "price": 143.315,
-      "usdTrend": false,
-      "usdGapPct": -10.22,
-      "spyTrend": false,
-      "spyGapPct": -3.59
-    },
-    {
-      "symbol": "GDDY",
-      "category": "stock",
-      "price": 102.11,
-      "usdTrend": false,
-      "usdGapPct": -3.95,
-      "spyTrend": true,
-      "spyGapPct": 3.09
-    },
-    {
-      "symbol": "GS",
-      "category": "stock",
-      "price": 779.17,
-      "usdTrend": false,
-      "usdGapPct": -10.5,
-      "spyTrend": false,
-      "spyGapPct": -3.86
-    },
-    {
-      "symbol": "HAL",
-      "category": "stock",
-      "price": 26.77,
-      "usdTrend": false,
-      "usdGapPct": -17.99,
-      "spyTrend": false,
-      "spyGapPct": -11.93
-    },
-    {
-      "symbol": "HIG",
-      "category": "stock",
-      "price": 124.63,
-      "usdTrend": false,
-      "usdGapPct": -7.13,
-      "spyTrend": false,
-      "spyGapPct": -0.39
-    },
-    {
-      "symbol": "HAS",
-      "category": "stock",
-      "price": 117.73,
-      "usdTrend": true,
-      "usdGapPct": 5.76,
-      "spyTrend": true,
-      "spyGapPct": 13.32
-    },
-    {
-      "symbol": "HCA",
-      "category": "stock",
-      "price": 479.49,
-      "usdTrend": true,
-      "usdGapPct": 1.37,
-      "spyTrend": true,
-      "spyGapPct": 8.69
-    },
-    {
-      "symbol": "DOC",
-      "category": "stock",
-      "price": 20,
-      "usdTrend": true,
-      "usdGapPct": 1.98,
-      "spyTrend": true,
-      "spyGapPct": 9.34
-    },
-    {
-      "symbol": "HSIC",
-      "category": "stock",
-      "price": 85.41,
-      "usdTrend": false,
-      "usdGapPct": -0.1,
-      "spyTrend": true,
-      "spyGapPct": 7.17
-    },
-    {
-      "symbol": "HSY",
-      "category": "stock",
-      "price": 178.35,
-      "usdTrend": true,
-      "usdGapPct": 3.83,
-      "spyTrend": true,
-      "spyGapPct": 11.29
-    },
-    {
-      "symbol": "HPE",
-      "category": "stock",
-      "price": 41.435,
-      "usdTrend": false,
-      "usdGapPct": -22.03,
-      "spyTrend": false,
-      "spyGapPct": -15.95
-    },
-    {
-      "symbol": "HLT",
-      "category": "stock",
-      "price": 360.58,
-      "usdTrend": true,
-      "usdGapPct": 0.94,
-      "spyTrend": true,
-      "spyGapPct": 8.19
-    },
-    {
-      "symbol": "HD",
-      "category": "stock",
-      "price": 339.69,
-      "usdTrend": true,
-      "usdGapPct": 2.67,
-      "spyTrend": true,
-      "spyGapPct": 9.97
-    },
-    {
-      "symbol": "HONA",
-      "category": "stock",
-      "price": 162.2,
-      "usdTrend": true,
-      "usdGapPct": 0.51,
-      "spyTrend": true,
-      "spyGapPct": 7.84
-    },
-    {
-      "symbol": "HON",
-      "category": "stock",
-      "price": 224.18,
-      "usdTrend": true,
-      "usdGapPct": 1.53,
-      "spyTrend": true,
-      "spyGapPct": 8.86
-    },
-    {
-      "symbol": "HRL",
-      "category": "stock",
-      "price": 18.815,
-      "usdTrend": false,
-      "usdGapPct": -10.9,
-      "spyTrend": false,
-      "spyGapPct": -4.48
-    },
-    {
-      "symbol": "HST",
-      "category": "stock",
-      "price": 24.48,
-      "usdTrend": false,
-      "usdGapPct": -1.04,
-      "spyTrend": true,
-      "spyGapPct": 6.1
-    },
-    {
-      "symbol": "HWM",
-      "category": "stock",
-      "price": 237.65,
-      "usdTrend": true,
-      "usdGapPct": 9.65,
-      "spyTrend": true,
-      "spyGapPct": 17.61
-    },
-    {
-      "symbol": "HPQ",
-      "category": "stock",
-      "price": 27.52,
-      "usdTrend": false,
-      "usdGapPct": -9.51,
-      "spyTrend": false,
-      "spyGapPct": -2.84
-    },
-    {
-      "symbol": "HUBB",
-      "category": "stock",
-      "price": 423.83,
-      "usdTrend": false,
-      "usdGapPct": -4.84,
-      "spyTrend": true,
-      "spyGapPct": 2.21
-    },
-    {
-      "symbol": "HUM",
-      "category": "stock",
-      "price": 408.73,
-      "usdTrend": false,
-      "usdGapPct": -2.25,
-      "spyTrend": true,
-      "spyGapPct": 4.9
-    },
-    {
-      "symbol": "HBAN",
-      "category": "stock",
-      "price": 12.79,
-      "usdTrend": false,
-      "usdGapPct": -15.7,
-      "spyTrend": false,
-      "spyGapPct": -9.46
-    },
-    {
-      "symbol": "HII",
-      "category": "stock",
-      "price": 305.94,
-      "usdTrend": true,
-      "usdGapPct": 5.23,
-      "spyTrend": true,
-      "spyGapPct": 12.78
-    },
-    {
-      "symbol": "IBM",
-      "category": "stock",
-      "price": 270.78,
-      "usdTrend": true,
-      "usdGapPct": 10.33,
-      "spyTrend": true,
-      "spyGapPct": 18.28
-    },
-    {
-      "symbol": "IEX",
-      "category": "stock",
-      "price": 224.46,
-      "usdTrend": false,
-      "usdGapPct": -3.69,
-      "spyTrend": true,
-      "spyGapPct": 3.37
-    },
-    {
-      "symbol": "IDXX",
-      "category": "stock",
-      "price": 692.815,
-      "usdTrend": true,
-      "usdGapPct": 9.18,
-      "spyTrend": true,
-      "spyGapPct": 16.77
-    },
-    {
-      "symbol": "ITW",
-      "category": "stock",
-      "price": 271.105,
-      "usdTrend": false,
-      "usdGapPct": -2.71,
-      "spyTrend": true,
-      "spyGapPct": 4.34
-    },
-    {
-      "symbol": "ILMN",
-      "category": "stock",
-      "price": 200.93,
-      "usdTrend": false,
-      "usdGapPct": -15.01,
-      "spyTrend": false,
-      "spyGapPct": -8.48
-    },
-    {
-      "symbol": "INCY",
-      "category": "stock",
-      "price": 123.465,
-      "usdTrend": true,
-      "usdGapPct": 5.36,
-      "spyTrend": true,
-      "spyGapPct": 12.99
-    },
-    {
-      "symbol": "IR",
-      "category": "stock",
-      "price": 82.675,
-      "usdTrend": true,
-      "usdGapPct": 1.24,
-      "spyTrend": true,
-      "spyGapPct": 8.52
-    },
-    {
-      "symbol": "PODD",
-      "category": "stock",
-      "price": 137.265,
-      "usdTrend": false,
-      "usdGapPct": -3.44,
-      "spyTrend": true,
-      "spyGapPct": 3.64
-    },
-    {
-      "symbol": "INTC",
-      "category": "stock",
-      "price": 51.825,
-      "usdTrend": false,
-      "usdGapPct": -30.22,
-      "spyTrend": false,
-      "spyGapPct": -24.58
-    },
-    {
-      "symbol": "IBKR",
-      "category": "stock",
-      "price": 77.95,
-      "usdTrend": false,
-      "usdGapPct": -2.79,
-      "spyTrend": true,
-      "spyGapPct": 4.46
-    },
-    {
-      "symbol": "ICE",
-      "category": "stock",
-      "price": 177.4,
-      "usdTrend": true,
-      "usdGapPct": 5.27,
-      "spyTrend": true,
-      "spyGapPct": 12.79
-    },
-    {
-      "symbol": "IFF",
-      "category": "stock",
-      "price": 81.085,
-      "usdTrend": false,
-      "usdGapPct": -5.68,
-      "spyTrend": true,
-      "spyGapPct": 1.28
-    },
-    {
-      "symbol": "IP",
-      "category": "stock",
-      "price": 30.58,
-      "usdTrend": false,
-      "usdGapPct": -7.24,
-      "spyTrend": false,
-      "spyGapPct": -0.4
-    },
-    {
-      "symbol": "INTU",
-      "category": "stock",
-      "price": 276.125,
-      "usdTrend": false,
-      "usdGapPct": -11.36,
-      "spyTrend": false,
-      "spyGapPct": -4.76
-    },
-    {
-      "symbol": "ISRG",
-      "category": "stock",
-      "price": 410.385,
-      "usdTrend": false,
-      "usdGapPct": -4.51,
-      "spyTrend": true,
-      "spyGapPct": 2.49
-    },
-    {
-      "symbol": "IVZ",
-      "category": "stock",
-      "price": 26.66,
-      "usdTrend": false,
-      "usdGapPct": -7.19,
-      "spyTrend": false,
-      "spyGapPct": -0.38
-    },
-    {
-      "symbol": "INVH",
-      "category": "stock",
-      "price": 27.39,
-      "usdTrend": true,
-      "usdGapPct": 1.52,
-      "spyTrend": true,
-      "spyGapPct": 8.9
-    },
-    {
-      "symbol": "IQV",
-      "category": "stock",
-      "price": 256.57,
-      "usdTrend": false,
-      "usdGapPct": -2.67,
-      "spyTrend": true,
-      "spyGapPct": 4.48
-    },
-    {
-      "symbol": "IRM",
-      "category": "stock",
-      "price": 101.925,
-      "usdTrend": false,
-      "usdGapPct": -7.98,
-      "spyTrend": false,
-      "spyGapPct": -1.16
-    },
-    {
-      "symbol": "JBHT",
-      "category": "stock",
-      "price": 215.325,
-      "usdTrend": false,
-      "usdGapPct": -5.51,
-      "spyTrend": true,
-      "spyGapPct": 1.39
-    },
-    {
-      "symbol": "JBL",
-      "category": "stock",
-      "price": 233.59,
-      "usdTrend": false,
-      "usdGapPct": -11.73,
-      "spyTrend": false,
-      "spyGapPct": -5.04
-    },
-    {
-      "symbol": "JKHY",
-      "category": "stock",
-      "price": 153.365,
-      "usdTrend": false,
-      "usdGapPct": -6.95,
-      "spyTrend": false,
-      "spyGapPct": -0.3
-    },
-    {
-      "symbol": "J",
-      "category": "stock",
-      "price": 147.74,
-      "usdTrend": false,
-      "usdGapPct": -0.98,
-      "spyTrend": true,
-      "spyGapPct": 6.17
-    },
-    {
-      "symbol": "JNJ",
-      "category": "stock",
-      "price": 259.565,
-      "usdTrend": false,
-      "usdGapPct": -2.94,
-      "spyTrend": true,
-      "spyGapPct": 4.1
-    },
-    {
-      "symbol": "JCI",
-      "category": "stock",
-      "price": 133.89,
-      "usdTrend": false,
-      "usdGapPct": -7.51,
-      "spyTrend": false,
-      "spyGapPct": -0.62
-    },
-    {
-      "symbol": "JPM",
-      "category": "stock",
-      "price": 294.045,
-      "usdTrend": false,
-      "usdGapPct": -10.89,
-      "spyTrend": false,
-      "spyGapPct": -4.32
-    },
-    {
-      "symbol": "KDP",
-      "category": "stock",
-      "price": 32.97,
-      "usdTrend": false,
-      "usdGapPct": -4.68,
-      "spyTrend": true,
-      "spyGapPct": 2.22
-    },
-    {
-      "symbol": "KEY",
-      "category": "stock",
-      "price": 17.59,
-      "usdTrend": false,
-      "usdGapPct": -13.62,
-      "spyTrend": false,
-      "spyGapPct": -7.26
-    },
-    {
-      "symbol": "KEYS",
-      "category": "stock",
-      "price": 303.43,
-      "usdTrend": false,
-      "usdGapPct": -3.46,
-      "spyTrend": true,
-      "spyGapPct": 3.87
-    },
-    {
-      "symbol": "KMB",
-      "category": "stock",
-      "price": 104.46,
-      "usdTrend": false,
-      "usdGapPct": -1.66,
-      "spyTrend": true,
-      "spyGapPct": 5.45
-    },
-    {
-      "symbol": "KIM",
-      "category": "stock",
-      "price": 24.86,
-      "usdTrend": true,
-      "usdGapPct": 1.95,
-      "spyTrend": true,
-      "spyGapPct": 9.24
-    },
-    {
-      "symbol": "KMI",
-      "category": "stock",
-      "price": 31.035,
-      "usdTrend": false,
-      "usdGapPct": -4.19,
-      "spyTrend": true,
-      "spyGapPct": 2.85
-    },
-    {
-      "symbol": "KKR",
-      "category": "stock",
-      "price": 87.16,
-      "usdTrend": false,
-      "usdGapPct": -6.44,
-      "spyTrend": true,
-      "spyGapPct": 0.36
-    },
-    {
-      "symbol": "KLAC",
-      "category": "stock",
-      "price": 135.3,
-      "usdTrend": false,
-      "usdGapPct": -14.04,
-      "spyTrend": false,
-      "spyGapPct": -7.48
-    },
-    {
-      "symbol": "KHC",
-      "category": "stock",
-      "price": 24.41,
-      "usdTrend": true,
-      "usdGapPct": 0.23,
-      "spyTrend": true,
-      "spyGapPct": 7.42
-    },
-    {
-      "symbol": "KR",
-      "category": "stock",
-      "price": 68.33,
-      "usdTrend": true,
-      "usdGapPct": 2.94,
-      "spyTrend": true,
-      "spyGapPct": 10.33
-    },
-    {
-      "symbol": "LHX",
-      "category": "stock",
-      "price": 266.225,
-      "usdTrend": true,
-      "usdGapPct": 3.25,
-      "spyTrend": true,
-      "spyGapPct": 10.7
-    },
-    {
-      "symbol": "LH",
-      "category": "stock",
-      "price": 375.4,
-      "usdTrend": true,
-      "usdGapPct": 6.48,
-      "spyTrend": true,
-      "spyGapPct": 14.04
-    },
-    {
-      "symbol": "LRCX",
-      "category": "stock",
-      "price": 174.525,
-      "usdTrend": false,
-      "usdGapPct": -26.48,
-      "spyTrend": false,
-      "spyGapPct": -20.71
-    },
-    {
-      "symbol": "LVS",
-      "category": "stock",
-      "price": 37.54,
-      "usdTrend": false,
-      "usdGapPct": -1.18,
-      "spyTrend": true,
-      "spyGapPct": 5.97
-    },
-    {
-      "symbol": "LDOS",
-      "category": "stock",
-      "price": 140.07,
-      "usdTrend": true,
-      "usdGapPct": 6.88,
-      "spyTrend": true,
-      "spyGapPct": 14.59
-    },
-    {
-      "symbol": "LEN",
-      "category": "stock",
-      "price": 72.89,
-      "usdTrend": false,
-      "usdGapPct": -10.75,
-      "spyTrend": false,
-      "spyGapPct": -4.27
-    },
-    {
-      "symbol": "LII",
-      "category": "stock",
-      "price": 354.97,
-      "usdTrend": true,
-      "usdGapPct": 0.36,
-      "spyTrend": true,
-      "spyGapPct": 7.71
-    },
-    {
-      "symbol": "LLY",
-      "category": "stock",
-      "price": 1362.77,
-      "usdTrend": true,
-      "usdGapPct": 2.18,
-      "spyTrend": true,
-      "spyGapPct": 9.47
-    },
-    {
-      "symbol": "LIN",
-      "category": "stock",
-      "price": 500.74,
-      "usdTrend": false,
-      "usdGapPct": -1.83,
-      "spyTrend": true,
-      "spyGapPct": 5.28
-    },
-    {
-      "symbol": "LYV",
-      "category": "stock",
-      "price": 193.61,
-      "usdTrend": true,
-      "usdGapPct": 8.33,
-      "spyTrend": true,
-      "spyGapPct": 16.11
-    },
-    {
-      "symbol": "LMT",
-      "category": "stock",
-      "price": 610.29,
-      "usdTrend": true,
-      "usdGapPct": 4.83,
-      "spyTrend": true,
-      "spyGapPct": 12.36
-    },
-    {
-      "symbol": "L",
-      "category": "stock",
-      "price": 103.54,
-      "usdTrend": false,
-      "usdGapPct": -5.65,
-      "spyTrend": true,
-      "spyGapPct": 1.23
-    },
-    {
-      "symbol": "LOW",
-      "category": "stock",
-      "price": 224.92,
-      "usdTrend": true,
-      "usdGapPct": 5.05,
-      "spyTrend": true,
-      "spyGapPct": 12.46
-    },
-    {
-      "symbol": "LULU",
-      "category": "stock",
-      "price": 93.59,
-      "usdTrend": false,
-      "usdGapPct": -8.39,
-      "spyTrend": false,
-      "spyGapPct": -1.76
-    },
-    {
-      "symbol": "LITE",
-      "category": "stock",
-      "price": 574.94,
-      "usdTrend": false,
-      "usdGapPct": -20.18,
-      "spyTrend": false,
-      "spyGapPct": -13.74
-    },
-    {
-      "symbol": "LYB",
-      "category": "stock",
-      "price": 46.69,
-      "usdTrend": false,
-      "usdGapPct": -22.41,
-      "spyTrend": false,
-      "spyGapPct": -16.61
-    },
-    {
-      "symbol": "MTB",
-      "category": "stock",
-      "price": 188.08,
-      "usdTrend": false,
-      "usdGapPct": -12.8,
-      "spyTrend": false,
-      "spyGapPct": -6.37
-    },
-    {
-      "symbol": "MPC",
-      "category": "stock",
-      "price": 344.225,
-      "usdTrend": false,
-      "usdGapPct": -16.48,
-      "spyTrend": false,
-      "spyGapPct": -10.14
-    },
-    {
-      "symbol": "MAR",
-      "category": "stock",
-      "price": 409.36,
-      "usdTrend": true,
-      "usdGapPct": 1.18,
-      "spyTrend": true,
-      "spyGapPct": 8.43
-    },
-    {
-      "symbol": "MRSH",
-      "category": "stock",
-      "price": 208.16,
-      "usdTrend": true,
-      "usdGapPct": 4.33,
-      "spyTrend": true,
-      "spyGapPct": 11.75
-    },
-    {
-      "symbol": "MLM",
-      "category": "stock",
-      "price": 560,
-      "usdTrend": true,
-      "usdGapPct": 8.11,
-      "spyTrend": true,
-      "spyGapPct": 15.88
-    },
-    {
-      "symbol": "MRVL",
-      "category": "stock",
-      "price": 147.5,
-      "usdTrend": false,
-      "usdGapPct": -22.9,
-      "spyTrend": false,
-      "spyGapPct": -16.67
-    },
-    {
-      "symbol": "MAS",
-      "category": "stock",
-      "price": 80.32,
-      "usdTrend": true,
-      "usdGapPct": 0.58,
-      "spyTrend": true,
-      "spyGapPct": 7.71
-    },
-    {
-      "symbol": "MA",
-      "category": "stock",
-      "price": 656.63,
-      "usdTrend": true,
-      "usdGapPct": 3.39,
-      "spyTrend": true,
-      "spyGapPct": 10.81
-    },
-    {
-      "symbol": "MKC",
-      "category": "stock",
-      "price": 48.69,
-      "usdTrend": true,
-      "usdGapPct": 2.94,
-      "spyTrend": true,
-      "spyGapPct": 10.39
-    },
-    {
-      "symbol": "MCD",
-      "category": "stock",
-      "price": 287.635,
-      "usdTrend": true,
-      "usdGapPct": 9.35,
-      "spyTrend": true,
-      "spyGapPct": 17.11
-    },
-    {
-      "symbol": "MCK",
-      "category": "stock",
-      "price": 1054.465,
-      "usdTrend": true,
-      "usdGapPct": 2.61,
-      "spyTrend": true,
-      "spyGapPct": 9.95
-    },
-    {
-      "symbol": "MDT",
-      "category": "stock",
-      "price": 93.35,
-      "usdTrend": false,
-      "usdGapPct": -2.52,
-      "spyTrend": true,
-      "spyGapPct": 4.54
-    },
-    {
-      "symbol": "MRK",
-      "category": "stock",
-      "price": 139.01,
-      "usdTrend": false,
-      "usdGapPct": -3.25,
-      "spyTrend": true,
-      "spyGapPct": 3.85
-    },
-    {
-      "symbol": "META",
-      "category": "stock",
-      "price": 659.07,
-      "usdTrend": true,
-      "usdGapPct": 0.69,
-      "spyTrend": true,
-      "spyGapPct": 8.19
-    },
-    {
-      "symbol": "MET",
-      "category": "stock",
-      "price": 88.04,
-      "usdTrend": false,
-      "usdGapPct": -11.56,
-      "spyTrend": false,
-      "spyGapPct": -5.08
-    },
-    {
-      "symbol": "MTD",
-      "category": "stock",
-      "price": 1664.07,
-      "usdTrend": false,
-      "usdGapPct": -0.32,
-      "spyTrend": true,
-      "spyGapPct": 6.88
-    },
-    {
-      "symbol": "MGM",
-      "category": "stock",
-      "price": 32.87,
-      "usdTrend": true,
-      "usdGapPct": 4.23,
-      "spyTrend": true,
-      "spyGapPct": 11.64
-    },
-    {
-      "symbol": "MCHP",
-      "category": "stock",
-      "price": 56.66,
-      "usdTrend": false,
-      "usdGapPct": -16.97,
-      "spyTrend": false,
-      "spyGapPct": -10.62
-    },
-    {
-      "symbol": "MU",
-      "category": "stock",
-      "price": 739.78,
-      "usdTrend": false,
-      "usdGapPct": -9.67,
-      "spyTrend": false,
-      "spyGapPct": -2.65
-    },
-    {
-      "symbol": "MSFT",
-      "category": "stock",
-      "price": 428.23,
-      "usdTrend": false,
-      "usdGapPct": -16.21,
-      "spyTrend": false,
-      "spyGapPct": -9.98
-    },
-    {
-      "symbol": "MAA",
-      "category": "stock",
-      "price": 117.5,
-      "usdTrend": true,
-      "usdGapPct": 0.37,
-      "spyTrend": true,
-      "spyGapPct": 7.7
-    },
-    {
-      "symbol": "MRNA",
-      "category": "stock",
-      "price": 227.19,
-      "usdTrend": true,
-      "usdGapPct": 0.59,
+      "usdGapPct": -0.43,
       "spyTrend": true,
       "spyGapPct": 7.85
     },
     {
+      "symbol": "AOS",
+      "category": "stock",
+      "price": 60.92,
+      "usdTrend": false,
+      "usdGapPct": -2.93,
+      "spyTrend": true,
+      "spyGapPct": 5.15
+    },
+    {
+      "symbol": "ABT",
+      "category": "stock",
+      "price": 103.445,
+      "usdTrend": false,
+      "usdGapPct": -1.56,
+      "spyTrend": true,
+      "spyGapPct": 6.73
+    },
+    {
+      "symbol": "ABBV",
+      "category": "stock",
+      "price": 280.48,
+      "usdTrend": false,
+      "usdGapPct": -2.27,
+      "spyTrend": true,
+      "spyGapPct": 5.95
+    },
+    {
+      "symbol": "ACN",
+      "category": "stock",
+      "price": 227.85,
+      "usdTrend": false,
+      "usdGapPct": -4.15,
+      "spyTrend": true,
+      "spyGapPct": 3.9
+    },
+    {
+      "symbol": "ADBE",
+      "category": "stock",
+      "price": 198.11,
+      "usdTrend": false,
+      "usdGapPct": -16.18,
+      "spyTrend": false,
+      "spyGapPct": -8.95
+    },
+    {
+      "symbol": "AMD",
+      "category": "stock",
+      "price": 415.785,
+      "usdTrend": false,
+      "usdGapPct": -18.01,
+      "spyTrend": false,
+      "spyGapPct": -10.73
+    },
+    {
+      "symbol": "AFL",
+      "category": "stock",
+      "price": 111.51,
+      "usdTrend": false,
+      "usdGapPct": -8.76,
+      "spyTrend": false,
+      "spyGapPct": -1.1
+    },
+    {
+      "symbol": "A",
+      "category": "stock",
+      "price": 175.59,
+      "usdTrend": false,
+      "usdGapPct": -0.26,
+      "spyTrend": true,
+      "spyGapPct": 8.13
+    },
+    {
+      "symbol": "APD",
+      "category": "stock",
+      "price": 283.34,
+      "usdTrend": false,
+      "usdGapPct": -7.1,
+      "spyTrend": true,
+      "spyGapPct": 0.72
+    },
+    {
+      "symbol": "ABNB",
+      "category": "stock",
+      "price": 180.04,
+      "usdTrend": true,
+      "usdGapPct": 2.45,
+      "spyTrend": true,
+      "spyGapPct": 11.01
+    },
+    {
+      "symbol": "AKAM",
+      "category": "stock",
+      "price": 108.97,
+      "usdTrend": true,
+      "usdGapPct": 15.02,
+      "spyTrend": true,
+      "spyGapPct": 24.73
+    },
+    {
+      "symbol": "ALB",
+      "category": "stock",
+      "price": 76.78,
+      "usdTrend": false,
+      "usdGapPct": -15.7,
+      "spyTrend": false,
+      "spyGapPct": -8.34
+    },
+    {
+      "symbol": "ALGN",
+      "category": "stock",
+      "price": 140.8,
+      "usdTrend": false,
+      "usdGapPct": -9.32,
+      "spyTrend": false,
+      "spyGapPct": -1.72
+    },
+    {
+      "symbol": "ALLE",
+      "category": "stock",
+      "price": 178.86,
+      "usdTrend": true,
+      "usdGapPct": 0.03,
+      "spyTrend": true,
+      "spyGapPct": 8.3
+    },
+    {
+      "symbol": "LNT",
+      "category": "stock",
+      "price": 69.15,
+      "usdTrend": false,
+      "usdGapPct": -2.21,
+      "spyTrend": true,
+      "spyGapPct": 5.98
+    },
+    {
+      "symbol": "ALL",
+      "category": "stock",
+      "price": 246.74,
+      "usdTrend": false,
+      "usdGapPct": -3.57,
+      "spyTrend": true,
+      "spyGapPct": 4.47
+    },
+    {
+      "symbol": "GOOGL",
+      "category": "stock",
+      "price": 262.49,
+      "usdTrend": false,
+      "usdGapPct": -13.52,
+      "spyTrend": false,
+      "spyGapPct": -5.97
+    },
+    {
+      "symbol": "GOOG",
+      "category": "stock",
+      "price": 259.03,
+      "usdTrend": false,
+      "usdGapPct": -13.81,
+      "spyTrend": false,
+      "spyGapPct": -6.29
+    },
+    {
+      "symbol": "MO",
+      "category": "stock",
+      "price": 73.635,
+      "usdTrend": false,
+      "usdGapPct": -2.31,
+      "spyTrend": true,
+      "spyGapPct": 5.88
+    },
+    {
+      "symbol": "AMZN",
+      "category": "stock",
+      "price": 250.92,
+      "usdTrend": false,
+      "usdGapPct": -2.19,
+      "spyTrend": true,
+      "spyGapPct": 6.1
+    },
+    {
+      "symbol": "AMCR",
+      "category": "stock",
+      "price": 40.58,
+      "usdTrend": false,
+      "usdGapPct": -8.53,
+      "spyTrend": false,
+      "spyGapPct": -0.78
+    },
+    {
+      "symbol": "AEE",
+      "category": "stock",
+      "price": 104.45,
+      "usdTrend": false,
+      "usdGapPct": -4.74,
+      "spyTrend": true,
+      "spyGapPct": 3.24
+    },
+    {
+      "symbol": "AEP",
+      "category": "stock",
+      "price": 121.02,
+      "usdTrend": false,
+      "usdGapPct": -4.66,
+      "spyTrend": true,
+      "spyGapPct": 3.41
+    },
+    {
+      "symbol": "AXP",
+      "category": "stock",
+      "price": 289.6,
+      "usdTrend": false,
+      "usdGapPct": -7.92,
+      "spyTrend": false,
+      "spyGapPct": -0.11
+    },
+    {
+      "symbol": "AIG",
+      "category": "stock",
+      "price": 72.83,
+      "usdTrend": false,
+      "usdGapPct": -8.84,
+      "spyTrend": false,
+      "spyGapPct": -1.12
+    },
+    {
+      "symbol": "AMT",
+      "category": "stock",
+      "price": 191.55,
+      "usdTrend": true,
+      "usdGapPct": 4.02,
+      "spyTrend": true,
+      "spyGapPct": 12.76
+    },
+    {
+      "symbol": "AWK",
+      "category": "stock",
+      "price": 155.26,
+      "usdTrend": true,
+      "usdGapPct": 6.92,
+      "spyTrend": true,
+      "spyGapPct": 15.75
+    },
+    {
+      "symbol": "AMP",
+      "category": "stock",
+      "price": 455.2,
+      "usdTrend": false,
+      "usdGapPct": -8.65,
+      "spyTrend": false,
+      "spyGapPct": -0.9
+    },
+    {
+      "symbol": "AME",
+      "category": "stock",
+      "price": 224.83,
+      "usdTrend": false,
+      "usdGapPct": -6.31,
+      "spyTrend": true,
+      "spyGapPct": 1.71
+    },
+    {
+      "symbol": "AMGN",
+      "category": "stock",
+      "price": 464.025,
+      "usdTrend": true,
+      "usdGapPct": 2.53,
+      "spyTrend": true,
+      "spyGapPct": 11.09
+    },
+    {
+      "symbol": "APH",
+      "category": "stock",
+      "price": 70.38,
+      "usdTrend": false,
+      "usdGapPct": -10.93,
+      "spyTrend": false,
+      "spyGapPct": -3.27
+    },
+    {
+      "symbol": "ADI",
+      "category": "stock",
+      "price": 323.05,
+      "usdTrend": false,
+      "usdGapPct": -15.82,
+      "spyTrend": false,
+      "spyGapPct": -8.49
+    },
+    {
+      "symbol": "AON",
+      "category": "stock",
+      "price": 314.2,
+      "usdTrend": false,
+      "usdGapPct": -1.17,
+      "spyTrend": true,
+      "spyGapPct": 7
+    },
+    {
+      "symbol": "APA",
+      "category": "stock",
+      "price": 38.07,
+      "usdTrend": false,
+      "usdGapPct": -18.37,
+      "spyTrend": false,
+      "spyGapPct": -11.37
+    },
+    {
+      "symbol": "APO",
+      "category": "stock",
+      "price": 105.925,
+      "usdTrend": false,
+      "usdGapPct": -9.55,
+      "spyTrend": false,
+      "spyGapPct": -1.9
+    },
+    {
+      "symbol": "AAPL",
+      "category": "stock",
+      "price": 327.665,
+      "usdTrend": false,
+      "usdGapPct": -5.29,
+      "spyTrend": true,
+      "spyGapPct": 2.7
+    },
+    {
+      "symbol": "AMAT",
+      "category": "stock",
+      "price": 290.225,
+      "usdTrend": false,
+      "usdGapPct": -23.8,
+      "spyTrend": false,
+      "spyGapPct": -16.97
+    },
+    {
+      "symbol": "APP",
+      "category": "stock",
+      "price": 432.46,
+      "usdTrend": true,
+      "usdGapPct": 27.59,
+      "spyTrend": true,
+      "spyGapPct": 37.67
+    },
+    {
+      "symbol": "APTV",
+      "category": "stock",
+      "price": 34.18,
+      "usdTrend": false,
+      "usdGapPct": -15.95,
+      "spyTrend": false,
+      "spyGapPct": -8.63
+    },
+    {
+      "symbol": "ACGL",
+      "category": "stock",
+      "price": 98.85,
+      "usdTrend": false,
+      "usdGapPct": -5.17,
+      "spyTrend": true,
+      "spyGapPct": 2.76
+    },
+    {
+      "symbol": "ADM",
+      "category": "stock",
+      "price": 61.06,
+      "usdTrend": false,
+      "usdGapPct": -16.23,
+      "spyTrend": false,
+      "spyGapPct": -8.91
+    },
+    {
+      "symbol": "ARES",
+      "category": "stock",
+      "price": 122.91,
+      "usdTrend": false,
+      "usdGapPct": -3.42,
+      "spyTrend": true,
+      "spyGapPct": 4.63
+    },
+    {
+      "symbol": "ANET",
+      "category": "stock",
+      "price": 190.445,
+      "usdTrend": true,
+      "usdGapPct": 1.53,
+      "spyTrend": true,
+      "spyGapPct": 10.21
+    },
+    {
+      "symbol": "AJG",
+      "category": "stock",
+      "price": 275.34,
+      "usdTrend": true,
+      "usdGapPct": 1.94,
+      "spyTrend": true,
+      "spyGapPct": 10.38
+    },
+    {
+      "symbol": "AIZ",
+      "category": "stock",
+      "price": 295.66,
+      "usdTrend": false,
+      "usdGapPct": -1.72,
+      "spyTrend": true,
+      "spyGapPct": 6.43
+    },
+    {
+      "symbol": "T",
+      "category": "stock",
+      "price": 22.3,
+      "usdTrend": false,
+      "usdGapPct": -0.79,
+      "spyTrend": true,
+      "spyGapPct": 7.61
+    },
+    {
+      "symbol": "ATO",
+      "category": "stock",
+      "price": 162.71,
+      "usdTrend": false,
+      "usdGapPct": -4.14,
+      "spyTrend": true,
+      "spyGapPct": 3.93
+    },
+    {
+      "symbol": "ADSK",
+      "category": "stock",
+      "price": 216.94,
+      "usdTrend": false,
+      "usdGapPct": -11.87,
+      "spyTrend": false,
+      "spyGapPct": -4.42
+    },
+    {
+      "symbol": "ADP",
+      "category": "stock",
+      "price": 300.73,
+      "usdTrend": true,
+      "usdGapPct": 0.39,
+      "spyTrend": true,
+      "spyGapPct": 8.73
+    },
+    {
+      "symbol": "AZO",
+      "category": "stock",
+      "price": 2953.09,
+      "usdTrend": false,
+      "usdGapPct": -6.62,
+      "spyTrend": true,
+      "spyGapPct": 1.19
+    },
+    {
+      "symbol": "AVY",
+      "category": "stock",
+      "price": 172.85,
+      "usdTrend": false,
+      "usdGapPct": -5.04,
+      "spyTrend": true,
+      "spyGapPct": 2.92
+    },
+    {
+      "symbol": "AXON",
+      "category": "stock",
+      "price": 391.95,
+      "usdTrend": true,
+      "usdGapPct": 4.37,
+      "spyTrend": true,
+      "spyGapPct": 13.42
+    },
+    {
+      "symbol": "BKR",
+      "category": "stock",
+      "price": 43.61,
+      "usdTrend": false,
+      "usdGapPct": -14.77,
+      "spyTrend": false,
+      "spyGapPct": -7.34
+    },
+    {
+      "symbol": "BALL",
+      "category": "stock",
+      "price": 62.5,
+      "usdTrend": false,
+      "usdGapPct": -2.66,
+      "spyTrend": true,
+      "spyGapPct": 5.49
+    },
+    {
+      "symbol": "BAC",
+      "category": "stock",
+      "price": 44.2,
+      "usdTrend": false,
+      "usdGapPct": -11.45,
+      "spyTrend": false,
+      "spyGapPct": -3.82
+    },
+    {
+      "symbol": "BAX",
+      "category": "stock",
+      "price": 25.615,
+      "usdTrend": true,
+      "usdGapPct": 0.55,
+      "spyTrend": true,
+      "spyGapPct": 8.98
+    },
+    {
+      "symbol": "BDX",
+      "category": "stock",
+      "price": 203.95,
+      "usdTrend": false,
+      "usdGapPct": -0.25,
+      "spyTrend": true,
+      "spyGapPct": 8.03
+    },
+    {
+      "symbol": "BBY",
+      "category": "stock",
+      "price": 90.98,
+      "usdTrend": false,
+      "usdGapPct": -6.86,
+      "spyTrend": true,
+      "spyGapPct": 0.92
+    },
+    {
+      "symbol": "BIIB",
+      "category": "stock",
+      "price": 294.48,
+      "usdTrend": true,
+      "usdGapPct": 15.51,
+      "spyTrend": true,
+      "spyGapPct": 25.01
+    },
+    {
+      "symbol": "BLK",
+      "category": "stock",
+      "price": 1061.265,
+      "usdTrend": false,
+      "usdGapPct": -7.07,
+      "spyTrend": true,
+      "spyGapPct": 0.78
+    },
+    {
+      "symbol": "BX",
+      "category": "stock",
+      "price": 108.76,
+      "usdTrend": false,
+      "usdGapPct": -6.8,
+      "spyTrend": true,
+      "spyGapPct": 1.05
+    },
+    {
+      "symbol": "XYZ",
+      "category": "stock",
+      "price": 72.21,
+      "usdTrend": false,
+      "usdGapPct": -7.55,
+      "spyTrend": true,
+      "spyGapPct": 0.3
+    },
+    {
+      "symbol": "BE",
+      "category": "stock",
+      "price": 178.145,
+      "usdTrend": false,
+      "usdGapPct": -14.59,
+      "spyTrend": false,
+      "spyGapPct": -6.95
+    },
+    {
+      "symbol": "BNY",
+      "category": "stock",
+      "price": 132.87,
+      "usdTrend": false,
+      "usdGapPct": -9.08,
+      "spyTrend": false,
+      "spyGapPct": -1.38
+    },
+    {
+      "symbol": "BA",
+      "category": "stock",
+      "price": 150.17,
+      "usdTrend": false,
+      "usdGapPct": -13.97,
+      "spyTrend": false,
+      "spyGapPct": -6.53
+    },
+    {
+      "symbol": "BKNG",
+      "category": "stock",
+      "price": 146.51,
+      "usdTrend": false,
+      "usdGapPct": -5.81,
+      "spyTrend": true,
+      "spyGapPct": 2.22
+    },
+    {
+      "symbol": "BSX",
+      "category": "stock",
+      "price": 45.64,
+      "usdTrend": true,
+      "usdGapPct": 3.9,
+      "spyTrend": true,
+      "spyGapPct": 12.68
+    },
+    {
+      "symbol": "BMY",
+      "category": "stock",
+      "price": 53.52,
+      "usdTrend": false,
+      "usdGapPct": -12.49,
+      "spyTrend": false,
+      "spyGapPct": -5.09
+    },
+    {
+      "symbol": "AVGO",
+      "category": "stock",
+      "price": 349.88,
+      "usdTrend": true,
+      "usdGapPct": 4.61,
+      "spyTrend": true,
+      "spyGapPct": 13.57
+    },
+    {
+      "symbol": "BR",
+      "category": "stock",
+      "price": 190.18,
+      "usdTrend": true,
+      "usdGapPct": 4.45,
+      "spyTrend": true,
+      "spyGapPct": 13.15
+    },
+    {
+      "symbol": "BRO",
+      "category": "stock",
+      "price": 72.42,
+      "usdTrend": true,
+      "usdGapPct": 1.89,
+      "spyTrend": true,
+      "spyGapPct": 10.34
+    },
+    {
+      "symbol": "BG",
+      "category": "stock",
+      "price": 86.39,
+      "usdTrend": false,
+      "usdGapPct": -11.45,
+      "spyTrend": false,
+      "spyGapPct": -3.77
+    },
+    {
+      "symbol": "BXP",
+      "category": "stock",
+      "price": 62.32,
+      "usdTrend": true,
+      "usdGapPct": 0.4,
+      "spyTrend": true,
+      "spyGapPct": 8.84
+    },
+    {
+      "symbol": "CHRW",
+      "category": "stock",
+      "price": 136.12,
+      "usdTrend": false,
+      "usdGapPct": -1.59,
+      "spyTrend": true,
+      "spyGapPct": 6.7
+    },
+    {
+      "symbol": "CDNS",
+      "category": "stock",
+      "price": 302.2,
+      "usdTrend": false,
+      "usdGapPct": -5.65,
+      "spyTrend": true,
+      "spyGapPct": 2.49
+    },
+    {
+      "symbol": "CPT",
+      "category": "stock",
+      "price": 97.47,
+      "usdTrend": false,
+      "usdGapPct": -1.44,
+      "spyTrend": true,
+      "spyGapPct": 6.91
+    },
+    {
+      "symbol": "COF",
+      "category": "stock",
+      "price": 163.98,
+      "usdTrend": false,
+      "usdGapPct": -14.8,
+      "spyTrend": false,
+      "spyGapPct": -7.45
+    },
+    {
+      "symbol": "CAH",
+      "category": "stock",
+      "price": 263.99,
+      "usdTrend": true,
+      "usdGapPct": 0.87,
+      "spyTrend": true,
+      "spyGapPct": 9.26
+    },
+    {
+      "symbol": "CCL",
+      "category": "stock",
+      "price": 28.32,
+      "usdTrend": true,
+      "usdGapPct": 0.4,
+      "spyTrend": true,
+      "spyGapPct": 8.82
+    },
+    {
+      "symbol": "CARR",
+      "category": "stock",
+      "price": 49.29,
+      "usdTrend": false,
+      "usdGapPct": -9.14,
+      "spyTrend": false,
+      "spyGapPct": -1.37
+    },
+    {
+      "symbol": "CVNA",
+      "category": "stock",
+      "price": 76.34,
+      "usdTrend": true,
+      "usdGapPct": 12.6,
+      "spyTrend": true,
+      "spyGapPct": 21.88
+    },
+    {
+      "symbol": "CASY",
+      "category": "stock",
+      "price": 765,
+      "usdTrend": true,
+      "usdGapPct": 10.86,
+      "spyTrend": true,
+      "spyGapPct": 20.12
+    },
+    {
+      "symbol": "CAT",
+      "category": "stock",
+      "price": 528.68,
+      "usdTrend": false,
+      "usdGapPct": -17.34,
+      "spyTrend": false,
+      "spyGapPct": -9.97
+    },
+    {
+      "symbol": "CBOE",
+      "category": "stock",
+      "price": 373.32,
+      "usdTrend": true,
+      "usdGapPct": 9.04,
+      "spyTrend": true,
+      "spyGapPct": 18
+    },
+    {
+      "symbol": "CBRE",
+      "category": "stock",
+      "price": 130.12,
+      "usdTrend": false,
+      "usdGapPct": -1.92,
+      "spyTrend": true,
+      "spyGapPct": 6.34
+    },
+    {
+      "symbol": "CDW",
+      "category": "stock",
+      "price": 170.39,
+      "usdTrend": true,
+      "usdGapPct": 4.77,
+      "spyTrend": true,
+      "spyGapPct": 13.45
+    },
+    {
+      "symbol": "COR",
+      "category": "stock",
+      "price": 353.105,
+      "usdTrend": true,
+      "usdGapPct": 3.21,
+      "spyTrend": true,
+      "spyGapPct": 11.85
+    },
+    {
+      "symbol": "CNC",
+      "category": "stock",
+      "price": 58.875,
+      "usdTrend": false,
+      "usdGapPct": -12.53,
+      "spyTrend": false,
+      "spyGapPct": -5.05
+    },
+    {
+      "symbol": "CNP",
+      "category": "stock",
+      "price": 39.13,
+      "usdTrend": false,
+      "usdGapPct": -3.39,
+      "spyTrend": true,
+      "spyGapPct": 4.77
+    },
+    {
+      "symbol": "CF",
+      "category": "stock",
+      "price": 105.995,
+      "usdTrend": false,
+      "usdGapPct": -10.13,
+      "spyTrend": false,
+      "spyGapPct": -2.51
+    },
+    {
+      "symbol": "CRL",
+      "category": "stock",
+      "price": 321.355,
+      "usdTrend": false,
+      "usdGapPct": -3.51,
+      "spyTrend": true,
+      "spyGapPct": 4.61
+    },
+    {
+      "symbol": "SCHW",
+      "category": "stock",
+      "price": 89.135,
+      "usdTrend": false,
+      "usdGapPct": -3.62,
+      "spyTrend": true,
+      "spyGapPct": 4.55
+    },
+    {
+      "symbol": "CHTR",
+      "category": "stock",
+      "price": 173.42,
+      "usdTrend": true,
+      "usdGapPct": 34.52,
+      "spyTrend": true,
+      "spyGapPct": 45.2
+    },
+    {
+      "symbol": "LNG",
+      "category": "stock",
+      "price": 304.225,
+      "usdTrend": true,
+      "usdGapPct": 1.62,
+      "spyTrend": true,
+      "spyGapPct": 10.11
+    },
+    {
+      "symbol": "CVX",
+      "category": "stock",
+      "price": 191.45,
+      "usdTrend": false,
+      "usdGapPct": -11.4,
+      "spyTrend": false,
+      "spyGapPct": -3.83
+    },
+    {
+      "symbol": "CMG",
+      "category": "stock",
+      "price": 37.1,
+      "usdTrend": true,
+      "usdGapPct": 8.86,
+      "spyTrend": true,
+      "spyGapPct": 17.73
+    },
+    {
+      "symbol": "CB",
+      "category": "stock",
+      "price": 349.19,
+      "usdTrend": false,
+      "usdGapPct": -3.95,
+      "spyTrend": true,
+      "spyGapPct": 4.09
+    },
+    {
+      "symbol": "CHD",
+      "category": "stock",
+      "price": 109.64,
+      "usdTrend": true,
+      "usdGapPct": 1.37,
+      "spyTrend": true,
+      "spyGapPct": 9.82
+    },
+    {
+      "symbol": "CIEN",
+      "category": "stock",
+      "price": 245.63,
+      "usdTrend": false,
+      "usdGapPct": -20.3,
+      "spyTrend": false,
+      "spyGapPct": -13.11
+    },
+    {
+      "symbol": "CI",
+      "category": "stock",
+      "price": 249.62,
+      "usdTrend": false,
+      "usdGapPct": -12.76,
+      "spyTrend": false,
+      "spyGapPct": -5.28
+    },
+    {
+      "symbol": "CINF",
+      "category": "stock",
+      "price": 173.46,
+      "usdTrend": false,
+      "usdGapPct": -4.11,
+      "spyTrend": true,
+      "spyGapPct": 3.89
+    },
+    {
+      "symbol": "CTAS",
+      "category": "stock",
+      "price": 216.58,
+      "usdTrend": false,
+      "usdGapPct": -1.02,
+      "spyTrend": true,
+      "spyGapPct": 7.27
+    },
+    {
+      "symbol": "CSCO",
+      "category": "stock",
+      "price": 118.43,
+      "usdTrend": true,
+      "usdGapPct": 11.99,
+      "spyTrend": true,
+      "spyGapPct": 21.55
+    },
+    {
+      "symbol": "C",
+      "category": "stock",
+      "price": 104.3,
+      "usdTrend": false,
+      "usdGapPct": -13.31,
+      "spyTrend": false,
+      "spyGapPct": -5.85
+    },
+    {
+      "symbol": "CFG",
+      "category": "stock",
+      "price": 52.76,
+      "usdTrend": false,
+      "usdGapPct": -15.71,
+      "spyTrend": false,
+      "spyGapPct": -8.47
+    },
+    {
+      "symbol": "CLX",
+      "category": "stock",
+      "price": 110.19,
+      "usdTrend": true,
+      "usdGapPct": 11.66,
+      "spyTrend": true,
+      "spyGapPct": 20.72
+    },
+    {
+      "symbol": "CME",
+      "category": "stock",
+      "price": 312.99,
+      "usdTrend": true,
+      "usdGapPct": 3.07,
+      "spyTrend": true,
+      "spyGapPct": 11.65
+    },
+    {
+      "symbol": "CMS",
+      "category": "stock",
+      "price": 68.5,
+      "usdTrend": false,
+      "usdGapPct": -1.05,
+      "spyTrend": true,
+      "spyGapPct": 7.26
+    },
+    {
+      "symbol": "KO",
+      "category": "stock",
+      "price": 93.36,
+      "usdTrend": false,
+      "usdGapPct": -0.95,
+      "spyTrend": true,
+      "spyGapPct": 7.34
+    },
+    {
+      "symbol": "CTSH",
+      "category": "stock",
+      "price": 59.19,
+      "usdTrend": false,
+      "usdGapPct": -6.62,
+      "spyTrend": true,
+      "spyGapPct": 1.32
+    },
+    {
+      "symbol": "COHR",
+      "category": "stock",
+      "price": 251.095,
+      "usdTrend": true,
+      "usdGapPct": 5.5,
+      "spyTrend": true,
+      "spyGapPct": 14.68
+    },
+    {
+      "symbol": "COIN",
+      "category": "stock",
+      "price": 90.25,
+      "usdTrend": false,
+      "usdGapPct": -34.48,
+      "spyTrend": false,
+      "spyGapPct": -28.46
+    },
+    {
+      "symbol": "CL",
+      "category": "stock",
+      "price": 94.75,
+      "usdTrend": false,
+      "usdGapPct": -0.98,
+      "spyTrend": true,
+      "spyGapPct": 7.29
+    },
+    {
+      "symbol": "CMCSA",
+      "category": "stock",
+      "price": 25.795,
+      "usdTrend": true,
+      "usdGapPct": 8.11,
+      "spyTrend": true,
+      "spyGapPct": 17
+    },
+    {
+      "symbol": "FIX",
+      "category": "stock",
+      "price": 1102.71,
+      "usdTrend": false,
+      "usdGapPct": -13.07,
+      "spyTrend": false,
+      "spyGapPct": -5.34
+    },
+    {
+      "symbol": "COP",
+      "category": "stock",
+      "price": 123.03,
+      "usdTrend": false,
+      "usdGapPct": -11.58,
+      "spyTrend": false,
+      "spyGapPct": -4.04
+    },
+    {
+      "symbol": "ED",
+      "category": "stock",
+      "price": 114.5,
+      "usdTrend": false,
+      "usdGapPct": -1.2,
+      "spyTrend": true,
+      "spyGapPct": 7.05
+    },
+    {
+      "symbol": "STZ",
+      "category": "stock",
+      "price": 140.765,
+      "usdTrend": true,
+      "usdGapPct": 2.55,
+      "spyTrend": true,
+      "spyGapPct": 11.07
+    },
+    {
+      "symbol": "CEG",
+      "category": "stock",
+      "price": 242.35,
+      "usdTrend": false,
+      "usdGapPct": -7.17,
+      "spyTrend": true,
+      "spyGapPct": 0.85
+    },
+    {
+      "symbol": "COO",
+      "category": "stock",
+      "price": 58.22,
+      "usdTrend": false,
+      "usdGapPct": -2.79,
+      "spyTrend": true,
+      "spyGapPct": 5.36
+    },
+    {
+      "symbol": "CPRT",
+      "category": "stock",
+      "price": 32.75,
+      "usdTrend": true,
+      "usdGapPct": 9.15,
+      "spyTrend": true,
+      "spyGapPct": 18.2
+    },
+    {
+      "symbol": "GLW",
+      "category": "stock",
+      "price": 99.18,
+      "usdTrend": false,
+      "usdGapPct": -18.61,
+      "spyTrend": false,
+      "spyGapPct": -11.36
+    },
+    {
+      "symbol": "CPAY",
+      "category": "stock",
+      "price": 433.49,
+      "usdTrend": true,
+      "usdGapPct": 0.78,
+      "spyTrend": true,
+      "spyGapPct": 9.16
+    },
+    {
+      "symbol": "CSGP",
+      "category": "stock",
+      "price": 30.1,
+      "usdTrend": false,
+      "usdGapPct": -4.09,
+      "spyTrend": true,
+      "spyGapPct": 3.95
+    },
+    {
+      "symbol": "COST",
+      "category": "stock",
+      "price": 1012.05,
+      "usdTrend": false,
+      "usdGapPct": -2.61,
+      "spyTrend": true,
+      "spyGapPct": 5.48
+    },
+    {
+      "symbol": "CRH",
+      "category": "stock",
+      "price": 84.54,
+      "usdTrend": false,
+      "usdGapPct": -6.14,
+      "spyTrend": true,
+      "spyGapPct": 1.68
+    },
+    {
+      "symbol": "CRWD",
+      "category": "stock",
+      "price": 231.75,
+      "usdTrend": false,
+      "usdGapPct": -4.14,
+      "spyTrend": true,
+      "spyGapPct": 4.11
+    },
+    {
+      "symbol": "CCI",
+      "category": "stock",
+      "price": 85.885,
+      "usdTrend": true,
+      "usdGapPct": 2.6,
+      "spyTrend": true,
+      "spyGapPct": 11.19
+    },
+    {
+      "symbol": "CSX",
+      "category": "stock",
+      "price": 47.015,
+      "usdTrend": false,
+      "usdGapPct": -6.35,
+      "spyTrend": true,
+      "spyGapPct": 1.55
+    },
+    {
+      "symbol": "CMI",
+      "category": "stock",
+      "price": 423.66,
+      "usdTrend": false,
+      "usdGapPct": -11.01,
+      "spyTrend": false,
+      "spyGapPct": -3.22
+    },
+    {
+      "symbol": "CVS",
+      "category": "stock",
+      "price": 77.87,
+      "usdTrend": false,
+      "usdGapPct": -10.07,
+      "spyTrend": false,
+      "spyGapPct": -2.34
+    },
+    {
+      "symbol": "DHR",
+      "category": "stock",
+      "price": 221.99,
+      "usdTrend": false,
+      "usdGapPct": -2.71,
+      "spyTrend": true,
+      "spyGapPct": 5.52
+    },
+    {
+      "symbol": "DRI",
+      "category": "stock",
+      "price": 227.14,
+      "usdTrend": true,
+      "usdGapPct": 1.16,
+      "spyTrend": true,
+      "spyGapPct": 9.55
+    },
+    {
+      "symbol": "DDOG",
+      "category": "stock",
+      "price": 187.13,
+      "usdTrend": false,
+      "usdGapPct": -13.09,
+      "spyTrend": false,
+      "spyGapPct": -5.18
+    },
+    {
+      "symbol": "DVA",
+      "category": "stock",
+      "price": 157.44,
+      "usdTrend": false,
+      "usdGapPct": -10.04,
+      "spyTrend": false,
+      "spyGapPct": -2.28
+    },
+    {
+      "symbol": "DECK",
+      "category": "stock",
+      "price": 73,
+      "usdTrend": false,
+      "usdGapPct": -11.94,
+      "spyTrend": false,
+      "spyGapPct": -4.43
+    },
+    {
+      "symbol": "DE",
+      "category": "stock",
+      "price": 612.33,
+      "usdTrend": false,
+      "usdGapPct": -6.14,
+      "spyTrend": true,
+      "spyGapPct": 1.83
+    },
+    {
+      "symbol": "DELL",
+      "category": "stock",
+      "price": 298.11,
+      "usdTrend": false,
+      "usdGapPct": -26.32,
+      "spyTrend": false,
+      "spyGapPct": -19.58
+    },
+    {
+      "symbol": "DAL",
+      "category": "stock",
+      "price": 80.37,
+      "usdTrend": false,
+      "usdGapPct": -2.72,
+      "spyTrend": true,
+      "spyGapPct": 5.47
+    },
+    {
+      "symbol": "DVN",
+      "category": "stock",
+      "price": 39.5,
+      "usdTrend": false,
+      "usdGapPct": -14.29,
+      "spyTrend": false,
+      "spyGapPct": -6.84
+    },
+    {
+      "symbol": "DXCM",
+      "category": "stock",
+      "price": 76.745,
+      "usdTrend": false,
+      "usdGapPct": -6.1,
+      "spyTrend": true,
+      "spyGapPct": 1.91
+    },
+    {
+      "symbol": "FANG",
+      "category": "stock",
+      "price": 162.81,
+      "usdTrend": false,
+      "usdGapPct": -13.26,
+      "spyTrend": false,
+      "spyGapPct": -5.79
+    },
+    {
+      "symbol": "DLR",
+      "category": "stock",
+      "price": 164.83,
+      "usdTrend": false,
+      "usdGapPct": -5.42,
+      "spyTrend": true,
+      "spyGapPct": 2.67
+    },
+    {
+      "symbol": "DG",
+      "category": "stock",
+      "price": 137.185,
+      "usdTrend": true,
+      "usdGapPct": 2.98,
+      "spyTrend": true,
+      "spyGapPct": 11.6
+    },
+    {
+      "symbol": "DLTR",
+      "category": "stock",
+      "price": 142.405,
+      "usdTrend": true,
+      "usdGapPct": 5.26,
+      "spyTrend": true,
+      "spyGapPct": 13.91
+    },
+    {
+      "symbol": "D",
+      "category": "stock",
+      "price": 62.83,
+      "usdTrend": false,
+      "usdGapPct": -4.72,
+      "spyTrend": true,
+      "spyGapPct": 3.27
+    },
+    {
+      "symbol": "DPZ",
+      "category": "stock",
+      "price": 360.35,
+      "usdTrend": true,
+      "usdGapPct": 8.3,
+      "spyTrend": true,
+      "spyGapPct": 17.22
+    },
+    {
+      "symbol": "DASH",
+      "category": "stock",
+      "price": 167.86,
+      "usdTrend": false,
+      "usdGapPct": -5.65,
+      "spyTrend": true,
+      "spyGapPct": 2.48
+    },
+    {
+      "symbol": "DOV",
+      "category": "stock",
+      "price": 188.75,
+      "usdTrend": false,
+      "usdGapPct": -6.77,
+      "spyTrend": true,
+      "spyGapPct": 1.09
+    },
+    {
+      "symbol": "DOW",
+      "category": "stock",
+      "price": 25.09,
+      "usdTrend": false,
+      "usdGapPct": -17.43,
+      "spyTrend": false,
+      "spyGapPct": -10.36
+    },
+    {
+      "symbol": "DHI",
+      "category": "stock",
+      "price": 134.45,
+      "usdTrend": false,
+      "usdGapPct": -7.26,
+      "spyTrend": true,
+      "spyGapPct": 0.51
+    },
+    {
+      "symbol": "DTE",
+      "category": "stock",
+      "price": 132.58,
+      "usdTrend": false,
+      "usdGapPct": -1.18,
+      "spyTrend": true,
+      "spyGapPct": 7.11
+    },
+    {
+      "symbol": "DUK",
+      "category": "stock",
+      "price": 125.4,
+      "usdTrend": false,
+      "usdGapPct": -0.53,
+      "spyTrend": true,
+      "spyGapPct": 7.78
+    },
+    {
+      "symbol": "DD",
+      "category": "stock",
+      "price": 148.83,
+      "usdTrend": true,
+      "usdGapPct": 2.51,
+      "spyTrend": true,
+      "spyGapPct": 10.99
+    },
+    {
+      "symbol": "ETN",
+      "category": "stock",
+      "price": 306.26,
+      "usdTrend": false,
+      "usdGapPct": -16.03,
+      "spyTrend": false,
+      "spyGapPct": -8.67
+    },
+    {
+      "symbol": "EBAY",
+      "category": "stock",
+      "price": 100.29,
+      "usdTrend": false,
+      "usdGapPct": -13.43,
+      "spyTrend": false,
+      "spyGapPct": -6.04
+    },
+    {
+      "symbol": "ECHO",
+      "category": "stock",
+      "price": 94.595,
+      "usdTrend": true,
+      "usdGapPct": 1.07,
+      "spyTrend": true,
+      "spyGapPct": 9.65
+    },
+    {
+      "symbol": "ECL",
+      "category": "stock",
+      "price": 294.25,
+      "usdTrend": false,
+      "usdGapPct": -1.59,
+      "spyTrend": true,
+      "spyGapPct": 6.66
+    },
+    {
+      "symbol": "EIX",
+      "category": "stock",
+      "price": 63.32,
+      "usdTrend": true,
+      "usdGapPct": 5.93,
+      "spyTrend": true,
+      "spyGapPct": 14.73
+    },
+    {
+      "symbol": "EW",
+      "category": "stock",
+      "price": 104.59,
+      "usdTrend": true,
+      "usdGapPct": 6.86,
+      "spyTrend": true,
+      "spyGapPct": 15.63
+    },
+    {
+      "symbol": "ELV",
+      "category": "stock",
+      "price": 355.435,
+      "usdTrend": false,
+      "usdGapPct": -13.37,
+      "spyTrend": false,
+      "spyGapPct": -5.94
+    },
+    {
+      "symbol": "EME",
+      "category": "stock",
+      "price": 638.25,
+      "usdTrend": false,
+      "usdGapPct": -6.14,
+      "spyTrend": true,
+      "spyGapPct": 1.99
+    },
+    {
+      "symbol": "EMR",
+      "category": "stock",
+      "price": 150.28,
+      "usdTrend": false,
+      "usdGapPct": -7.55,
+      "spyTrend": true,
+      "spyGapPct": 0.32
+    },
+    {
+      "symbol": "ETR",
+      "category": "stock",
+      "price": 100.01,
+      "usdTrend": false,
+      "usdGapPct": -6.65,
+      "spyTrend": true,
+      "spyGapPct": 1.24
+    },
+    {
+      "symbol": "EOG",
+      "category": "stock",
+      "price": 135.655,
+      "usdTrend": false,
+      "usdGapPct": -10.83,
+      "spyTrend": false,
+      "spyGapPct": -3.23
+    },
+    {
+      "symbol": "EQT",
+      "category": "stock",
+      "price": 46.385,
+      "usdTrend": false,
+      "usdGapPct": -11.23,
+      "spyTrend": false,
+      "spyGapPct": -3.63
+    },
+    {
+      "symbol": "EFX",
+      "category": "stock",
+      "price": 166.495,
+      "usdTrend": false,
+      "usdGapPct": -4.9,
+      "spyTrend": true,
+      "spyGapPct": 3.01
+    },
+    {
+      "symbol": "EQIX",
+      "category": "stock",
+      "price": 1019.97,
+      "usdTrend": true,
+      "usdGapPct": 1.04,
+      "spyTrend": true,
+      "spyGapPct": 9.62
+    },
+    {
+      "symbol": "ERIE",
+      "category": "stock",
+      "price": 251.895,
+      "usdTrend": false,
+      "usdGapPct": -3.11,
+      "spyTrend": true,
+      "spyGapPct": 4.9
+    },
+    {
+      "symbol": "ESS",
+      "category": "stock",
+      "price": 272.24,
+      "usdTrend": true,
+      "usdGapPct": 0.05,
+      "spyTrend": true,
+      "spyGapPct": 8.5
+    },
+    {
+      "symbol": "EL",
+      "category": "stock",
+      "price": 105.85,
+      "usdTrend": false,
+      "usdGapPct": -1.29,
+      "spyTrend": true,
+      "spyGapPct": 6.98
+    },
+    {
+      "symbol": "EG",
+      "category": "stock",
+      "price": 387.45,
+      "usdTrend": false,
+      "usdGapPct": -4.41,
+      "spyTrend": true,
+      "spyGapPct": 3.57
+    },
+    {
+      "symbol": "EVRG",
+      "category": "stock",
+      "price": 80.55,
+      "usdTrend": false,
+      "usdGapPct": -5.43,
+      "spyTrend": true,
+      "spyGapPct": 2.52
+    },
+    {
+      "symbol": "P",
+      "category": "stock",
+      "price": 108.38,
+      "usdTrend": false,
+      "usdGapPct": -8.7,
+      "spyTrend": false,
+      "spyGapPct": -0.58
+    },
+    {
+      "symbol": "ES",
+      "category": "stock",
+      "price": 68.365,
+      "usdTrend": false,
+      "usdGapPct": -1.25,
+      "spyTrend": true,
+      "spyGapPct": 7
+    },
+    {
+      "symbol": "EXC",
+      "category": "stock",
+      "price": 42.795,
+      "usdTrend": false,
+      "usdGapPct": -4.32,
+      "spyTrend": true,
+      "spyGapPct": 3.71
+    },
+    {
+      "symbol": "EXE",
+      "category": "stock",
+      "price": 80.72,
+      "usdTrend": false,
+      "usdGapPct": -8.01,
+      "spyTrend": false,
+      "spyGapPct": -0.12
+    },
+    {
+      "symbol": "EXPE",
+      "category": "stock",
+      "price": 228.72,
+      "usdTrend": false,
+      "usdGapPct": -13.84,
+      "spyTrend": false,
+      "spyGapPct": -6.41
+    },
+    {
+      "symbol": "EXPD",
+      "category": "stock",
+      "price": 193.52,
+      "usdTrend": false,
+      "usdGapPct": -1.79,
+      "spyTrend": true,
+      "spyGapPct": 6.49
+    },
+    {
+      "symbol": "EXR",
+      "category": "stock",
+      "price": 152.61,
+      "usdTrend": true,
+      "usdGapPct": 1.11,
+      "spyTrend": true,
+      "spyGapPct": 9.48
+    },
+    {
+      "symbol": "XOM",
+      "category": "stock",
+      "price": 146.665,
+      "usdTrend": false,
+      "usdGapPct": -12.96,
+      "spyTrend": false,
+      "spyGapPct": -5.48
+    },
+    {
+      "symbol": "FFIV",
+      "category": "stock",
+      "price": 410.7,
+      "usdTrend": true,
+      "usdGapPct": 7.55,
+      "spyTrend": true,
+      "spyGapPct": 16.99
+    },
+    {
+      "symbol": "FDS",
+      "category": "stock",
+      "price": 291.33,
+      "usdTrend": false,
+      "usdGapPct": -7.93,
+      "spyTrend": false,
+      "spyGapPct": -0.21
+    },
+    {
+      "symbol": "FICO",
+      "category": "stock",
+      "price": 609.535,
+      "usdTrend": false,
+      "usdGapPct": -13.8,
+      "spyTrend": false,
+      "spyGapPct": -6.4
+    },
+    {
+      "symbol": "FAST",
+      "category": "stock",
+      "price": 51.315,
+      "usdTrend": false,
+      "usdGapPct": -2.4,
+      "spyTrend": true,
+      "spyGapPct": 5.83
+    },
+    {
+      "symbol": "FRT",
+      "category": "stock",
+      "price": 108.32,
+      "usdTrend": false,
+      "usdGapPct": -1.74,
+      "spyTrend": true,
+      "spyGapPct": 6.51
+    },
+    {
+      "symbol": "FDX",
+      "category": "stock",
+      "price": 289.765,
+      "usdTrend": false,
+      "usdGapPct": -5.85,
+      "spyTrend": true,
+      "spyGapPct": 2.07
+    },
+    {
+      "symbol": "FDXF",
+      "category": "stock",
+      "price": 116.06,
+      "usdTrend": false,
+      "usdGapPct": -3.62,
+      "spyTrend": true,
+      "spyGapPct": 4.43
+    },
+    {
+      "symbol": "FERG",
+      "category": "stock",
+      "price": 237.015,
+      "usdTrend": false,
+      "usdGapPct": -1.99,
+      "spyTrend": true,
+      "spyGapPct": 6.17
+    },
+    {
+      "symbol": "FIS",
+      "category": "stock",
+      "price": 23.04,
+      "usdTrend": false,
+      "usdGapPct": -25.68,
+      "spyTrend": false,
+      "spyGapPct": -19.06
+    },
+    {
+      "symbol": "FITB",
+      "category": "stock",
+      "price": 44.75,
+      "usdTrend": false,
+      "usdGapPct": -13.26,
+      "spyTrend": false,
+      "spyGapPct": -5.86
+    },
+    {
+      "symbol": "FSLR",
+      "category": "stock",
+      "price": 138.19,
+      "usdTrend": false,
+      "usdGapPct": -17.28,
+      "spyTrend": false,
+      "spyGapPct": -10.06
+    },
+    {
+      "symbol": "FE",
+      "category": "stock",
+      "price": 43.94,
+      "usdTrend": false,
+      "usdGapPct": -5.19,
+      "spyTrend": true,
+      "spyGapPct": 2.8
+    },
+    {
+      "symbol": "FISV",
+      "category": "stock",
+      "price": 46.83,
+      "usdTrend": false,
+      "usdGapPct": -12.81,
+      "spyTrend": false,
+      "spyGapPct": -5.59
+    },
+    {
+      "symbol": "FLEX",
+      "category": "stock",
+      "price": 74.63,
+      "usdTrend": false,
+      "usdGapPct": -10.72,
+      "spyTrend": false,
+      "spyGapPct": -2.72
+    },
+    {
+      "symbol": "F",
+      "category": "stock",
+      "price": 11.355,
+      "usdTrend": false,
+      "usdGapPct": -5.21,
+      "spyTrend": true,
+      "spyGapPct": 2.86
+    },
+    {
+      "symbol": "FTNT",
+      "category": "stock",
+      "price": 171.62,
+      "usdTrend": true,
+      "usdGapPct": 9.93,
+      "spyTrend": true,
+      "spyGapPct": 19.48
+    },
+    {
+      "symbol": "FTV",
+      "category": "stock",
+      "price": 61.82,
+      "usdTrend": false,
+      "usdGapPct": -2.83,
+      "spyTrend": true,
+      "spyGapPct": 5.26
+    },
+    {
+      "symbol": "FOXA",
+      "category": "stock",
+      "price": 69.32,
+      "usdTrend": true,
+      "usdGapPct": 4.96,
+      "spyTrend": true,
+      "spyGapPct": 13.77
+    },
+    {
+      "symbol": "FOX",
+      "category": "stock",
+      "price": 61.93,
+      "usdTrend": true,
+      "usdGapPct": 4.98,
+      "spyTrend": true,
+      "spyGapPct": 13.78
+    },
+    {
+      "symbol": "BEN",
+      "category": "stock",
+      "price": 29.9,
+      "usdTrend": false,
+      "usdGapPct": -9.36,
+      "spyTrend": false,
+      "spyGapPct": -1.73
+    },
+    {
+      "symbol": "FCX",
+      "category": "stock",
+      "price": 47.78,
+      "usdTrend": false,
+      "usdGapPct": -20.84,
+      "spyTrend": false,
+      "spyGapPct": -13.78
+    },
+    {
+      "symbol": "GRMN",
+      "category": "stock",
+      "price": 271.06,
+      "usdTrend": false,
+      "usdGapPct": -4.07,
+      "spyTrend": true,
+      "spyGapPct": 4.05
+    },
+    {
+      "symbol": "IT",
+      "category": "stock",
+      "price": 169.07,
+      "usdTrend": false,
+      "usdGapPct": -13.88,
+      "spyTrend": false,
+      "spyGapPct": -6.44
+    },
+    {
+      "symbol": "GE",
+      "category": "stock",
+      "price": 329.17,
+      "usdTrend": true,
+      "usdGapPct": 3.13,
+      "spyTrend": true,
+      "spyGapPct": 11.74
+    },
+    {
+      "symbol": "GEHC",
+      "category": "stock",
+      "price": 75.91,
+      "usdTrend": false,
+      "usdGapPct": -1.71,
+      "spyTrend": true,
+      "spyGapPct": 6.4
+    },
+    {
+      "symbol": "GEV",
+      "category": "stock",
+      "price": 706.17,
+      "usdTrend": false,
+      "usdGapPct": -15.49,
+      "spyTrend": false,
+      "spyGapPct": -8.04
+    },
+    {
+      "symbol": "GEN",
+      "category": "stock",
+      "price": 30.64,
+      "usdTrend": true,
+      "usdGapPct": 9.13,
+      "spyTrend": true,
+      "spyGapPct": 18
+    },
+    {
+      "symbol": "GNRC",
+      "category": "stock",
+      "price": 204.98,
+      "usdTrend": true,
+      "usdGapPct": 0.59,
+      "spyTrend": true,
+      "spyGapPct": 9.1
+    },
+    {
+      "symbol": "GD",
+      "category": "stock",
+      "price": 363.64,
+      "usdTrend": true,
+      "usdGapPct": 2.14,
+      "spyTrend": true,
+      "spyGapPct": 10.69
+    },
+    {
+      "symbol": "GIS",
+      "category": "stock",
+      "price": 30.7,
+      "usdTrend": false,
+      "usdGapPct": -8.97,
+      "spyTrend": false,
+      "spyGapPct": -1.3
+    },
+    {
+      "symbol": "GM",
+      "category": "stock",
+      "price": 80.87,
+      "usdTrend": false,
+      "usdGapPct": -3.13,
+      "spyTrend": true,
+      "spyGapPct": 5.05
+    },
+    {
+      "symbol": "GPC",
+      "category": "stock",
+      "price": 113.71,
+      "usdTrend": false,
+      "usdGapPct": -8.7,
+      "spyTrend": false,
+      "spyGapPct": -0.93
+    },
+    {
+      "symbol": "GILD",
+      "category": "stock",
+      "price": 154.39,
+      "usdTrend": false,
+      "usdGapPct": -5.94,
+      "spyTrend": true,
+      "spyGapPct": 1.89
+    },
+    {
+      "symbol": "GPN",
+      "category": "stock",
+      "price": 85.16,
+      "usdTrend": false,
+      "usdGapPct": -4.7,
+      "spyTrend": true,
+      "spyGapPct": 3.26
+    },
+    {
+      "symbol": "GL",
+      "category": "stock",
+      "price": 141.97,
+      "usdTrend": false,
+      "usdGapPct": -10.81,
+      "spyTrend": false,
+      "spyGapPct": -3.17
+    },
+    {
+      "symbol": "GDDY",
+      "category": "stock",
+      "price": 100.38,
+      "usdTrend": false,
+      "usdGapPct": -5.67,
+      "spyTrend": true,
+      "spyGapPct": 2.36
+    },
+    {
+      "symbol": "GS",
+      "category": "stock",
+      "price": 774.16,
+      "usdTrend": false,
+      "usdGapPct": -10.83,
+      "spyTrend": false,
+      "spyGapPct": -3.15
+    },
+    {
+      "symbol": "HAL",
+      "category": "stock",
+      "price": 26.975,
+      "usdTrend": false,
+      "usdGapPct": -17.11,
+      "spyTrend": false,
+      "spyGapPct": -9.99
+    },
+    {
+      "symbol": "HIG",
+      "category": "stock",
+      "price": 123.295,
+      "usdTrend": false,
+      "usdGapPct": -8.1,
+      "spyTrend": false,
+      "spyGapPct": -0.35
+    },
+    {
+      "symbol": "HAS",
+      "category": "stock",
+      "price": 116.13,
+      "usdTrend": true,
+      "usdGapPct": 3.8,
+      "spyTrend": true,
+      "spyGapPct": 12.43
+    },
+    {
+      "symbol": "HCA",
+      "category": "stock",
+      "price": 470.84,
+      "usdTrend": false,
+      "usdGapPct": -0.68,
+      "spyTrend": true,
+      "spyGapPct": 7.66
+    },
+    {
+      "symbol": "DOC",
+      "category": "stock",
+      "price": 19.9,
+      "usdTrend": true,
+      "usdGapPct": 1.42,
+      "spyTrend": true,
+      "spyGapPct": 9.92
+    },
+    {
+      "symbol": "HSIC",
+      "category": "stock",
+      "price": 83.61,
+      "usdTrend": false,
+      "usdGapPct": -2.22,
+      "spyTrend": true,
+      "spyGapPct": 6.04
+    },
+    {
+      "symbol": "HSY",
+      "category": "stock",
+      "price": 173.445,
+      "usdTrend": true,
+      "usdGapPct": 0.77,
+      "spyTrend": true,
+      "spyGapPct": 9.18
+    },
+    {
+      "symbol": "HPE",
+      "category": "stock",
+      "price": 42.64,
+      "usdTrend": false,
+      "usdGapPct": -18.91,
+      "spyTrend": false,
+      "spyGapPct": -11.62
+    },
+    {
+      "symbol": "HLT",
+      "category": "stock",
+      "price": 351.65,
+      "usdTrend": false,
+      "usdGapPct": -1.79,
+      "spyTrend": true,
+      "spyGapPct": 6.42
+    },
+    {
+      "symbol": "HD",
+      "category": "stock",
+      "price": 330.33,
+      "usdTrend": false,
+      "usdGapPct": -0.5,
+      "spyTrend": true,
+      "spyGapPct": 7.74
+    },
+    {
+      "symbol": "HONA",
+      "category": "stock",
+      "price": 163.175,
+      "usdTrend": true,
+      "usdGapPct": 1.02,
+      "spyTrend": true,
+      "spyGapPct": 9.56
+    },
+    {
+      "symbol": "HON",
+      "category": "stock",
+      "price": 217.31,
+      "usdTrend": false,
+      "usdGapPct": -1.67,
+      "spyTrend": true,
+      "spyGapPct": 6.58
+    },
+    {
+      "symbol": "HRL",
+      "category": "stock",
+      "price": 18.75,
+      "usdTrend": false,
+      "usdGapPct": -11.09,
+      "spyTrend": false,
+      "spyGapPct": -3.63
+    },
+    {
+      "symbol": "HST",
+      "category": "stock",
+      "price": 24.03,
+      "usdTrend": false,
+      "usdGapPct": -3.01,
+      "spyTrend": true,
+      "spyGapPct": 5.13
+    },
+    {
+      "symbol": "HWM",
+      "category": "stock",
+      "price": 235.08,
+      "usdTrend": true,
+      "usdGapPct": 8.4,
+      "spyTrend": true,
+      "spyGapPct": 17.51
+    },
+    {
+      "symbol": "HPQ",
+      "category": "stock",
+      "price": 27.355,
+      "usdTrend": false,
+      "usdGapPct": -9.78,
+      "spyTrend": false,
+      "spyGapPct": -2.07
+    },
+    {
+      "symbol": "HUBB",
+      "category": "stock",
+      "price": 411.87,
+      "usdTrend": false,
+      "usdGapPct": -7.31,
+      "spyTrend": true,
+      "spyGapPct": 0.64
+    },
+    {
+      "symbol": "HUM",
+      "category": "stock",
+      "price": 417.29,
+      "usdTrend": false,
+      "usdGapPct": -0.3,
+      "spyTrend": true,
+      "spyGapPct": 8.16
+    },
+    {
+      "symbol": "HBAN",
+      "category": "stock",
+      "price": 12.645,
+      "usdTrend": false,
+      "usdGapPct": -16.38,
+      "spyTrend": false,
+      "spyGapPct": -9.19
+    },
+    {
+      "symbol": "HII",
+      "category": "stock",
+      "price": 297.7,
+      "usdTrend": true,
+      "usdGapPct": 2.13,
+      "spyTrend": true,
+      "spyGapPct": 10.65
+    },
+    {
+      "symbol": "IBM",
+      "category": "stock",
+      "price": 265.73,
+      "usdTrend": true,
+      "usdGapPct": 7.85,
+      "spyTrend": true,
+      "spyGapPct": 16.86
+    },
+    {
+      "symbol": "IEX",
+      "category": "stock",
+      "price": 222.71,
+      "usdTrend": false,
+      "usdGapPct": -4.37,
+      "spyTrend": true,
+      "spyGapPct": 3.76
+    },
+    {
+      "symbol": "IDXX",
+      "category": "stock",
+      "price": 690.78,
+      "usdTrend": true,
+      "usdGapPct": 8.26,
+      "spyTrend": true,
+      "spyGapPct": 17.05
+    },
+    {
+      "symbol": "ITW",
+      "category": "stock",
+      "price": 266.77,
+      "usdTrend": false,
+      "usdGapPct": -4.32,
+      "spyTrend": true,
+      "spyGapPct": 3.73
+    },
+    {
+      "symbol": "ILMN",
+      "category": "stock",
+      "price": 210.6,
+      "usdTrend": false,
+      "usdGapPct": -10.37,
+      "spyTrend": false,
+      "spyGapPct": -2.42
+    },
+    {
+      "symbol": "INCY",
+      "category": "stock",
+      "price": 117.56,
+      "usdTrend": true,
+      "usdGapPct": 0.18,
+      "spyTrend": true,
+      "spyGapPct": 8.6
+    },
+    {
+      "symbol": "IR",
+      "category": "stock",
+      "price": 80.83,
+      "usdTrend": false,
+      "usdGapPct": -1.18,
+      "spyTrend": true,
+      "spyGapPct": 7.08
+    },
+    {
+      "symbol": "PODD",
+      "category": "stock",
+      "price": 141.09,
+      "usdTrend": false,
+      "usdGapPct": -0.83,
+      "spyTrend": true,
+      "spyGapPct": 7.61
+    },
+    {
+      "symbol": "INTC",
+      "category": "stock",
+      "price": 51.32,
+      "usdTrend": false,
+      "usdGapPct": -29.62,
+      "spyTrend": false,
+      "spyGapPct": -23.1
+    },
+    {
+      "symbol": "IBKR",
+      "category": "stock",
+      "price": 75.15,
+      "usdTrend": false,
+      "usdGapPct": -6.04,
+      "spyTrend": true,
+      "spyGapPct": 2.06
+    },
+    {
+      "symbol": "ICE",
+      "category": "stock",
+      "price": 175.49,
+      "usdTrend": true,
+      "usdGapPct": 3.8,
+      "spyTrend": true,
+      "spyGapPct": 12.42
+    },
+    {
+      "symbol": "IFF",
+      "category": "stock",
+      "price": 79.31,
+      "usdTrend": false,
+      "usdGapPct": -7.72,
+      "spyTrend": true,
+      "spyGapPct": 0.18
+    },
+    {
+      "symbol": "IP",
+      "category": "stock",
+      "price": 29.705,
+      "usdTrend": false,
+      "usdGapPct": -9.81,
+      "spyTrend": false,
+      "spyGapPct": -2.1
+    },
+    {
+      "symbol": "INTU",
+      "category": "stock",
+      "price": 273.03,
+      "usdTrend": false,
+      "usdGapPct": -12.32,
+      "spyTrend": false,
+      "spyGapPct": -4.75
+    },
+    {
+      "symbol": "ISRG",
+      "category": "stock",
+      "price": 401.72,
+      "usdTrend": false,
+      "usdGapPct": -6.61,
+      "spyTrend": true,
+      "spyGapPct": 1.34
+    },
+    {
+      "symbol": "IVZ",
+      "category": "stock",
+      "price": 26.28,
+      "usdTrend": false,
+      "usdGapPct": -8.26,
+      "spyTrend": false,
+      "spyGapPct": -0.45
+    },
+    {
+      "symbol": "INVH",
+      "category": "stock",
+      "price": 27.26,
+      "usdTrend": true,
+      "usdGapPct": 0.94,
+      "spyTrend": true,
+      "spyGapPct": 9.45
+    },
+    {
+      "symbol": "IQV",
+      "category": "stock",
+      "price": 256.22,
+      "usdTrend": false,
+      "usdGapPct": -2.79,
+      "spyTrend": true,
+      "spyGapPct": 5.49
+    },
+    {
+      "symbol": "IRM",
+      "category": "stock",
+      "price": 105.55,
+      "usdTrend": false,
+      "usdGapPct": -4.5,
+      "spyTrend": true,
+      "spyGapPct": 3.69
+    },
+    {
+      "symbol": "JBHT",
+      "category": "stock",
+      "price": 211.18,
+      "usdTrend": false,
+      "usdGapPct": -7.17,
+      "spyTrend": true,
+      "spyGapPct": 0.69
+    },
+    {
+      "symbol": "JBL",
+      "category": "stock",
+      "price": 237.8,
+      "usdTrend": false,
+      "usdGapPct": -9.66,
+      "spyTrend": false,
+      "spyGapPct": -1.75
+    },
+    {
+      "symbol": "JKHY",
+      "category": "stock",
+      "price": 145.045,
+      "usdTrend": false,
+      "usdGapPct": -12.11,
+      "spyTrend": false,
+      "spyGapPct": -4.79
+    },
+    {
+      "symbol": "J",
+      "category": "stock",
+      "price": 142.6,
+      "usdTrend": false,
+      "usdGapPct": -4.55,
+      "spyTrend": true,
+      "spyGapPct": 3.46
+    },
+    {
+      "symbol": "JNJ",
+      "category": "stock",
+      "price": 255.77,
+      "usdTrend": false,
+      "usdGapPct": -4.38,
+      "spyTrend": true,
+      "spyGapPct": 3.67
+    },
+    {
+      "symbol": "JCI",
+      "category": "stock",
+      "price": 132.23,
+      "usdTrend": false,
+      "usdGapPct": -8.37,
+      "spyTrend": false,
+      "spyGapPct": -0.47
+    },
+    {
+      "symbol": "JPM",
+      "category": "stock",
+      "price": 290.485,
+      "usdTrend": false,
+      "usdGapPct": -11.77,
+      "spyTrend": false,
+      "spyGapPct": -4.22
+    },
+    {
+      "symbol": "KDP",
+      "category": "stock",
+      "price": 32.28,
+      "usdTrend": false,
+      "usdGapPct": -6.81,
+      "spyTrend": true,
+      "spyGapPct": 1.03
+    },
+    {
+      "symbol": "KEY",
+      "category": "stock",
+      "price": 17.345,
+      "usdTrend": false,
+      "usdGapPct": -14.61,
+      "spyTrend": false,
+      "spyGapPct": -7.32
+    },
+    {
+      "symbol": "KEYS",
+      "category": "stock",
+      "price": 302.65,
+      "usdTrend": false,
+      "usdGapPct": -3.21,
+      "spyTrend": true,
+      "spyGapPct": 5.27
+    },
+    {
+      "symbol": "KMB",
+      "category": "stock",
+      "price": 103.66,
+      "usdTrend": false,
+      "usdGapPct": -2.6,
+      "spyTrend": true,
+      "spyGapPct": 5.58
+    },
+    {
+      "symbol": "KIM",
+      "category": "stock",
+      "price": 24.47,
+      "usdTrend": true,
+      "usdGapPct": 0.14,
+      "spyTrend": true,
+      "spyGapPct": 8.46
+    },
+    {
+      "symbol": "KMI",
+      "category": "stock",
+      "price": 30.83,
+      "usdTrend": false,
+      "usdGapPct": -4.82,
+      "spyTrend": true,
+      "spyGapPct": 3.29
+    },
+    {
+      "symbol": "KKR",
+      "category": "stock",
+      "price": 85.08,
+      "usdTrend": false,
+      "usdGapPct": -8.61,
+      "spyTrend": false,
+      "spyGapPct": -0.9
+    },
+    {
+      "symbol": "KLAC",
+      "category": "stock",
+      "price": 132.69,
+      "usdTrend": false,
+      "usdGapPct": -14.93,
+      "spyTrend": false,
+      "spyGapPct": -7.44
+    },
+    {
+      "symbol": "KHC",
+      "category": "stock",
+      "price": 23.65,
+      "usdTrend": false,
+      "usdGapPct": -3.06,
+      "spyTrend": true,
+      "spyGapPct": 5.02
+    },
+    {
+      "symbol": "KR",
+      "category": "stock",
+      "price": 66.18,
+      "usdTrend": false,
+      "usdGapPct": -0.57,
+      "spyTrend": true,
+      "spyGapPct": 7.72
+    },
+    {
+      "symbol": "LHX",
+      "category": "stock",
+      "price": 262.2,
+      "usdTrend": true,
+      "usdGapPct": 1.45,
+      "spyTrend": true,
+      "spyGapPct": 9.96
+    },
+    {
+      "symbol": "LH",
+      "category": "stock",
+      "price": 373.82,
+      "usdTrend": true,
+      "usdGapPct": 5.63,
+      "spyTrend": true,
+      "spyGapPct": 14.35
+    },
+    {
+      "symbol": "LRCX",
+      "category": "stock",
+      "price": 171.29,
+      "usdTrend": false,
+      "usdGapPct": -26.77,
+      "spyTrend": false,
+      "spyGapPct": -20.16
+    },
+    {
+      "symbol": "LVS",
+      "category": "stock",
+      "price": 36.455,
+      "usdTrend": false,
+      "usdGapPct": -4.1,
+      "spyTrend": true,
+      "spyGapPct": 3.96
+    },
+    {
+      "symbol": "LDOS",
+      "category": "stock",
+      "price": 134.75,
+      "usdTrend": true,
+      "usdGapPct": 2.47,
+      "spyTrend": true,
+      "spyGapPct": 11.05
+    },
+    {
+      "symbol": "LEN",
+      "category": "stock",
+      "price": 71.43,
+      "usdTrend": false,
+      "usdGapPct": -12.39,
+      "spyTrend": false,
+      "spyGapPct": -4.99
+    },
+    {
+      "symbol": "LII",
+      "category": "stock",
+      "price": 351.595,
+      "usdTrend": false,
+      "usdGapPct": -0.59,
+      "spyTrend": true,
+      "spyGapPct": 7.85
+    },
+    {
+      "symbol": "LLY",
+      "category": "stock",
+      "price": 1347.18,
+      "usdTrend": true,
+      "usdGapPct": 0.68,
+      "spyTrend": true,
+      "spyGapPct": 9.05
+    },
+    {
+      "symbol": "LIN",
+      "category": "stock",
+      "price": 488.07,
+      "usdTrend": false,
+      "usdGapPct": -4.39,
+      "spyTrend": true,
+      "spyGapPct": 3.65
+    },
+    {
+      "symbol": "LYV",
+      "category": "stock",
+      "price": 193.41,
+      "usdTrend": true,
+      "usdGapPct": 7.91,
+      "spyTrend": true,
+      "spyGapPct": 16.92
+    },
+    {
+      "symbol": "LMT",
+      "category": "stock",
+      "price": 588.29,
+      "usdTrend": true,
+      "usdGapPct": 0.7,
+      "spyTrend": true,
+      "spyGapPct": 9.1
+    },
+    {
+      "symbol": "L",
+      "category": "stock",
+      "price": 102.045,
+      "usdTrend": false,
+      "usdGapPct": -6.97,
+      "spyTrend": true,
+      "spyGapPct": 0.9
+    },
+    {
+      "symbol": "LOW",
+      "category": "stock",
+      "price": 216.745,
+      "usdTrend": true,
+      "usdGapPct": 0.81,
+      "spyTrend": true,
+      "spyGapPct": 9.11
+    },
+    {
+      "symbol": "LULU",
+      "category": "stock",
+      "price": 90.46,
+      "usdTrend": false,
+      "usdGapPct": -11.44,
+      "spyTrend": false,
+      "spyGapPct": -3.98
+    },
+    {
+      "symbol": "LITE",
+      "category": "stock",
+      "price": 585.43,
+      "usdTrend": false,
+      "usdGapPct": -17.56,
+      "spyTrend": false,
+      "spyGapPct": -9.93
+    },
+    {
+      "symbol": "LYB",
+      "category": "stock",
+      "price": 46.43,
+      "usdTrend": false,
+      "usdGapPct": -22.53,
+      "spyTrend": false,
+      "spyGapPct": -15.82
+    },
+    {
+      "symbol": "MTB",
+      "category": "stock",
+      "price": 184.28,
+      "usdTrend": false,
+      "usdGapPct": -14.31,
+      "spyTrend": false,
+      "spyGapPct": -6.98
+    },
+    {
+      "symbol": "MPC",
+      "category": "stock",
+      "price": 335.34,
+      "usdTrend": false,
+      "usdGapPct": -18.33,
+      "spyTrend": false,
+      "spyGapPct": -11.15
+    },
+    {
+      "symbol": "MAR",
+      "category": "stock",
+      "price": 397.96,
+      "usdTrend": false,
+      "usdGapPct": -1.88,
+      "spyTrend": true,
+      "spyGapPct": 6.29
+    },
+    {
+      "symbol": "MRSH",
+      "category": "stock",
+      "price": 205.95,
+      "usdTrend": true,
+      "usdGapPct": 2.84,
+      "spyTrend": true,
+      "spyGapPct": 11.34
+    },
+    {
+      "symbol": "MLM",
+      "category": "stock",
+      "price": 546.545,
+      "usdTrend": true,
+      "usdGapPct": 5.19,
+      "spyTrend": true,
+      "spyGapPct": 13.98
+    },
+    {
+      "symbol": "MRVL",
+      "category": "stock",
+      "price": 149.28,
+      "usdTrend": false,
+      "usdGapPct": -20.94,
+      "spyTrend": false,
+      "spyGapPct": -13.6
+    },
+    {
+      "symbol": "MAS",
+      "category": "stock",
+      "price": 77.125,
+      "usdTrend": false,
+      "usdGapPct": -3.71,
+      "spyTrend": true,
+      "spyGapPct": 4.25
+    },
+    {
+      "symbol": "MA",
+      "category": "stock",
+      "price": 640.155,
+      "usdTrend": true,
+      "usdGapPct": 0.47,
+      "spyTrend": true,
+      "spyGapPct": 8.85
+    },
+    {
+      "symbol": "MKC",
+      "category": "stock",
+      "price": 48.02,
+      "usdTrend": true,
+      "usdGapPct": 1.36,
+      "spyTrend": true,
+      "spyGapPct": 9.86
+    },
+    {
+      "symbol": "MCD",
+      "category": "stock",
+      "price": 282.8,
+      "usdTrend": true,
+      "usdGapPct": 7.06,
+      "spyTrend": true,
+      "spyGapPct": 15.9
+    },
+    {
+      "symbol": "MCK",
+      "category": "stock",
+      "price": 1043.44,
+      "usdTrend": true,
+      "usdGapPct": 1.24,
+      "spyTrend": true,
+      "spyGapPct": 9.66
+    },
+    {
+      "symbol": "MDT",
+      "category": "stock",
+      "price": 94.29,
+      "usdTrend": false,
+      "usdGapPct": -1.68,
+      "spyTrend": true,
+      "spyGapPct": 6.59
+    },
+    {
+      "symbol": "MRK",
+      "category": "stock",
+      "price": 135.97,
+      "usdTrend": false,
+      "usdGapPct": -5.29,
+      "spyTrend": true,
+      "spyGapPct": 2.77
+    },
+    {
+      "symbol": "META",
+      "category": "stock",
+      "price": 657.98,
+      "usdTrend": true,
+      "usdGapPct": 0.74,
+      "spyTrend": true,
+      "spyGapPct": 9.41
+    },
+    {
+      "symbol": "MET",
+      "category": "stock",
+      "price": 85.27,
+      "usdTrend": false,
+      "usdGapPct": -14.23,
+      "spyTrend": false,
+      "spyGapPct": -6.93
+    },
+    {
+      "symbol": "MTD",
+      "category": "stock",
+      "price": 1599.87,
+      "usdTrend": false,
+      "usdGapPct": -4.37,
+      "spyTrend": true,
+      "spyGapPct": 3.66
+    },
+    {
+      "symbol": "MGM",
+      "category": "stock",
+      "price": 32.64,
+      "usdTrend": true,
+      "usdGapPct": 3.34,
+      "spyTrend": true,
+      "spyGapPct": 11.89
+    },
+    {
+      "symbol": "MCHP",
+      "category": "stock",
+      "price": 56.74,
+      "usdTrend": false,
+      "usdGapPct": -16.25,
+      "spyTrend": false,
+      "spyGapPct": -8.85
+    },
+    {
+      "symbol": "MU",
+      "category": "stock",
+      "price": 743.51,
+      "usdTrend": false,
+      "usdGapPct": -8.47,
+      "spyTrend": false,
+      "spyGapPct": -0.28
+    },
+    {
+      "symbol": "MSFT",
+      "category": "stock",
+      "price": 422.34,
+      "usdTrend": false,
+      "usdGapPct": -17.08,
+      "spyTrend": false,
+      "spyGapPct": -9.92
+    },
+    {
+      "symbol": "MAA",
+      "category": "stock",
+      "price": 116.64,
+      "usdTrend": false,
+      "usdGapPct": -0.4,
+      "spyTrend": true,
+      "spyGapPct": 8.03
+    },
+    {
+      "symbol": "MRNA",
+      "category": "stock",
+      "price": 218.63,
+      "usdTrend": false,
+      "usdGapPct": -3.52,
+      "spyTrend": true,
+      "spyGapPct": 4.58
+    },
+    {
       "symbol": "MDLZ",
       "category": "stock",
-      "price": 62.98,
+      "price": 63.31,
       "usdTrend": false,
-      "usdGapPct": -2.62,
+      "usdGapPct": -2.26,
       "spyTrend": true,
-      "spyGapPct": 4.39
+      "spyGapPct": 5.93
     },
     {
       "symbol": "MPWR",
       "category": "stock",
-      "price": 1288.465,
+      "price": 1280.12,
       "usdTrend": false,
-      "usdGapPct": -1.08,
+      "usdGapPct": -1.5,
       "spyTrend": true,
-      "spyGapPct": 6.16
+      "spyGapPct": 6.86
     },
     {
       "symbol": "MNST",
       "category": "stock",
-      "price": 42.92,
+      "price": 43.39,
       "usdTrend": false,
-      "usdGapPct": -4.29,
+      "usdGapPct": -3.24,
       "spyTrend": true,
-      "spyGapPct": 2.72
+      "spyGapPct": 4.99
     },
     {
       "symbol": "MCO",
       "category": "stock",
-      "price": 467.72,
+      "price": 455.26,
       "usdTrend": false,
-      "usdGapPct": -3.55,
+      "usdGapPct": -6.22,
       "spyTrend": true,
-      "spyGapPct": 3.45
+      "spyGapPct": 1.69
     },
     {
       "symbol": "MS",
       "category": "stock",
-      "price": 160.39,
+      "price": 158.28,
       "usdTrend": false,
-      "usdGapPct": -11.32,
+      "usdGapPct": -12.2,
       "spyTrend": false,
-      "spyGapPct": -4.74
-    },
-    {
-      "symbol": "MOS",
-      "category": "stock",
-      "price": 20.875,
-      "usdTrend": true,
-      "usdGapPct": 3.83,
-      "spyTrend": true,
-      "spyGapPct": 11.31
+      "spyGapPct": -4.64
     },
     {
       "symbol": "MSI",
       "category": "stock",
-      "price": 554.8,
+      "price": 542.37,
       "usdTrend": true,
-      "usdGapPct": 9.98,
+      "usdGapPct": 7.07,
       "spyTrend": true,
-      "spyGapPct": 17.77
+      "spyGapPct": 15.89
     },
     {
       "symbol": "MSCI",
       "category": "stock",
-      "price": 632.89,
+      "price": 628.02,
       "usdTrend": true,
-      "usdGapPct": 2.11,
+      "usdGapPct": 1.01,
       "spyTrend": true,
       "spyGapPct": 9.42
     },
     {
       "symbol": "NDAQ",
       "category": "stock",
-      "price": 109.4,
+      "price": 108.64,
       "usdTrend": true,
-      "usdGapPct": 5.2,
+      "usdGapPct": 4.09,
       "spyTrend": true,
-      "spyGapPct": 12.71
+      "spyGapPct": 12.73
     },
     {
       "symbol": "NTAP",
       "category": "stock",
-      "price": 164.925,
+      "price": 169.69,
       "usdTrend": false,
-      "usdGapPct": -15.11,
+      "usdGapPct": -12.1,
       "spyTrend": false,
-      "spyGapPct": -8.59
+      "spyGapPct": -4.31
     },
     {
       "symbol": "NFLX",
       "category": "stock",
-      "price": 59.38,
+      "price": 58.55,
       "usdTrend": false,
-      "usdGapPct": -6.93,
-      "spyTrend": true,
-      "spyGapPct": 0.03
+      "usdGapPct": -8.01,
+      "spyTrend": false,
+      "spyGapPct": -0.05
     },
     {
       "symbol": "NEM",
       "category": "stock",
-      "price": 103.435,
+      "price": 103.08,
       "usdTrend": false,
-      "usdGapPct": -7.59,
-      "spyTrend": false,
-      "spyGapPct": -0.75
+      "usdGapPct": -7.71,
+      "spyTrend": true,
+      "spyGapPct": 0.21
     },
     {
       "symbol": "NWSA",
       "category": "stock",
-      "price": 25.97,
+      "price": 25.61,
       "usdTrend": false,
-      "usdGapPct": -6.9,
-      "spyTrend": true,
-      "spyGapPct": 0.05
-    },
-    {
-      "symbol": "NWS",
-      "category": "stock",
-      "price": 29.19,
-      "usdTrend": false,
-      "usdGapPct": -5.23,
-      "spyTrend": true,
-      "spyGapPct": 1.83
-    },
-    {
-      "symbol": "NEE",
-      "category": "stock",
-      "price": 80.27,
-      "usdTrend": false,
-      "usdGapPct": -3.15,
-      "spyTrend": true,
-      "spyGapPct": 3.83
-    },
-    {
-      "symbol": "NKE",
-      "category": "stock",
-      "price": 34.51,
-      "usdTrend": false,
-      "usdGapPct": -5.44,
-      "spyTrend": true,
-      "spyGapPct": 1.51
-    },
-    {
-      "symbol": "NI",
-      "category": "stock",
-      "price": 42.245,
-      "usdTrend": false,
-      "usdGapPct": -3.29,
-      "spyTrend": true,
-      "spyGapPct": 3.69
-    },
-    {
-      "symbol": "NDSN",
-      "category": "stock",
-      "price": 324.74,
-      "usdTrend": false,
-      "usdGapPct": -0.31,
-      "spyTrend": true,
-      "spyGapPct": 6.99
-    },
-    {
-      "symbol": "NSC",
-      "category": "stock",
-      "price": 317,
-      "usdTrend": false,
-      "usdGapPct": -3.23,
-      "spyTrend": true,
-      "spyGapPct": 3.83
-    },
-    {
-      "symbol": "NTRS",
-      "category": "stock",
-      "price": 152.51,
-      "usdTrend": false,
-      "usdGapPct": -9.87,
-      "spyTrend": false,
-      "spyGapPct": -3.27
-    },
-    {
-      "symbol": "NOC",
-      "category": "stock",
-      "price": 574.63,
-      "usdTrend": true,
-      "usdGapPct": 6.81,
-      "spyTrend": true,
-      "spyGapPct": 14.47
-    },
-    {
-      "symbol": "NCLH",
-      "category": "stock",
-      "price": 18.195,
-      "usdTrend": true,
-      "usdGapPct": 6.98,
-      "spyTrend": true,
-      "spyGapPct": 14.6
-    },
-    {
-      "symbol": "NRG",
-      "category": "stock",
-      "price": 99.94,
-      "usdTrend": true,
-      "usdGapPct": 2.77,
-      "spyTrend": true,
-      "spyGapPct": 10.34
-    },
-    {
-      "symbol": "NUE",
-      "category": "stock",
-      "price": 244.95,
-      "usdTrend": false,
-      "usdGapPct": -4.82,
-      "spyTrend": true,
-      "spyGapPct": 2.14
-    },
-    {
-      "symbol": "NVDA",
-      "category": "stock",
-      "price": 123.54,
-      "usdTrend": false,
-      "usdGapPct": -33.17,
-      "spyTrend": false,
-      "spyGapPct": -27.88
-    },
-    {
-      "symbol": "NVR",
-      "category": "stock",
-      "price": 5206.36,
-      "usdTrend": false,
-      "usdGapPct": -11.14,
-      "spyTrend": false,
-      "spyGapPct": -4.6
-    },
-    {
-      "symbol": "NXPI",
-      "category": "stock",
-      "price": 240.51,
-      "usdTrend": false,
-      "usdGapPct": -3.64,
-      "spyTrend": true,
-      "spyGapPct": 3.33
-    },
-    {
-      "symbol": "ORLY",
-      "category": "stock",
-      "price": 89.96,
-      "usdTrend": false,
-      "usdGapPct": -0.42,
-      "spyTrend": true,
-      "spyGapPct": 6.76
-    },
-    {
-      "symbol": "OXY",
-      "category": "stock",
-      "price": 49.14,
-      "usdTrend": false,
-      "usdGapPct": -15.36,
-      "spyTrend": false,
-      "spyGapPct": -9.04
-    },
-    {
-      "symbol": "OKTA",
-      "category": "stock",
-      "price": 196.34,
-      "usdTrend": false,
-      "usdGapPct": -3.57,
-      "spyTrend": true,
-      "spyGapPct": 3.54
-    },
-    {
-      "symbol": "ODFL",
-      "category": "stock",
-      "price": 166.05,
-      "usdTrend": false,
-      "usdGapPct": -6.54,
-      "spyTrend": true,
-      "spyGapPct": 0.34
-    },
-    {
-      "symbol": "OMC",
-      "category": "stock",
-      "price": 89.735,
-      "usdTrend": true,
-      "usdGapPct": 5.76,
-      "spyTrend": true,
-      "spyGapPct": 13.28
-    },
-    {
-      "symbol": "ON",
-      "category": "stock",
-      "price": 60.97,
-      "usdTrend": false,
-      "usdGapPct": -14.44,
-      "spyTrend": false,
-      "spyGapPct": -7.98
-    },
-    {
-      "symbol": "OKE",
-      "category": "stock",
-      "price": 87.81,
-      "usdTrend": false,
-      "usdGapPct": -2.77,
-      "spyTrend": true,
-      "spyGapPct": 4.37
-    },
-    {
-      "symbol": "ORCL",
-      "category": "stock",
-      "price": 98.56,
-      "usdTrend": false,
-      "usdGapPct": -18.78,
-      "spyTrend": false,
-      "spyGapPct": -12.55
-    },
-    {
-      "symbol": "OTIS",
-      "category": "stock",
-      "price": 69.83,
-      "usdTrend": false,
-      "usdGapPct": -6.17,
-      "spyTrend": true,
-      "spyGapPct": 0.57
-    },
-    {
-      "symbol": "PCAR",
-      "category": "stock",
-      "price": 106.38,
-      "usdTrend": false,
-      "usdGapPct": -0.75,
-      "spyTrend": true,
-      "spyGapPct": 6.49
-    },
-    {
-      "symbol": "PKG",
-      "category": "stock",
-      "price": 238.81,
-      "usdTrend": false,
-      "usdGapPct": -2,
-      "spyTrend": true,
-      "spyGapPct": 5.12
-    },
-    {
-      "symbol": "PLTR",
-      "category": "stock",
-      "price": 175.93,
-      "usdTrend": false,
-      "usdGapPct": -2.86,
-      "spyTrend": true,
-      "spyGapPct": 4.44
-    },
-    {
-      "symbol": "PANW",
-      "category": "stock",
-      "price": 430.04,
-      "usdTrend": true,
-      "usdGapPct": 14.05,
-      "spyTrend": true,
-      "spyGapPct": 22.32
-    },
-    {
-      "symbol": "PH",
-      "category": "stock",
-      "price": 935.03,
-      "usdTrend": false,
-      "usdGapPct": -0.18,
-      "spyTrend": true,
-      "spyGapPct": 7.13
-    },
-    {
-      "symbol": "PAYX",
-      "category": "stock",
-      "price": 109.32,
-      "usdTrend": false,
-      "usdGapPct": -2.8,
-      "spyTrend": true,
-      "spyGapPct": 4.2
-    },
-    {
-      "symbol": "PYPL",
-      "category": "stock",
-      "price": 54.4,
-      "usdTrend": false,
-      "usdGapPct": -4.75,
-      "spyTrend": true,
-      "spyGapPct": 2.19
-    },
-    {
-      "symbol": "PNR",
-      "category": "stock",
-      "price": 67.53,
-      "usdTrend": true,
-      "usdGapPct": 5.89,
-      "spyTrend": true,
-      "spyGapPct": 13.29
-    },
-    {
-      "symbol": "PEP",
-      "category": "stock",
-      "price": 138.81,
-      "usdTrend": true,
-      "usdGapPct": 1.57,
-      "spyTrend": true,
-      "spyGapPct": 8.89
-    },
-    {
-      "symbol": "PFE",
-      "category": "stock",
-      "price": 27.94,
-      "usdTrend": false,
-      "usdGapPct": -3.35,
-      "spyTrend": true,
-      "spyGapPct": 3.73
-    },
-    {
-      "symbol": "PCG",
-      "category": "stock",
-      "price": 14.415,
-      "usdTrend": true,
-      "usdGapPct": 7.19,
-      "spyTrend": true,
-      "spyGapPct": 14.88
-    },
-    {
-      "symbol": "PM",
-      "category": "stock",
-      "price": 181.98,
-      "usdTrend": false,
-      "usdGapPct": -6.67,
-      "spyTrend": true,
-      "spyGapPct": 0.22
-    },
-    {
-      "symbol": "PSX",
-      "category": "stock",
-      "price": 234.275,
-      "usdTrend": false,
-      "usdGapPct": -11.16,
-      "spyTrend": false,
-      "spyGapPct": -4.51
-    },
-    {
-      "symbol": "PNW",
-      "category": "stock",
-      "price": 96.85,
-      "usdTrend": false,
-      "usdGapPct": -6.04,
-      "spyTrend": true,
-      "spyGapPct": 0.81
-    },
-    {
-      "symbol": "PNC",
-      "category": "stock",
-      "price": 193.515,
-      "usdTrend": false,
-      "usdGapPct": -12.51,
-      "spyTrend": false,
-      "spyGapPct": -6.09
-    },
-    {
-      "symbol": "PPG",
-      "category": "stock",
-      "price": 117.18,
-      "usdTrend": true,
-      "usdGapPct": 0.09,
-      "spyTrend": true,
-      "spyGapPct": 7.25
-    },
-    {
-      "symbol": "PPL",
-      "category": "stock",
-      "price": 32.565,
-      "usdTrend": false,
-      "usdGapPct": -6.89,
-      "spyTrend": false,
-      "spyGapPct": -0.11
-    },
-    {
-      "symbol": "PFG",
-      "category": "stock",
-      "price": 94.205,
-      "usdTrend": false,
-      "usdGapPct": -14.04,
-      "spyTrend": false,
-      "spyGapPct": -7.73
-    },
-    {
-      "symbol": "PG",
-      "category": "stock",
-      "price": 172.715,
-      "usdTrend": true,
-      "usdGapPct": 4.99,
-      "spyTrend": true,
-      "spyGapPct": 12.49
-    },
-    {
-      "symbol": "PGR",
-      "category": "stock",
-      "price": 220.135,
-      "usdTrend": false,
-      "usdGapPct": -3.04,
-      "spyTrend": true,
-      "spyGapPct": 3.97
-    },
-    {
-      "symbol": "PLD",
-      "category": "stock",
-      "price": 127.19,
-      "usdTrend": false,
-      "usdGapPct": -0.38,
-      "spyTrend": true,
-      "spyGapPct": 6.91
-    },
-    {
-      "symbol": "PRU",
-      "category": "stock",
-      "price": 106.255,
-      "usdTrend": false,
-      "usdGapPct": -9.69,
-      "spyTrend": false,
-      "spyGapPct": -3.13
-    },
-    {
-      "symbol": "PTC",
-      "category": "stock",
-      "price": 196.4,
-      "usdTrend": true,
-      "usdGapPct": 1.19,
-      "spyTrend": true,
-      "spyGapPct": 8.53
-    },
-    {
-      "symbol": "PEG",
-      "category": "stock",
-      "price": 72.64,
-      "usdTrend": false,
-      "usdGapPct": -0.96,
-      "spyTrend": true,
-      "spyGapPct": 6.2
-    },
-    {
-      "symbol": "PSA",
-      "category": "stock",
-      "price": 324.745,
-      "usdTrend": true,
-      "usdGapPct": 1.82,
-      "spyTrend": true,
-      "spyGapPct": 9.09
-    },
-    {
-      "symbol": "PHM",
-      "category": "stock",
-      "price": 119.895,
-      "usdTrend": false,
-      "usdGapPct": -2.71,
-      "spyTrend": true,
-      "spyGapPct": 4.27
-    },
-    {
-      "symbol": "Q",
-      "category": "stock",
-      "price": 102.8,
-      "usdTrend": false,
-      "usdGapPct": -12.65,
-      "spyTrend": false,
-      "spyGapPct": -6.15
-    },
-    {
-      "symbol": "QCOM",
-      "category": "stock",
-      "price": 148.5,
-      "usdTrend": false,
-      "usdGapPct": -12.88,
-      "spyTrend": false,
-      "spyGapPct": -6.4
-    },
-    {
-      "symbol": "PWR",
-      "category": "stock",
-      "price": 588.88,
-      "usdTrend": false,
-      "usdGapPct": -4.81,
-      "spyTrend": true,
-      "spyGapPct": 2.24
-    },
-    {
-      "symbol": "DGX",
-      "category": "stock",
-      "price": 262.52,
-      "usdTrend": true,
-      "usdGapPct": 4.4,
-      "spyTrend": true,
-      "spyGapPct": 11.86
-    },
-    {
-      "symbol": "RL",
-      "category": "stock",
-      "price": 385.12,
-      "usdTrend": false,
-      "usdGapPct": -0.43,
-      "spyTrend": true,
-      "spyGapPct": 6.8
-    },
-    {
-      "symbol": "RJF",
-      "category": "stock",
-      "price": 150.63,
-      "usdTrend": false,
-      "usdGapPct": -6.13,
-      "spyTrend": true,
-      "spyGapPct": 0.71
-    },
-    {
-      "symbol": "RDDT",
-      "category": "stock",
-      "price": 94.08,
-      "usdTrend": false,
-      "usdGapPct": -19.61,
-      "spyTrend": false,
-      "spyGapPct": -13.23
-    },
-    {
-      "symbol": "O",
-      "category": "stock",
-      "price": 59.15,
-      "usdTrend": true,
-      "usdGapPct": 2.75,
-      "spyTrend": true,
-      "spyGapPct": 10.15
-    },
-    {
-      "symbol": "REG",
-      "category": "stock",
-      "price": 74.18,
-      "usdTrend": false,
-      "usdGapPct": -0.03,
-      "spyTrend": true,
-      "spyGapPct": 7.22
-    },
-    {
-      "symbol": "REGN",
-      "category": "stock",
-      "price": 1035.73,
-      "usdTrend": true,
-      "usdGapPct": 15.89,
-      "spyTrend": true,
-      "spyGapPct": 23.98
-    },
-    {
-      "symbol": "RF",
-      "category": "stock",
-      "price": 23.93,
-      "usdTrend": false,
-      "usdGapPct": -13.27,
-      "spyTrend": false,
-      "spyGapPct": -6.91
-    },
-    {
-      "symbol": "RSG",
-      "category": "stock",
-      "price": 244.57,
-      "usdTrend": true,
-      "usdGapPct": 1.85,
-      "spyTrend": true,
-      "spyGapPct": 9.14
-    },
-    {
-      "symbol": "RMD",
-      "category": "stock",
-      "price": 239.66,
-      "usdTrend": true,
-      "usdGapPct": 0.68,
-      "spyTrend": true,
-      "spyGapPct": 8.01
-    },
-    {
-      "symbol": "RVTY",
-      "category": "stock",
-      "price": 146.64,
-      "usdTrend": false,
-      "usdGapPct": -5.27,
-      "spyTrend": true,
-      "spyGapPct": 1.68
-    },
-    {
-      "symbol": "HOOD",
-      "category": "stock",
-      "price": 66.91,
-      "usdTrend": false,
-      "usdGapPct": -21.73,
-      "spyTrend": false,
-      "spyGapPct": -15.59
-    },
-    {
-      "symbol": "RKT",
-      "category": "stock",
-      "price": 15.71,
-      "usdTrend": true,
-      "usdGapPct": 18.79,
-      "spyTrend": true,
-      "spyGapPct": 27.07
-    },
-    {
-      "symbol": "ROK",
-      "category": "stock",
-      "price": 382.78,
-      "usdTrend": false,
-      "usdGapPct": -7.38,
-      "spyTrend": false,
-      "spyGapPct": -0.47
-    },
-    {
-      "symbol": "ROL",
-      "category": "stock",
-      "price": 37.785,
-      "usdTrend": true,
-      "usdGapPct": 5.62,
-      "spyTrend": true,
-      "spyGapPct": 13.12
-    },
-    {
-      "symbol": "ROP",
-      "category": "stock",
-      "price": 457.055,
-      "usdTrend": true,
-      "usdGapPct": 2.91,
-      "spyTrend": true,
-      "spyGapPct": 10.16
-    },
-    {
-      "symbol": "ROST",
-      "category": "stock",
-      "price": 192.86,
-      "usdTrend": false,
-      "usdGapPct": -13.95,
-      "spyTrend": false,
-      "spyGapPct": -7.56
-    },
-    {
-      "symbol": "RCL",
-      "category": "stock",
-      "price": 316.1,
-      "usdTrend": true,
-      "usdGapPct": 2.87,
-      "spyTrend": true,
-      "spyGapPct": 10.23
-    },
-    {
-      "symbol": "RTX",
-      "category": "stock",
-      "price": 205.175,
-      "usdTrend": true,
-      "usdGapPct": 5.02,
-      "spyTrend": true,
-      "spyGapPct": 12.61
-    },
-    {
-      "symbol": "SPGI",
-      "category": "stock",
-      "price": 446.55,
-      "usdTrend": false,
-      "usdGapPct": -0.45,
-      "spyTrend": true,
-      "spyGapPct": 6.7
-    },
-    {
-      "symbol": "CRM",
-      "category": "stock",
-      "price": 164.485,
-      "usdTrend": false,
-      "usdGapPct": -23.34,
-      "spyTrend": false,
-      "spyGapPct": -17.5
-    },
-    {
-      "symbol": "SNDK",
-      "category": "stock",
-      "price": 86.18,
-      "usdTrend": false,
-      "usdGapPct": -35.28,
-      "spyTrend": false,
-      "spyGapPct": -29.93
-    },
-    {
-      "symbol": "SBAC",
-      "category": "stock",
-      "price": 178.03,
-      "usdTrend": false,
-      "usdGapPct": -1.32,
-      "spyTrend": true,
-      "spyGapPct": 5.89
-    },
-    {
-      "symbol": "SLB",
-      "category": "stock",
-      "price": 42.65,
-      "usdTrend": false,
-      "usdGapPct": -14.14,
-      "spyTrend": false,
-      "spyGapPct": -7.81
-    },
-    {
-      "symbol": "STX",
-      "category": "stock",
-      "price": 525.53,
-      "usdTrend": false,
-      "usdGapPct": -13.4,
-      "spyTrend": false,
-      "spyGapPct": -6.65
-    },
-    {
-      "symbol": "SRE",
-      "category": "stock",
-      "price": 78.04,
-      "usdTrend": false,
-      "usdGapPct": -3.47,
-      "spyTrend": true,
-      "spyGapPct": 3.62
-    },
-    {
-      "symbol": "NOW",
-      "category": "stock",
-      "price": 78.01,
-      "usdTrend": false,
-      "usdGapPct": -31.5,
-      "spyTrend": false,
-      "spyGapPct": -26.07
-    },
-    {
-      "symbol": "SN",
-      "category": "stock",
-      "price": 239.26,
-      "usdTrend": true,
-      "usdGapPct": 10.87,
-      "spyTrend": true,
-      "spyGapPct": 18.64
-    },
-    {
-      "symbol": "SHW",
-      "category": "stock",
-      "price": 343.45,
-      "usdTrend": true,
-      "usdGapPct": 0.29,
-      "spyTrend": true,
-      "spyGapPct": 7.51
-    },
-    {
-      "symbol": "SPG",
-      "category": "stock",
-      "price": 226.27,
-      "usdTrend": true,
-      "usdGapPct": 2.92,
-      "spyTrend": true,
-      "spyGapPct": 10.27
-    },
-    {
-      "symbol": "SKYD",
-      "category": "stock",
-      "price": 7.73,
-      "usdTrend": true,
-      "usdGapPct": 2.45,
-      "spyTrend": true,
-      "spyGapPct": 10.25
-    },
-    {
-      "symbol": "SWKS",
-      "category": "stock",
-      "price": 77.19,
-      "usdTrend": false,
-      "usdGapPct": -5.93,
-      "spyTrend": true,
-      "spyGapPct": 0.97
-    },
-    {
-      "symbol": "SJM",
-      "category": "stock",
-      "price": 127.51,
-      "usdTrend": false,
-      "usdGapPct": -1.03,
-      "spyTrend": true,
-      "spyGapPct": 6.09
-    },
-    {
-      "symbol": "SW",
-      "category": "stock",
-      "price": 38.42,
-      "usdTrend": false,
-      "usdGapPct": -8.02,
-      "spyTrend": false,
-      "spyGapPct": -1.26
-    },
-    {
-      "symbol": "SNA",
-      "category": "stock",
-      "price": 340.59,
-      "usdTrend": false,
-      "usdGapPct": -5.79,
-      "spyTrend": true,
-      "spyGapPct": 1.1
-    },
-    {
-      "symbol": "SOLV",
-      "category": "stock",
-      "price": 85.25,
-      "usdTrend": false,
-      "usdGapPct": -1.39,
-      "spyTrend": true,
-      "spyGapPct": 5.8
-    },
-    {
-      "symbol": "SO",
-      "category": "stock",
-      "price": 92.39,
-      "usdTrend": true,
-      "usdGapPct": 0.32,
-      "spyTrend": true,
-      "spyGapPct": 7.55
-    },
-    {
-      "symbol": "LUV",
-      "category": "stock",
-      "price": 42.17,
-      "usdTrend": false,
-      "usdGapPct": -3.57,
-      "spyTrend": true,
-      "spyGapPct": 3.37
-    },
-    {
-      "symbol": "SWK",
-      "category": "stock",
-      "price": 98.16,
-      "usdTrend": false,
-      "usdGapPct": -5.23,
-      "spyTrend": true,
-      "spyGapPct": 1.51
-    },
-    {
-      "symbol": "SBUX",
-      "category": "stock",
-      "price": 104.42,
-      "usdTrend": true,
-      "usdGapPct": 1.03,
-      "spyTrend": true,
-      "spyGapPct": 8.28
-    },
-    {
-      "symbol": "STT",
-      "category": "stock",
-      "price": 153.82,
-      "usdTrend": false,
-      "usdGapPct": -8.3,
-      "spyTrend": false,
-      "spyGapPct": -1.53
-    },
-    {
-      "symbol": "STLD",
-      "category": "stock",
-      "price": 206.47,
-      "usdTrend": false,
-      "usdGapPct": -11.15,
-      "spyTrend": false,
-      "spyGapPct": -4.54
-    },
-    {
-      "symbol": "STE",
-      "category": "stock",
-      "price": 248.93,
-      "usdTrend": true,
-      "usdGapPct": 3.33,
-      "spyTrend": true,
-      "spyGapPct": 10.66
-    },
-    {
-      "symbol": "SYK",
-      "category": "stock",
-      "price": 292.88,
-      "usdTrend": false,
-      "usdGapPct": -4.46,
-      "spyTrend": true,
-      "spyGapPct": 2.41
-    },
-    {
-      "symbol": "SMCI",
-      "category": "stock",
-      "price": 21.19,
-      "usdTrend": false,
-      "usdGapPct": -30.27,
-      "spyTrend": false,
-      "spyGapPct": -24.72
-    },
-    {
-      "symbol": "SYF",
-      "category": "stock",
-      "price": 61.56,
-      "usdTrend": false,
-      "usdGapPct": -13.71,
-      "spyTrend": false,
-      "spyGapPct": -7.31
-    },
-    {
-      "symbol": "SNPS",
-      "category": "stock",
-      "price": 453.505,
-      "usdTrend": true,
-      "usdGapPct": 0.16,
-      "spyTrend": true,
-      "spyGapPct": 7.63
-    },
-    {
-      "symbol": "SYY",
-      "category": "stock",
-      "price": 77.81,
-      "usdTrend": false,
-      "usdGapPct": -2.49,
-      "spyTrend": true,
-      "spyGapPct": 4.61
-    },
-    {
-      "symbol": "TMUS",
-      "category": "stock",
-      "price": 157.69,
-      "usdTrend": false,
-      "usdGapPct": -2.59,
-      "spyTrend": true,
-      "spyGapPct": 4.45
-    },
-    {
-      "symbol": "TROW",
-      "category": "stock",
-      "price": 94.95,
-      "usdTrend": false,
-      "usdGapPct": -9.22,
-      "spyTrend": false,
-      "spyGapPct": -2.59
-    },
-    {
-      "symbol": "TTWO",
-      "category": "stock",
-      "price": 210.22,
-      "usdTrend": false,
-      "usdGapPct": -1.8,
-      "spyTrend": true,
-      "spyGapPct": 5.24
-    },
-    {
-      "symbol": "TPR",
-      "category": "stock",
-      "price": 121.255,
-      "usdTrend": false,
-      "usdGapPct": -1.35,
-      "spyTrend": true,
-      "spyGapPct": 5.74
-    },
-    {
-      "symbol": "TRGP",
-      "category": "stock",
-      "price": 294.94,
-      "usdTrend": true,
-      "usdGapPct": 0.69,
-      "spyTrend": true,
-      "spyGapPct": 8.04
-    },
-    {
-      "symbol": "TGT",
-      "category": "stock",
-      "price": 162.835,
-      "usdTrend": true,
-      "usdGapPct": 1.09,
-      "spyTrend": true,
-      "spyGapPct": 8.32
-    },
-    {
-      "symbol": "TEL",
-      "category": "stock",
-      "price": 202.685,
-      "usdTrend": false,
-      "usdGapPct": -5.36,
-      "spyTrend": true,
-      "spyGapPct": 1.58
-    },
-    {
-      "symbol": "TDY",
-      "category": "stock",
-      "price": 646.91,
-      "usdTrend": true,
-      "usdGapPct": 1.67,
-      "spyTrend": true,
-      "spyGapPct": 9.06
-    },
-    {
-      "symbol": "TER",
-      "category": "stock",
-      "price": 220.11,
-      "usdTrend": false,
-      "usdGapPct": -23.05,
-      "spyTrend": false,
-      "spyGapPct": -16.92
-    },
-    {
-      "symbol": "TSLA",
-      "category": "stock",
-      "price": 362.41,
-      "usdTrend": false,
-      "usdGapPct": -5.14,
-      "spyTrend": true,
-      "spyGapPct": 1.81
-    },
-    {
-      "symbol": "TXN",
-      "category": "stock",
-      "price": 262.025,
-      "usdTrend": false,
-      "usdGapPct": -9.31,
-      "spyTrend": false,
-      "spyGapPct": -2.63
-    },
-    {
-      "symbol": "TPL",
-      "category": "stock",
-      "price": 264.025,
-      "usdTrend": false,
-      "usdGapPct": -13.76,
-      "spyTrend": false,
-      "spyGapPct": -7.18
-    },
-    {
-      "symbol": "TXT",
-      "category": "stock",
-      "price": 80.735,
-      "usdTrend": true,
-      "usdGapPct": 0.1,
-      "spyTrend": true,
-      "spyGapPct": 7.32
-    },
-    {
-      "symbol": "TMO",
-      "category": "stock",
-      "price": 672.565,
-      "usdTrend": false,
-      "usdGapPct": -2.18,
-      "spyTrend": true,
-      "spyGapPct": 4.93
-    },
-    {
-      "symbol": "TJX",
-      "category": "stock",
-      "price": 138.42,
-      "usdTrend": false,
-      "usdGapPct": -0.78,
-      "spyTrend": true,
-      "spyGapPct": 6.48
-    },
-    {
-      "symbol": "TKO",
-      "category": "stock",
-      "price": 219.03,
-      "usdTrend": true,
-      "usdGapPct": 16.6,
-      "spyTrend": true,
-      "spyGapPct": 24.93
-    },
-    {
-      "symbol": "TSCO",
-      "category": "stock",
-      "price": 35.24,
-      "usdTrend": false,
-      "usdGapPct": -0.53,
-      "spyTrend": true,
-      "spyGapPct": 6.55
-    },
-    {
-      "symbol": "TT",
-      "category": "stock",
-      "price": 396.33,
-      "usdTrend": false,
-      "usdGapPct": -8.17,
-      "spyTrend": false,
-      "spyGapPct": -1.31
-    },
-    {
-      "symbol": "TDG",
-      "category": "stock",
-      "price": 1257.03,
-      "usdTrend": true,
-      "usdGapPct": 7.61,
-      "spyTrend": true,
-      "spyGapPct": 15.37
-    },
-    {
-      "symbol": "TRV",
-      "category": "stock",
-      "price": 374.86,
-      "usdTrend": false,
-      "usdGapPct": -4.62,
-      "spyTrend": true,
-      "spyGapPct": 2.28
-    },
-    {
-      "symbol": "TRMB",
-      "category": "stock",
-      "price": 53.28,
-      "usdTrend": false,
-      "usdGapPct": -7.81,
-      "spyTrend": false,
-      "spyGapPct": -0.92
-    },
-    {
-      "symbol": "TFC",
-      "category": "stock",
-      "price": 41.15,
-      "usdTrend": false,
-      "usdGapPct": -13.39,
-      "spyTrend": false,
-      "spyGapPct": -7.05
-    },
-    {
-      "symbol": "TWLO",
-      "category": "stock",
-      "price": 169.23,
-      "usdTrend": false,
-      "usdGapPct": -24.42,
-      "spyTrend": false,
-      "spyGapPct": -18.5
-    },
-    {
-      "symbol": "TYL",
-      "category": "stock",
-      "price": 411.27,
-      "usdTrend": true,
-      "usdGapPct": 4.72,
-      "spyTrend": true,
-      "spyGapPct": 12.14
-    },
-    {
-      "symbol": "TSN",
-      "category": "stock",
-      "price": 62.62,
-      "usdTrend": true,
-      "usdGapPct": 6.51,
-      "spyTrend": true,
-      "spyGapPct": 14.05
-    },
-    {
-      "symbol": "USB",
-      "category": "stock",
-      "price": 51.38,
-      "usdTrend": false,
-      "usdGapPct": -11.88,
-      "spyTrend": false,
-      "spyGapPct": -5.42
-    },
-    {
-      "symbol": "UBER",
-      "category": "stock",
-      "price": 60.235,
-      "usdTrend": false,
-      "usdGapPct": -10.56,
-      "spyTrend": false,
-      "spyGapPct": -3.95
-    },
-    {
-      "symbol": "UDR",
-      "category": "stock",
-      "price": 37.08,
-      "usdTrend": true,
-      "usdGapPct": 4.07,
-      "spyTrend": true,
-      "spyGapPct": 11.59
-    },
-    {
-      "symbol": "ULTA",
-      "category": "stock",
-      "price": 631.09,
-      "usdTrend": true,
-      "usdGapPct": 1,
-      "spyTrend": true,
-      "spyGapPct": 8.26
-    },
-    {
-      "symbol": "UNP",
-      "category": "stock",
-      "price": 284.2,
-      "usdTrend": false,
-      "usdGapPct": -3.21,
-      "spyTrend": true,
-      "spyGapPct": 3.82
-    },
-    {
-      "symbol": "UAL",
-      "category": "stock",
-      "price": 108.83,
-      "usdTrend": true,
-      "usdGapPct": 2.01,
-      "spyTrend": true,
-      "spyGapPct": 9.44
-    },
-    {
-      "symbol": "UPS",
-      "category": "stock",
-      "price": 108.58,
-      "usdTrend": true,
-      "usdGapPct": 2.11,
-      "spyTrend": true,
-      "spyGapPct": 9.38
-    },
-    {
-      "symbol": "URI",
-      "category": "stock",
-      "price": 1026.06,
-      "usdTrend": false,
-      "usdGapPct": -6.04,
-      "spyTrend": true,
-      "spyGapPct": 0.84
-    },
-    {
-      "symbol": "UNH",
-      "category": "stock",
-      "price": 339.83,
-      "usdTrend": false,
-      "usdGapPct": -11.14,
-      "spyTrend": false,
-      "spyGapPct": -4.52
-    },
-    {
-      "symbol": "UHS",
-      "category": "stock",
-      "price": 177.875,
-      "usdTrend": false,
-      "usdGapPct": -3.04,
-      "spyTrend": true,
-      "spyGapPct": 4.02
-    },
-    {
-      "symbol": "VLO",
-      "category": "stock",
-      "price": 331.005,
-      "usdTrend": false,
-      "usdGapPct": -13.45,
-      "spyTrend": false,
-      "spyGapPct": -6.88
-    },
-    {
-      "symbol": "VEEV",
-      "category": "stock",
-      "price": 265.415,
-      "usdTrend": false,
-      "usdGapPct": -9.4,
-      "spyTrend": false,
-      "spyGapPct": -2.67
-    },
-    {
-      "symbol": "VTR",
-      "category": "stock",
-      "price": 89.6,
-      "usdTrend": true,
-      "usdGapPct": 3.46,
-      "spyTrend": true,
-      "spyGapPct": 10.93
-    },
-    {
-      "symbol": "VLTO",
-      "category": "stock",
-      "price": 116.52,
-      "usdTrend": true,
-      "usdGapPct": 5.22,
-      "spyTrend": true,
-      "spyGapPct": 12.67
-    },
-    {
-      "symbol": "VRSN",
-      "category": "stock",
-      "price": 328.18,
-      "usdTrend": true,
-      "usdGapPct": 5.58,
-      "spyTrend": true,
-      "spyGapPct": 13.2
-    },
-    {
-      "symbol": "VRSK",
-      "category": "stock",
-      "price": 211.97,
-      "usdTrend": true,
-      "usdGapPct": 8.3,
-      "spyTrend": true,
-      "spyGapPct": 16.02
-    },
-    {
-      "symbol": "VZ",
-      "category": "stock",
-      "price": 48.51,
-      "usdTrend": true,
-      "usdGapPct": 5.85,
-      "spyTrend": true,
-      "spyGapPct": 13.48
-    },
-    {
-      "symbol": "VRTX",
-      "category": "stock",
-      "price": 529.81,
-      "usdTrend": true,
-      "usdGapPct": 0.25,
-      "spyTrend": true,
-      "spyGapPct": 7.5
-    },
-    {
-      "symbol": "VRT",
-      "category": "stock",
-      "price": 170.65,
-      "usdTrend": false,
-      "usdGapPct": -17.16,
-      "spyTrend": false,
-      "spyGapPct": -10.84
-    },
-    {
-      "symbol": "VTRS",
-      "category": "stock",
-      "price": 19.605,
-      "usdTrend": true,
-      "usdGapPct": 2.14,
-      "spyTrend": true,
-      "spyGapPct": 9.46
-    },
-    {
-      "symbol": "VICI",
-      "category": "stock",
-      "price": 24.08,
-      "usdTrend": false,
-      "usdGapPct": -0.03,
-      "spyTrend": true,
-      "spyGapPct": 7.19
-    },
-    {
-      "symbol": "V",
-      "category": "stock",
-      "price": 428.84,
-      "usdTrend": true,
-      "usdGapPct": 4.13,
-      "spyTrend": true,
-      "spyGapPct": 11.62
-    },
-    {
-      "symbol": "VST",
-      "category": "stock",
-      "price": 127.75,
-      "usdTrend": false,
-      "usdGapPct": -7.07,
+      "usdGapPct": -8.01,
       "spyTrend": false,
       "spyGapPct": -0.06
     },
     {
+      "symbol": "NWS",
+      "category": "stock",
+      "price": 29.05,
+      "usdTrend": false,
+      "usdGapPct": -5.53,
+      "spyTrend": true,
+      "spyGapPct": 2.61
+    },
+    {
+      "symbol": "NEE",
+      "category": "stock",
+      "price": 79.21,
+      "usdTrend": false,
+      "usdGapPct": -4.5,
+      "spyTrend": true,
+      "spyGapPct": 3.5
+    },
+    {
+      "symbol": "NKE",
+      "category": "stock",
+      "price": 33.805,
+      "usdTrend": false,
+      "usdGapPct": -7.4,
+      "spyTrend": true,
+      "spyGapPct": 0.49
+    },
+    {
+      "symbol": "NI",
+      "category": "stock",
+      "price": 41.83,
+      "usdTrend": false,
+      "usdGapPct": -4.36,
+      "spyTrend": true,
+      "spyGapPct": 3.66
+    },
+    {
+      "symbol": "NDSN",
+      "category": "stock",
+      "price": 319.14,
+      "usdTrend": false,
+      "usdGapPct": -1.98,
+      "spyTrend": true,
+      "spyGapPct": 6.34
+    },
+    {
+      "symbol": "NSC",
+      "category": "stock",
+      "price": 313.46,
+      "usdTrend": false,
+      "usdGapPct": -4.31,
+      "spyTrend": true,
+      "spyGapPct": 3.8
+    },
+    {
+      "symbol": "NTRS",
+      "category": "stock",
+      "price": 149.72,
+      "usdTrend": false,
+      "usdGapPct": -11.32,
+      "spyTrend": false,
+      "spyGapPct": -3.78
+    },
+    {
+      "symbol": "NOC",
+      "category": "stock",
+      "price": 558.39,
+      "usdTrend": true,
+      "usdGapPct": 3.43,
+      "spyTrend": true,
+      "spyGapPct": 12.04
+    },
+    {
+      "symbol": "NCLH",
+      "category": "stock",
+      "price": 17.74,
+      "usdTrend": true,
+      "usdGapPct": 3.93,
+      "spyTrend": true,
+      "spyGapPct": 12.54
+    },
+    {
+      "symbol": "NRG",
+      "category": "stock",
+      "price": 100.94,
+      "usdTrend": true,
+      "usdGapPct": 3.69,
+      "spyTrend": true,
+      "spyGapPct": 12.54
+    },
+    {
+      "symbol": "NUE",
+      "category": "stock",
+      "price": 240.995,
+      "usdTrend": false,
+      "usdGapPct": -6.39,
+      "spyTrend": true,
+      "spyGapPct": 1.55
+    },
+    {
+      "symbol": "NVDA",
+      "category": "stock",
+      "price": 119.22,
+      "usdTrend": false,
+      "usdGapPct": -34.72,
+      "spyTrend": false,
+      "spyGapPct": -28.77
+    },
+    {
+      "symbol": "NVR",
+      "category": "stock",
+      "price": 4938.645,
+      "usdTrend": false,
+      "usdGapPct": -15.49,
+      "spyTrend": false,
+      "spyGapPct": -8.27
+    },
+    {
+      "symbol": "NXPI",
+      "category": "stock",
+      "price": 241.63,
+      "usdTrend": false,
+      "usdGapPct": -3.16,
+      "spyTrend": true,
+      "spyGapPct": 4.97
+    },
+    {
+      "symbol": "ORLY",
+      "category": "stock",
+      "price": 85.84,
+      "usdTrend": false,
+      "usdGapPct": -5.09,
+      "spyTrend": true,
+      "spyGapPct": 2.87
+    },
+    {
+      "symbol": "OXY",
+      "category": "stock",
+      "price": 47.85,
+      "usdTrend": false,
+      "usdGapPct": -17.33,
+      "spyTrend": false,
+      "spyGapPct": -10.17
+    },
+    {
+      "symbol": "OKTA",
+      "category": "stock",
+      "price": 206.51,
+      "usdTrend": true,
+      "usdGapPct": 1.58,
+      "spyTrend": true,
+      "spyGapPct": 10.25
+    },
+    {
+      "symbol": "ODFL",
+      "category": "stock",
+      "price": 163.37,
+      "usdTrend": false,
+      "usdGapPct": -7.89,
+      "spyTrend": false,
+      "spyGapPct": -0.04
+    },
+    {
+      "symbol": "OMC",
+      "category": "stock",
+      "price": 87.62,
+      "usdTrend": true,
+      "usdGapPct": 2.89,
+      "spyTrend": true,
+      "spyGapPct": 11.4
+    },
+    {
+      "symbol": "ON",
+      "category": "stock",
+      "price": 60.62,
+      "usdTrend": false,
+      "usdGapPct": -14.36,
+      "spyTrend": false,
+      "spyGapPct": -6.88
+    },
+    {
+      "symbol": "OKE",
+      "category": "stock",
+      "price": 86.27,
+      "usdTrend": false,
+      "usdGapPct": -4.48,
+      "spyTrend": true,
+      "spyGapPct": 3.66
+    },
+    {
+      "symbol": "ORCL",
+      "category": "stock",
+      "price": 108.38,
+      "usdTrend": false,
+      "usdGapPct": -10.03,
+      "spyTrend": false,
+      "spyGapPct": -2.07
+    },
+    {
+      "symbol": "OTIS",
+      "category": "stock",
+      "price": 68.9,
+      "usdTrend": false,
+      "usdGapPct": -7.56,
+      "spyTrend": true,
+      "spyGapPct": 0.17
+    },
+    {
+      "symbol": "PCAR",
+      "category": "stock",
+      "price": 103.54,
+      "usdTrend": false,
+      "usdGapPct": -3.34,
+      "spyTrend": true,
+      "spyGapPct": 4.84
+    },
+    {
+      "symbol": "PKG",
+      "category": "stock",
+      "price": 233.52,
+      "usdTrend": false,
+      "usdGapPct": -4.25,
+      "spyTrend": true,
+      "spyGapPct": 3.83
+    },
+    {
+      "symbol": "PLTR",
+      "category": "stock",
+      "price": 177.99,
+      "usdTrend": false,
+      "usdGapPct": -1.58,
+      "spyTrend": true,
+      "spyGapPct": 6.96
+    },
+    {
+      "symbol": "PANW",
+      "category": "stock",
+      "price": 439.64,
+      "usdTrend": true,
+      "usdGapPct": 16.43,
+      "spyTrend": true,
+      "spyGapPct": 26.2
+    },
+    {
+      "symbol": "PH",
+      "category": "stock",
+      "price": 910.51,
+      "usdTrend": false,
+      "usdGapPct": -2.72,
+      "spyTrend": true,
+      "spyGapPct": 5.54
+    },
+    {
+      "symbol": "PAYX",
+      "category": "stock",
+      "price": 106.36,
+      "usdTrend": false,
+      "usdGapPct": -5.61,
+      "spyTrend": true,
+      "spyGapPct": 2.31
+    },
+    {
+      "symbol": "PYPL",
+      "category": "stock",
+      "price": 53.05,
+      "usdTrend": false,
+      "usdGapPct": -7.16,
+      "spyTrend": true,
+      "spyGapPct": 0.69
+    },
+    {
+      "symbol": "PNR",
+      "category": "stock",
+      "price": 65.32,
+      "usdTrend": true,
+      "usdGapPct": 1.96,
+      "spyTrend": true,
+      "spyGapPct": 10.27
+    },
+    {
+      "symbol": "PEP",
+      "category": "stock",
+      "price": 137.4,
+      "usdTrend": true,
+      "usdGapPct": 0.35,
+      "spyTrend": true,
+      "spyGapPct": 8.75
+    },
+    {
+      "symbol": "PFE",
+      "category": "stock",
+      "price": 26.59,
+      "usdTrend": false,
+      "usdGapPct": -8.03,
+      "spyTrend": false,
+      "spyGapPct": -0.21
+    },
+    {
+      "symbol": "PCG",
+      "category": "stock",
+      "price": 14.77,
+      "usdTrend": true,
+      "usdGapPct": 9.49,
+      "spyTrend": true,
+      "spyGapPct": 18.61
+    },
+    {
+      "symbol": "PM",
+      "category": "stock",
+      "price": 180.66,
+      "usdTrend": false,
+      "usdGapPct": -7.3,
+      "spyTrend": true,
+      "spyGapPct": 0.65
+    },
+    {
+      "symbol": "PSX",
+      "category": "stock",
+      "price": 229.94,
+      "usdTrend": false,
+      "usdGapPct": -12.6,
+      "spyTrend": false,
+      "spyGapPct": -5.03
+    },
+    {
+      "symbol": "PNW",
+      "category": "stock",
+      "price": 98.11,
+      "usdTrend": false,
+      "usdGapPct": -4.83,
+      "spyTrend": true,
+      "spyGapPct": 3.23
+    },
+    {
+      "symbol": "PNC",
+      "category": "stock",
+      "price": 190.39,
+      "usdTrend": false,
+      "usdGapPct": -13.71,
+      "spyTrend": false,
+      "spyGapPct": -6.35
+    },
+    {
+      "symbol": "PPG",
+      "category": "stock",
+      "price": 114.14,
+      "usdTrend": false,
+      "usdGapPct": -2.7,
+      "spyTrend": true,
+      "spyGapPct": 5.39
+    },
+    {
+      "symbol": "PPL",
+      "category": "stock",
+      "price": 32.3,
+      "usdTrend": false,
+      "usdGapPct": -7.63,
+      "spyTrend": true,
+      "spyGapPct": 0.18
+    },
+    {
+      "symbol": "PFG",
+      "category": "stock",
+      "price": 93.24,
+      "usdTrend": false,
+      "usdGapPct": -14.65,
+      "spyTrend": false,
+      "spyGapPct": -7.37
+    },
+    {
+      "symbol": "PG",
+      "category": "stock",
+      "price": 171.89,
+      "usdTrend": true,
+      "usdGapPct": 4.14,
+      "spyTrend": true,
+      "spyGapPct": 12.79
+    },
+    {
+      "symbol": "PGR",
+      "category": "stock",
+      "price": 220.31,
+      "usdTrend": false,
+      "usdGapPct": -3.04,
+      "spyTrend": true,
+      "spyGapPct": 5.1
+    },
+    {
+      "symbol": "PLD",
+      "category": "stock",
+      "price": 127.21,
+      "usdTrend": false,
+      "usdGapPct": -0.34,
+      "spyTrend": true,
+      "spyGapPct": 8.12
+    },
+    {
+      "symbol": "PRU",
+      "category": "stock",
+      "price": 103.48,
+      "usdTrend": false,
+      "usdGapPct": -11.96,
+      "spyTrend": false,
+      "spyGapPct": -4.52
+    },
+    {
+      "symbol": "PTC",
+      "category": "stock",
+      "price": 196.32,
+      "usdTrend": true,
+      "usdGapPct": 0.6,
+      "spyTrend": true,
+      "spyGapPct": 9.09
+    },
+    {
+      "symbol": "PEG",
+      "category": "stock",
+      "price": 71.53,
+      "usdTrend": false,
+      "usdGapPct": -2.59,
+      "spyTrend": true,
+      "spyGapPct": 5.59
+    },
+    {
+      "symbol": "PSA",
+      "category": "stock",
+      "price": 317.93,
+      "usdTrend": false,
+      "usdGapPct": -0.57,
+      "spyTrend": true,
+      "spyGapPct": 7.69
+    },
+    {
+      "symbol": "PHM",
+      "category": "stock",
+      "price": 116.11,
+      "usdTrend": false,
+      "usdGapPct": -5.84,
+      "spyTrend": true,
+      "spyGapPct": 2.01
+    },
+    {
+      "symbol": "Q",
+      "category": "stock",
+      "price": 102.7,
+      "usdTrend": false,
+      "usdGapPct": -12.31,
+      "spyTrend": false,
+      "spyGapPct": -4.75
+    },
+    {
+      "symbol": "QCOM",
+      "category": "stock",
+      "price": 145.95,
+      "usdTrend": false,
+      "usdGapPct": -14.01,
+      "spyTrend": false,
+      "spyGapPct": -6.6
+    },
+    {
+      "symbol": "PWR",
+      "category": "stock",
+      "price": 581.23,
+      "usdTrend": false,
+      "usdGapPct": -5.78,
+      "spyTrend": true,
+      "spyGapPct": 2.3
+    },
+    {
+      "symbol": "DGX",
+      "category": "stock",
+      "price": 262.83,
+      "usdTrend": true,
+      "usdGapPct": 4.28,
+      "spyTrend": true,
+      "spyGapPct": 12.94
+    },
+    {
+      "symbol": "RL",
+      "category": "stock",
+      "price": 376.18,
+      "usdTrend": false,
+      "usdGapPct": -2.85,
+      "spyTrend": true,
+      "spyGapPct": 5.34
+    },
+    {
+      "symbol": "RJF",
+      "category": "stock",
+      "price": 147.27,
+      "usdTrend": false,
+      "usdGapPct": -8.14,
+      "spyTrend": false,
+      "spyGapPct": -0.37
+    },
+    {
+      "symbol": "RDDT",
+      "category": "stock",
+      "price": 96.06,
+      "usdTrend": false,
+      "usdGapPct": -17.15,
+      "spyTrend": false,
+      "spyGapPct": -9.6
+    },
+    {
+      "symbol": "O",
+      "category": "stock",
+      "price": 58.49,
+      "usdTrend": true,
+      "usdGapPct": 1.43,
+      "spyTrend": true,
+      "spyGapPct": 9.91
+    },
+    {
+      "symbol": "REG",
+      "category": "stock",
+      "price": 72.875,
+      "usdTrend": false,
+      "usdGapPct": -1.85,
+      "spyTrend": true,
+      "spyGapPct": 6.41
+    },
+    {
+      "symbol": "REGN",
+      "category": "stock",
+      "price": 1010.83,
+      "usdTrend": true,
+      "usdGapPct": 12.35,
+      "spyTrend": true,
+      "spyGapPct": 21.49
+    },
+    {
+      "symbol": "RF",
+      "category": "stock",
+      "price": 23.345,
+      "usdTrend": false,
+      "usdGapPct": -15.2,
+      "spyTrend": false,
+      "spyGapPct": -7.97
+    },
+    {
+      "symbol": "RSG",
+      "category": "stock",
+      "price": 240.74,
+      "usdTrend": false,
+      "usdGapPct": -0.04,
+      "spyTrend": true,
+      "spyGapPct": 8.29
+    },
+    {
+      "symbol": "RMD",
+      "category": "stock",
+      "price": 237.55,
+      "usdTrend": false,
+      "usdGapPct": -0.38,
+      "spyTrend": true,
+      "spyGapPct": 8.04
+    },
+    {
+      "symbol": "RVTY",
+      "category": "stock",
+      "price": 146.93,
+      "usdTrend": false,
+      "usdGapPct": -5.03,
+      "spyTrend": true,
+      "spyGapPct": 3.06
+    },
+    {
+      "symbol": "HOOD",
+      "category": "stock",
+      "price": 63.93,
+      "usdTrend": false,
+      "usdGapPct": -24.41,
+      "spyTrend": false,
+      "spyGapPct": -17.58
+    },
+    {
+      "symbol": "RKT",
+      "category": "stock",
+      "price": 15.365,
+      "usdTrend": true,
+      "usdGapPct": 15.48,
+      "spyTrend": true,
+      "spyGapPct": 24.85
+    },
+    {
+      "symbol": "ROK",
+      "category": "stock",
+      "price": 370.51,
+      "usdTrend": false,
+      "usdGapPct": -10.03,
+      "spyTrend": false,
+      "spyGapPct": -2.27
+    },
+    {
+      "symbol": "ROIV",
+      "category": "stock",
+      "price": 43.53,
+      "usdTrend": true,
+      "usdGapPct": 11.08,
+      "spyTrend": true,
+      "spyGapPct": 20.19
+    },
+    {
+      "symbol": "ROL",
+      "category": "stock",
+      "price": 36.52,
+      "usdTrend": true,
+      "usdGapPct": 1.65,
+      "spyTrend": true,
+      "spyGapPct": 10.05
+    },
+    {
+      "symbol": "ROP",
+      "category": "stock",
+      "price": 446.7,
+      "usdTrend": true,
+      "usdGapPct": 0.12,
+      "spyTrend": true,
+      "spyGapPct": 8.34
+    },
+    {
+      "symbol": "ROST",
+      "category": "stock",
+      "price": 192.51,
+      "usdTrend": false,
+      "usdGapPct": -13.83,
+      "spyTrend": false,
+      "spyGapPct": -6.41
+    },
+    {
+      "symbol": "RCL",
+      "category": "stock",
+      "price": 309.605,
+      "usdTrend": true,
+      "usdGapPct": 0.51,
+      "spyTrend": true,
+      "spyGapPct": 8.87
+    },
+    {
+      "symbol": "RTX",
+      "category": "stock",
+      "price": 199.63,
+      "usdTrend": true,
+      "usdGapPct": 1.97,
+      "spyTrend": true,
+      "spyGapPct": 10.52
+    },
+    {
+      "symbol": "SPGI",
+      "category": "stock",
+      "price": 439.34,
+      "usdTrend": false,
+      "usdGapPct": -2.32,
+      "spyTrend": true,
+      "spyGapPct": 5.84
+    },
+    {
+      "symbol": "CRM",
+      "category": "stock",
+      "price": 161.19,
+      "usdTrend": false,
+      "usdGapPct": -24.39,
+      "spyTrend": false,
+      "spyGapPct": -17.71
+    },
+    {
+      "symbol": "SNDK",
+      "category": "stock",
+      "price": 82.23,
+      "usdTrend": false,
+      "usdGapPct": -37.03,
+      "spyTrend": false,
+      "spyGapPct": -31.06
+    },
+    {
+      "symbol": "SBAC",
+      "category": "stock",
+      "price": 181.385,
+      "usdTrend": true,
+      "usdGapPct": 0.32,
+      "spyTrend": true,
+      "spyGapPct": 8.83
+    },
+    {
+      "symbol": "SLB",
+      "category": "stock",
+      "price": 41.8,
+      "usdTrend": false,
+      "usdGapPct": -15.64,
+      "spyTrend": false,
+      "spyGapPct": -8.42
+    },
+    {
+      "symbol": "STX",
+      "category": "stock",
+      "price": 510.75,
+      "usdTrend": false,
+      "usdGapPct": -14.93,
+      "spyTrend": false,
+      "spyGapPct": -7.31
+    },
+    {
+      "symbol": "SRE",
+      "category": "stock",
+      "price": 77.33,
+      "usdTrend": false,
+      "usdGapPct": -4.34,
+      "spyTrend": true,
+      "spyGapPct": 3.81
+    },
+    {
+      "symbol": "NOW",
+      "category": "stock",
+      "price": 77.28,
+      "usdTrend": false,
+      "usdGapPct": -31.47,
+      "spyTrend": false,
+      "spyGapPct": -25.2
+    },
+    {
+      "symbol": "SN",
+      "category": "stock",
+      "price": 243.375,
+      "usdTrend": true,
+      "usdGapPct": 12.18,
+      "spyTrend": true,
+      "spyGapPct": 21.35
+    },
+    {
+      "symbol": "SHW",
+      "category": "stock",
+      "price": 335.25,
+      "usdTrend": false,
+      "usdGapPct": -2.24,
+      "spyTrend": true,
+      "spyGapPct": 5.94
+    },
+    {
+      "symbol": "SPG",
+      "category": "stock",
+      "price": 220.12,
+      "usdTrend": false,
+      "usdGapPct": -0.11,
+      "spyTrend": true,
+      "spyGapPct": 8.19
+    },
+    {
+      "symbol": "SKYD",
+      "category": "stock",
+      "price": 7.75,
+      "usdTrend": true,
+      "usdGapPct": 3.2,
+      "spyTrend": true,
+      "spyGapPct": 12.24
+    },
+    {
+      "symbol": "SWKS",
+      "category": "stock",
+      "price": 76.48,
+      "usdTrend": false,
+      "usdGapPct": -6.62,
+      "spyTrend": true,
+      "spyGapPct": 1.33
+    },
+    {
+      "symbol": "SJM",
+      "category": "stock",
+      "price": 125.49,
+      "usdTrend": false,
+      "usdGapPct": -2.75,
+      "spyTrend": true,
+      "spyGapPct": 5.39
+    },
+    {
+      "symbol": "SW",
+      "category": "stock",
+      "price": 37.61,
+      "usdTrend": false,
+      "usdGapPct": -9.78,
+      "spyTrend": false,
+      "spyGapPct": -2.09
+    },
+    {
+      "symbol": "SNA",
+      "category": "stock",
+      "price": 334.41,
+      "usdTrend": false,
+      "usdGapPct": -7.36,
+      "spyTrend": true,
+      "spyGapPct": 0.51
+    },
+    {
+      "symbol": "SOLV",
+      "category": "stock",
+      "price": 86.53,
+      "usdTrend": true,
+      "usdGapPct": 0.15,
+      "spyTrend": true,
+      "spyGapPct": 8.62
+    },
+    {
+      "symbol": "SO",
+      "category": "stock",
+      "price": 91.51,
+      "usdTrend": false,
+      "usdGapPct": -0.83,
+      "spyTrend": true,
+      "spyGapPct": 7.49
+    },
+    {
+      "symbol": "LUV",
+      "category": "stock",
+      "price": 42.345,
+      "usdTrend": false,
+      "usdGapPct": -3.15,
+      "spyTrend": true,
+      "spyGapPct": 4.95
+    },
+    {
+      "symbol": "SWK",
+      "category": "stock",
+      "price": 95.39,
+      "usdTrend": false,
+      "usdGapPct": -8.03,
+      "spyTrend": false,
+      "spyGapPct": -0.39
+    },
+    {
+      "symbol": "SBUX",
+      "category": "stock",
+      "price": 102.91,
+      "usdTrend": false,
+      "usdGapPct": -0.62,
+      "spyTrend": true,
+      "spyGapPct": 7.67
+    },
+    {
+      "symbol": "STT",
+      "category": "stock",
+      "price": 149.27,
+      "usdTrend": false,
+      "usdGapPct": -10.78,
+      "spyTrend": false,
+      "spyGapPct": -3.14
+    },
+    {
+      "symbol": "STLD",
+      "category": "stock",
+      "price": 205.52,
+      "usdTrend": false,
+      "usdGapPct": -11.36,
+      "spyTrend": false,
+      "spyGapPct": -3.72
+    },
+    {
+      "symbol": "STE",
+      "category": "stock",
+      "price": 248.19,
+      "usdTrend": true,
+      "usdGapPct": 2.68,
+      "spyTrend": true,
+      "spyGapPct": 11.16
+    },
+    {
+      "symbol": "SYK",
+      "category": "stock",
+      "price": 293.38,
+      "usdTrend": false,
+      "usdGapPct": -4.4,
+      "spyTrend": true,
+      "spyGapPct": 3.6
+    },
+    {
+      "symbol": "SMCI",
+      "category": "stock",
+      "price": 21.08,
+      "usdTrend": false,
+      "usdGapPct": -29.58,
+      "spyTrend": false,
+      "spyGapPct": -23.14
+    },
+    {
+      "symbol": "SYF",
+      "category": "stock",
+      "price": 59.33,
+      "usdTrend": false,
+      "usdGapPct": -16.6,
+      "spyTrend": false,
+      "spyGapPct": -9.42
+    },
+    {
+      "symbol": "SNPS",
+      "category": "stock",
+      "price": 447.225,
+      "usdTrend": false,
+      "usdGapPct": -1.07,
+      "spyTrend": true,
+      "spyGapPct": 7.46
+    },
+    {
+      "symbol": "SYY",
+      "category": "stock",
+      "price": 76.345,
+      "usdTrend": false,
+      "usdGapPct": -4.34,
+      "spyTrend": true,
+      "spyGapPct": 3.76
+    },
+    {
+      "symbol": "TMUS",
+      "category": "stock",
+      "price": 155.815,
+      "usdTrend": false,
+      "usdGapPct": -3.68,
+      "spyTrend": true,
+      "spyGapPct": 4.4
+    },
+    {
+      "symbol": "TROW",
+      "category": "stock",
+      "price": 92.305,
+      "usdTrend": false,
+      "usdGapPct": -11.58,
+      "spyTrend": false,
+      "spyGapPct": -4.08
+    },
+    {
+      "symbol": "TTWO",
+      "category": "stock",
+      "price": 207.63,
+      "usdTrend": false,
+      "usdGapPct": -3.08,
+      "spyTrend": true,
+      "spyGapPct": 5
+    },
+    {
+      "symbol": "TPR",
+      "category": "stock",
+      "price": 117.605,
+      "usdTrend": false,
+      "usdGapPct": -4.37,
+      "spyTrend": true,
+      "spyGapPct": 3.62
+    },
+    {
+      "symbol": "TRGP",
+      "category": "stock",
+      "price": 290.72,
+      "usdTrend": false,
+      "usdGapPct": -0.83,
+      "spyTrend": true,
+      "spyGapPct": 7.55
+    },
+    {
+      "symbol": "TGT",
+      "category": "stock",
+      "price": 158.68,
+      "usdTrend": false,
+      "usdGapPct": -1.57,
+      "spyTrend": true,
+      "spyGapPct": 6.61
+    },
+    {
+      "symbol": "TEL",
+      "category": "stock",
+      "price": 201.24,
+      "usdTrend": false,
+      "usdGapPct": -5.88,
+      "spyTrend": true,
+      "spyGapPct": 2.13
+    },
+    {
+      "symbol": "TDY",
+      "category": "stock",
+      "price": 641.67,
+      "usdTrend": true,
+      "usdGapPct": 0.75,
+      "spyTrend": true,
+      "spyGapPct": 9.25
+    },
+    {
+      "symbol": "TER",
+      "category": "stock",
+      "price": 217.97,
+      "usdTrend": false,
+      "usdGapPct": -22.56,
+      "spyTrend": false,
+      "spyGapPct": -15.48
+    },
+    {
+      "symbol": "TSLA",
+      "category": "stock",
+      "price": 366.19,
+      "usdTrend": false,
+      "usdGapPct": -4.11,
+      "spyTrend": true,
+      "spyGapPct": 4.05
+    },
+    {
+      "symbol": "TXN",
+      "category": "stock",
+      "price": 259.07,
+      "usdTrend": false,
+      "usdGapPct": -10.13,
+      "spyTrend": false,
+      "spyGapPct": -2.45
+    },
+    {
+      "symbol": "TPL",
+      "category": "stock",
+      "price": 256.66,
+      "usdTrend": false,
+      "usdGapPct": -15.75,
+      "spyTrend": false,
+      "spyGapPct": -8.32
+    },
+    {
+      "symbol": "TXT",
+      "category": "stock",
+      "price": 78.535,
+      "usdTrend": false,
+      "usdGapPct": -2.71,
+      "spyTrend": true,
+      "spyGapPct": 5.45
+    },
+    {
+      "symbol": "TMO",
+      "category": "stock",
+      "price": 662.87,
+      "usdTrend": false,
+      "usdGapPct": -3.64,
+      "spyTrend": true,
+      "spyGapPct": 4.5
+    },
+    {
+      "symbol": "TJX",
+      "category": "stock",
+      "price": 136.28,
+      "usdTrend": false,
+      "usdGapPct": -2.39,
+      "spyTrend": true,
+      "spyGapPct": 5.89
+    },
+    {
+      "symbol": "TKO",
+      "category": "stock",
+      "price": 220.94,
+      "usdTrend": true,
+      "usdGapPct": 17.08,
+      "spyTrend": true,
+      "spyGapPct": 26.78
+    },
+    {
+      "symbol": "TSCO",
+      "category": "stock",
+      "price": 34.3,
+      "usdTrend": false,
+      "usdGapPct": -3.41,
+      "spyTrend": true,
+      "spyGapPct": 4.6
+    },
+    {
+      "symbol": "TT",
+      "category": "stock",
+      "price": 389.34,
+      "usdTrend": false,
+      "usdGapPct": -9.51,
+      "spyTrend": false,
+      "spyGapPct": -1.68
+    },
+    {
+      "symbol": "TDG",
+      "category": "stock",
+      "price": 1248.97,
+      "usdTrend": true,
+      "usdGapPct": 6.61,
+      "spyTrend": true,
+      "spyGapPct": 15.54
+    },
+    {
+      "symbol": "TRV",
+      "category": "stock",
+      "price": 372.705,
+      "usdTrend": false,
+      "usdGapPct": -5.23,
+      "spyTrend": true,
+      "spyGapPct": 2.74
+    },
+    {
+      "symbol": "TRMB",
+      "category": "stock",
+      "price": 51.61,
+      "usdTrend": false,
+      "usdGapPct": -10.57,
+      "spyTrend": false,
+      "spyGapPct": -2.83
+    },
+    {
+      "symbol": "TFC",
+      "category": "stock",
+      "price": 40.25,
+      "usdTrend": false,
+      "usdGapPct": -15.1,
+      "spyTrend": false,
+      "spyGapPct": -7.87
+    },
+    {
+      "symbol": "TWLO",
+      "category": "stock",
+      "price": 176.69,
+      "usdTrend": false,
+      "usdGapPct": -20.2,
+      "spyTrend": false,
+      "spyGapPct": -12.99
+    },
+    {
+      "symbol": "TYL",
+      "category": "stock",
+      "price": 398.5,
+      "usdTrend": true,
+      "usdGapPct": 1.02,
+      "spyTrend": true,
+      "spyGapPct": 9.36
+    },
+    {
+      "symbol": "TSN",
+      "category": "stock",
+      "price": 63.43,
+      "usdTrend": true,
+      "usdGapPct": 7.5,
+      "spyTrend": true,
+      "spyGapPct": 16.35
+    },
+    {
+      "symbol": "USB",
+      "category": "stock",
+      "price": 50.515,
+      "usdTrend": false,
+      "usdGapPct": -13.18,
+      "spyTrend": false,
+      "spyGapPct": -5.79
+    },
+    {
+      "symbol": "UBER",
+      "category": "stock",
+      "price": 57.615,
+      "usdTrend": false,
+      "usdGapPct": -14.25,
+      "spyTrend": false,
+      "spyGapPct": -6.9
+    },
+    {
+      "symbol": "UDR",
+      "category": "stock",
+      "price": 36.915,
+      "usdTrend": true,
+      "usdGapPct": 3.39,
+      "spyTrend": true,
+      "spyGapPct": 12.06
+    },
+    {
+      "symbol": "ULTA",
+      "category": "stock",
+      "price": 599.16,
+      "usdTrend": false,
+      "usdGapPct": -4.38,
+      "spyTrend": true,
+      "spyGapPct": 3.61
+    },
+    {
+      "symbol": "UNP",
+      "category": "stock",
+      "price": 279.625,
+      "usdTrend": false,
+      "usdGapPct": -4.8,
+      "spyTrend": true,
+      "spyGapPct": 3.23
+    },
+    {
+      "symbol": "UAL",
+      "category": "stock",
+      "price": 108.01,
+      "usdTrend": true,
+      "usdGapPct": 1.31,
+      "spyTrend": true,
+      "spyGapPct": 9.86
+    },
+    {
+      "symbol": "UPS",
+      "category": "stock",
+      "price": 107.19,
+      "usdTrend": true,
+      "usdGapPct": 0.51,
+      "spyTrend": true,
+      "spyGapPct": 8.84
+    },
+    {
+      "symbol": "URI",
+      "category": "stock",
+      "price": 1026.61,
+      "usdTrend": false,
+      "usdGapPct": -5.89,
+      "spyTrend": true,
+      "spyGapPct": 2.1
+    },
+    {
+      "symbol": "UNH",
+      "category": "stock",
+      "price": 337.85,
+      "usdTrend": false,
+      "usdGapPct": -11.51,
+      "spyTrend": false,
+      "spyGapPct": -3.87
+    },
+    {
+      "symbol": "UHS",
+      "category": "stock",
+      "price": 181.01,
+      "usdTrend": false,
+      "usdGapPct": -1.36,
+      "spyTrend": true,
+      "spyGapPct": 6.98
+    },
+    {
+      "symbol": "VLO",
+      "category": "stock",
+      "price": 327.21,
+      "usdTrend": false,
+      "usdGapPct": -14.11,
+      "spyTrend": false,
+      "spyGapPct": -6.56
+    },
+    {
+      "symbol": "VEEV",
+      "category": "stock",
+      "price": 262.92,
+      "usdTrend": false,
+      "usdGapPct": -10.21,
+      "spyTrend": false,
+      "spyGapPct": -2.47
+    },
+    {
+      "symbol": "VTR",
+      "category": "stock",
+      "price": 87.84,
+      "usdTrend": true,
+      "usdGapPct": 1.29,
+      "spyTrend": true,
+      "spyGapPct": 9.79
+    },
+    {
+      "symbol": "VLTO",
+      "category": "stock",
+      "price": 113.65,
+      "usdTrend": true,
+      "usdGapPct": 2.23,
+      "spyTrend": true,
+      "spyGapPct": 10.66
+    },
+    {
+      "symbol": "VRSN",
+      "category": "stock",
+      "price": 324.31,
+      "usdTrend": true,
+      "usdGapPct": 4.07,
+      "spyTrend": true,
+      "spyGapPct": 12.78
+    },
+    {
+      "symbol": "VRSK",
+      "category": "stock",
+      "price": 207.355,
+      "usdTrend": true,
+      "usdGapPct": 5.43,
+      "spyTrend": true,
+      "spyGapPct": 14.17
+    },
+    {
+      "symbol": "VZ",
+      "category": "stock",
+      "price": 47.82,
+      "usdTrend": true,
+      "usdGapPct": 4.23,
+      "spyTrend": true,
+      "spyGapPct": 12.94
+    },
+    {
+      "symbol": "VRTX",
+      "category": "stock",
+      "price": 519.95,
+      "usdTrend": false,
+      "usdGapPct": -1.71,
+      "spyTrend": true,
+      "spyGapPct": 6.55
+    },
+    {
+      "symbol": "VRT",
+      "category": "stock",
+      "price": 168.21,
+      "usdTrend": false,
+      "usdGapPct": -17.7,
+      "spyTrend": false,
+      "spyGapPct": -10.44
+    },
+    {
+      "symbol": "VTRS",
+      "category": "stock",
+      "price": 19.03,
+      "usdTrend": false,
+      "usdGapPct": -1.06,
+      "spyTrend": true,
+      "spyGapPct": 7.19
+    },
+    {
+      "symbol": "VICI",
+      "category": "stock",
+      "price": 23.91,
+      "usdTrend": false,
+      "usdGapPct": -0.85,
+      "spyTrend": true,
+      "spyGapPct": 7.47
+    },
+    {
+      "symbol": "V",
+      "category": "stock",
+      "price": 417.065,
+      "usdTrend": true,
+      "usdGapPct": 0.93,
+      "spyTrend": true,
+      "spyGapPct": 9.37
+    },
+    {
+      "symbol": "VST",
+      "category": "stock",
+      "price": 129.415,
+      "usdTrend": false,
+      "usdGapPct": -5.69,
+      "spyTrend": true,
+      "spyGapPct": 2.53
+    },
+    {
       "symbol": "VMRK",
       "category": "stock",
-      "price": 66.34,
+      "price": 66.32,
       "usdTrend": true,
-      "usdGapPct": 4.85,
+      "usdGapPct": 4.6,
       "spyTrend": true,
-      "spyGapPct": 12.41
+      "spyGapPct": 13.36
     },
     {
       "symbol": "VMC",
       "category": "stock",
-      "price": 282.66,
+      "price": 276.87,
       "usdTrend": true,
-      "usdGapPct": 3.67,
+      "usdGapPct": 1.25,
       "spyTrend": true,
-      "spyGapPct": 11.09
+      "spyGapPct": 9.68
     },
     {
       "symbol": "VYLR",
@@ -4311,223 +4311,223 @@
       "usdTrend": false,
       "usdGapPct": -5.45,
       "spyTrend": true,
-      "spyGapPct": 1.53
+      "spyGapPct": 2.64
     },
     {
       "symbol": "WRB",
       "category": "stock",
-      "price": 72.82,
+      "price": 72.78,
       "usdTrend": false,
-      "usdGapPct": -3.14,
+      "usdGapPct": -3.29,
       "spyTrend": true,
-      "spyGapPct": 3.84
+      "spyGapPct": 4.81
     },
     {
       "symbol": "GWW",
       "category": "stock",
-      "price": 1422.11,
-      "usdTrend": true,
-      "usdGapPct": 2.08,
+      "price": 1393.87,
+      "usdTrend": false,
+      "usdGapPct": -0.15,
       "spyTrend": true,
-      "spyGapPct": 9.42
+      "spyGapPct": 8.2
     },
     {
       "symbol": "WAB",
       "category": "stock",
-      "price": 280.18,
+      "price": 276.18,
       "usdTrend": false,
-      "usdGapPct": -2.83,
+      "usdGapPct": -4.17,
       "spyTrend": true,
-      "spyGapPct": 4.25
+      "spyGapPct": 3.94
     },
     {
       "symbol": "WMT",
       "category": "stock",
-      "price": 122.62,
-      "usdTrend": true,
-      "usdGapPct": 0.22,
+      "price": 120.36,
+      "usdTrend": false,
+      "usdGapPct": -1.92,
       "spyTrend": true,
-      "spyGapPct": 7.39
+      "spyGapPct": 6.24
     },
     {
       "symbol": "DIS",
       "category": "stock",
-      "price": 132.19,
+      "price": 129.72,
       "usdTrend": true,
-      "usdGapPct": 12.61,
+      "usdGapPct": 9.95,
       "spyTrend": true,
-      "spyGapPct": 20.59
+      "spyGapPct": 19.01
     },
     {
       "symbol": "WM",
       "category": "stock",
-      "price": 239.115,
+      "price": 236.33,
       "usdTrend": true,
-      "usdGapPct": 2.37,
+      "usdGapPct": 0.88,
       "spyTrend": true,
-      "spyGapPct": 9.7
+      "spyGapPct": 9.28
     },
     {
       "symbol": "WAT",
       "category": "stock",
-      "price": 460.22,
+      "price": 460.855,
       "usdTrend": true,
-      "usdGapPct": 0.71,
+      "usdGapPct": 0.7,
       "spyTrend": true,
-      "spyGapPct": 8
+      "spyGapPct": 9.16
     },
     {
       "symbol": "WEC",
       "category": "stock",
-      "price": 115.205,
+      "price": 113.7,
       "usdTrend": true,
-      "usdGapPct": 1.57,
+      "usdGapPct": 0.01,
       "spyTrend": true,
-      "spyGapPct": 8.85
+      "spyGapPct": 8.34
     },
     {
       "symbol": "WFC",
       "category": "stock",
-      "price": 73.95,
+      "price": 73.24,
       "usdTrend": false,
-      "usdGapPct": -10.17,
+      "usdGapPct": -10.89,
       "spyTrend": false,
-      "spyGapPct": -3.58
+      "spyGapPct": -3.3
     },
     {
       "symbol": "WELL",
       "category": "stock",
-      "price": 253.965,
+      "price": 251.36,
       "usdTrend": true,
-      "usdGapPct": 5.74,
+      "usdGapPct": 4.43,
       "spyTrend": true,
-      "spyGapPct": 13.35
+      "spyGapPct": 13.15
     },
     {
       "symbol": "WST",
       "category": "stock",
-      "price": 365.54,
+      "price": 367.54,
       "usdTrend": false,
-      "usdGapPct": -5.62,
+      "usdGapPct": -5.1,
       "spyTrend": true,
-      "spyGapPct": 1.28
+      "spyGapPct": 2.95
     },
     {
       "symbol": "WDC",
       "category": "stock",
-      "price": 315.67,
+      "price": 313.255,
       "usdTrend": false,
-      "usdGapPct": -5.47,
+      "usdGapPct": -5.63,
       "spyTrend": true,
-      "spyGapPct": 1.78
+      "spyGapPct": 2.7
     },
     {
       "symbol": "WY",
       "category": "stock",
-      "price": 20.145,
-      "usdTrend": true,
-      "usdGapPct": 0.8,
+      "price": 19.695,
+      "usdTrend": false,
+      "usdGapPct": -1.62,
       "spyTrend": true,
-      "spyGapPct": 8.08
+      "spyGapPct": 6.64
     },
     {
       "symbol": "WSM",
       "category": "stock",
-      "price": 179.835,
+      "price": 176.42,
       "usdTrend": false,
-      "usdGapPct": -23.39,
+      "usdGapPct": -24.51,
       "spyTrend": false,
-      "spyGapPct": -17.62
+      "spyGapPct": -17.91
     },
     {
       "symbol": "WMB",
       "category": "stock",
-      "price": 69.6,
+      "price": 68.145,
       "usdTrend": false,
-      "usdGapPct": -0.95,
+      "usdGapPct": -2.99,
       "spyTrend": true,
-      "spyGapPct": 6.34
+      "spyGapPct": 5.28
     },
     {
       "symbol": "WTW",
       "category": "stock",
-      "price": 339.605,
+      "price": 335.725,
       "usdTrend": true,
-      "usdGapPct": 3.52,
+      "usdGapPct": 2.02,
       "spyTrend": true,
-      "spyGapPct": 10.9
+      "spyGapPct": 10.49
     },
     {
       "symbol": "WDAY",
       "category": "stock",
-      "price": 163.22,
+      "price": 161.255,
       "usdTrend": false,
-      "usdGapPct": -13.13,
+      "usdGapPct": -13.96,
       "spyTrend": false,
-      "spyGapPct": -6.67
+      "spyGapPct": -6.54
     },
     {
       "symbol": "WYNN",
       "category": "stock",
-      "price": 83.49,
+      "price": 81.78,
       "usdTrend": true,
-      "usdGapPct": 4.51,
+      "usdGapPct": 2.17,
       "spyTrend": true,
-      "spyGapPct": 11.98
+      "spyGapPct": 10.67
     },
     {
       "symbol": "XEL",
       "category": "stock",
-      "price": 76.97,
+      "price": 77.15,
       "usdTrend": false,
-      "usdGapPct": -1.78,
+      "usdGapPct": -1.69,
       "spyTrend": true,
-      "spyGapPct": 5.3
+      "spyGapPct": 6.55
     },
     {
       "symbol": "XYL",
       "category": "stock",
-      "price": 94.76,
+      "price": 92.42,
       "usdTrend": false,
-      "usdGapPct": -4.29,
+      "usdGapPct": -6.52,
       "spyTrend": true,
-      "spyGapPct": 2.75
+      "spyGapPct": 1.45
     },
     {
       "symbol": "YUM",
       "category": "stock",
-      "price": 170.585,
+      "price": 168.59,
       "usdTrend": true,
-      "usdGapPct": 8.67,
+      "usdGapPct": 6.93,
       "spyTrend": true,
-      "spyGapPct": 16.42
+      "spyGapPct": 15.8
     },
     {
       "symbol": "ZBRA",
       "category": "stock",
-      "price": 303.93,
+      "price": 302.03,
       "usdTrend": false,
-      "usdGapPct": -12.53,
+      "usdGapPct": -12.71,
       "spyTrend": false,
-      "spyGapPct": -5.93
+      "spyGapPct": -5.1
     },
     {
       "symbol": "ZBH",
       "category": "stock",
-      "price": 106.34,
+      "price": 104.68,
       "usdTrend": true,
-      "usdGapPct": 5.71,
+      "usdGapPct": 3.69,
       "spyTrend": true,
-      "spyGapPct": 13.24
+      "spyGapPct": 12.28
     },
     {
       "symbol": "ZTS",
       "category": "stock",
-      "price": 80.34,
-      "usdTrend": true,
-      "usdGapPct": 0.53,
+      "price": 77.64,
+      "usdTrend": false,
+      "usdGapPct": -3.11,
       "spyTrend": true,
-      "spyGapPct": 7.77
+      "spyGapPct": 5.01
     }
   ]
 }
